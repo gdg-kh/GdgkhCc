@@ -963,6 +963,7 @@ export function buildBevyEventPutPayload(
     banner:
       typeof rawEvent.banner === 'object' ? rawEvent.banner?.path || '' : rawEvent.banner || '',
     banner_crop_vertical: rawEvent.banner_crop_vertical || 0,
+    video_url: rawEvent.video_url || '',
     lobby: {
       banner:
         typeof rawEvent.lobby?.banner === 'object'
