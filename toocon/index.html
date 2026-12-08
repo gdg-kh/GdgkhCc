@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TOOCON 天黑黑月會（2023–未來） | GDG Kaohsiung</title>
+    <meta
+      name="description"
+      content="TOOCON 天黑黑月會由 GDG Kaohsiung 主辦，自 2023 年起每月固定舉辦。瀏覽 2023 至 2026 與未來場次，或直接線上報名成為講者。"
+    />
+    <link rel="icon" href="../2026/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../assets/css/portal.css" />
+    <script type="module" src="../assets/js/series-page.js"></script>
+  </head>
+  <body
+    data-nav-active="toocon"
+    data-series-data="data/events.json"
+    data-open-slots="data/open-slots.json"
+  >
+    <a href="#gdg-main" class="gdg-skip-link">跳到主要內容</a>
+    <header id="gdg-site-header"></header>
+
+    <section class="gdg-page-head">
+      <div class="gdg-container gdg-page-head-row">
+        <div>
+          <h1 class="gdg-page-title">TOOCON 天黑黑月會</h1>
+          <p class="gdg-page-sub" id="gdg-page-subtitle">
+            堅持大順路以南的每月夜間軟體技術聚會，完整收錄 2023 至 2026 與未來場次。
+          </p>
+        </div>
+        <a class="gdg-cta" href="apply/">報名成為 TOOCON 講者</a>
+      </div>
+    </section>
+
+    <section class="gdg-tabs-bar" aria-label="年份篩選">
+      <div class="gdg-container">
+        <div class="gdg-segmented" role="tablist" id="gdg-year-tabs"></div>
+      </div>
+    </section>
+
+    <main id="gdg-main" class="gdg-events-main">
+      <div class="gdg-container">
+        <div id="gdg-open-slots-mount"></div>
+        <div class="gdg-events-stack" id="gdg-events-list">
+          <p class="gdg-prose">正在載入 TOOCON 場次資料...</p>
+        </div>
+      </div>
+    </main>
+
+    <footer id="gdg-site-footer"></footer>
+  </body>
+</html>

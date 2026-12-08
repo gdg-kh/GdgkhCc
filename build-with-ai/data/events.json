@@ -1,0 +1,651 @@
+{
+  "series": "build-with-ai",
+  "title": "Build with AI 高雄場",
+  "subtitle": "聚焦生成式人工智慧、模型應用與開發者工作坊的年度系列活動。",
+  "generatedAt": "2026-12-07T09:25:16.635Z",
+  "events": [
+    {
+      "id": 126649,
+      "title": "Build with AI Kaohsiung 2026：I/O Extended",
+      "year": 2026,
+      "startDate": "2026-07-19T13:00:00+08:00",
+      "endDate": "2026-07-19T17:00:00+08:00",
+      "dateLabel": "2026.07.19",
+      "timeRange": "13:00 - 17:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-build-with-ai-kaohsiung-2026io-extended/",
+      "venueName": "Second Space RED — 24/7 co-working",
+      "venueAddress": "新興區294號 七賢一路",
+      "summary": "來看今年的 Google I/O 懶人包，還有簡單的 Antigravity CLI 入門工作坊教學",
+      "speakers": [
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        }
+      ],
+      "sessions": []
+    },
+    {
+      "id": 117116,
+      "title": "Build with AI Kaohsiung 2026：Skill the Test, Commit the Best",
+      "year": 2026,
+      "startDate": "2026-05-13T19:00:00+08:00",
+      "endDate": "2026-05-13T21:00:00+08:00",
+      "dateLabel": "2026.05.13",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-build-with-ai-kaohsiung-2026skill-the-test-commit-the-best/",
+      "venueName": "Second Space",
+      "venueAddress": "新興區中山一路12之5號",
+      "summary": "Build with AI 2026 高雄場：立軍令巧寫單元測，全自動歸降慣例標",
+      "speakers": [
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        }
+      ],
+      "sessions": []
+    },
+    {
+      "id": 119361,
+      "title": "Build with AI Kaohsiung 2026 - 解構 AI 代理與穩定性工程的實戰進化論",
+      "year": 2026,
+      "startDate": "2026-04-24T18:30:00+08:00",
+      "endDate": "2026-04-24T20:00:00+08:00",
+      "dateLabel": "2026.04.24",
+      "timeRange": "18:30 - 20:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-build-with-ai-kaohsiung-2026-jie-gou-ai-dai-li-yu-wen-ding-xing-gong-cheng-de-shi-zhan-jin-hua-lun/",
+      "venueName": "復興四路2號6樓之1",
+      "venueAddress": "前鎮區2號 復興四路",
+      "summary": "活動介紹身為工程師，如何將 AI 從有限的「聊天輔助」進化為實質的生產力，帶你見證 AI 如何從冷硬的工程工具，全面演變為解決普羅大眾選擇障礙的數位顧問！講者介紹🟦Session 1 — AI Agent 2.0：當 NotebookLM ...",
+      "speakers": [
+        {
+          "name": "知毅 沈",
+          "company": "國泰世華銀行",
+          "title": "開發工程師",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/blob_5vTqFTS"
+        },
+        {
+          "name": "宇軒 鄭",
+          "company": "國泰世華銀行",
+          "title": "開發工程師",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/blob_lJzzZpi"
+        }
+      ],
+      "sessions": []
+    },
+    {
+      "id": 117115,
+      "title": "Build with AI Kaohsiung 2026：Hook the Flow, Fix the Show",
+      "year": 2026,
+      "startDate": "2026-04-15T19:00:00+08:00",
+      "endDate": "2026-04-15T21:00:00+08:00",
+      "dateLabel": "2026.04.15",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-build-with-ai-kaohsiung-2026hook-the-flow-fix-the-show/",
+      "venueName": "Second Space",
+      "venueAddress": "新興區中山一路12之5號",
+      "summary": "Build with AI 2026 高雄場：設內鉤嚴查違法紀，自動修大敗亂碼軍",
+      "speakers": [
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        }
+      ],
+      "sessions": []
+    },
+    {
+      "id": 117111,
+      "title": "Build with AI Kaohsiung 2026：Setup the Base, Plan the Case",
+      "year": 2026,
+      "startDate": "2026-03-25T19:00:00+08:00",
+      "endDate": "2026-03-25T21:00:00+08:00",
+      "dateLabel": "2026.03.25",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-build-with-ai-kaohsiung-2026setup-the-base-plan-the-case/",
+      "venueName": "Second Space",
+      "venueAddress": "新興區中山一路12之5號",
+      "summary": "Build with AI 2026 高雄場：安環境巧佈八卦陣，定計畫初試空城計",
+      "speakers": [
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "mosquito joe",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/22448457_1493618057395602_7962331750880442309_n_9PgAUyY.jpg"
+        },
+        {
+          "name": "饅頭 Mantou",
+          "company": "高谷科技",
+          "title": "UI/UX 設計師",
+          "bio": "粉專：https://www.facebook.com/Mant0u.net\n\nUI/UX 設計師（目前任職於高谷科技）、\n字體愛好者（正在進行饅頭黑體補字作業）、\n業餘插畫家（繪製饅頭小插圖）",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E5%25A4%25A7%25E9%25A0%25AD%25E8%25B2%25BC%2520-%2520Mant0u.jpg"
+        }
+      ],
+      "sessions": []
+    },
+    {
+      "id": 117873,
+      "title": "Build with AI Kaohsiung 2026 - 極致懶人學 — 從 Vibe SQL 到 AI 代理的生存策略",
+      "year": 2026,
+      "startDate": "2026-03-21T14:00:00+08:00",
+      "endDate": "2026-03-21T15:30:00+08:00",
+      "dateLabel": "2026.03.21",
+      "timeRange": "14:00 - 15:30",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-build-with-ai-kaohsiung-2026-ji-zhi-lan-ren-xue-cong-vibe-sql-dao-ai-dai-li-de-sheng-cun-ce-lue-1/",
+      "venueName": "復興四路2號6樓之1",
+      "venueAddress": "前鎮區2號 復興四路",
+      "summary": "活動介紹當 AI 從「陪你聊聊天」進化到「得力小幫手」，人類最強大的技能不再耗費大量時間親自動手，而是精準定義與聰明指揮！本場活動帶你拋棄拋棄瑣碎語法與重複勞務，用 Vibe SQL 實現報表革命；也將深入拆解 2026 最受矚目的 AI ...",
+      "speakers": [
+        {
+          "name": "何崧宇 LeoHe",
+          "company": "國泰世華銀行",
+          "title": "雲端架構師",
+          "bio": "國泰世華銀行擔任雲端架構師\n曾於補教業擔任講師，經歷橫跨科技業、軟體業、金融業跨國資訊專案\n參與大型網頁軟體架構由單體式到現代化微服務演進架構規劃和設計\n現主責系統上雲評估設計、策略制定和規劃，也從事內部技術講師，是一名方法論實踐者\n具備多項專業證照 (TOGAF 、PMP、GCP-PCA 、AWS-SAA、CKA、CKS)",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-leo_he_UUhCSJt.png"
+        },
+        {
+          "name": "Abi Chang",
+          "company": "緯雲股份有限公司",
+          "title": "AI 應用工程師",
+          "bio": "AI 應用工程師  善用 AI 解決生活大小事\n十幾年程式開發經驗，對重構小有研究，喜歡整理東西（包含程式碼）。\n喜歡觀察人類，好奇心很重，腦袋裡常有一萬個為什麼跑來跑去",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/blob_wPXDLsv"
+        }
+      ],
+      "sessions": []
+    },
+    {
+      "id": 89275,
+      "title": "Build with AI Kaohsiung 2025 - Jump into June Workshop",
+      "year": 2025,
+      "startDate": "2025-06-21T13:00:00+08:00",
+      "endDate": "2025-06-21T17:00:00+08:00",
+      "dateLabel": "2025.06.21",
+      "timeRange": "13:00 - 17:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-build-with-ai-kaohsiung-2025-jump-into-june-workshop/",
+      "venueName": "復興四路2號6 樓 之 1",
+      "venueAddress": "前鎮區2 復興四路",
+      "summary": "六月躍進工作坊 / Jump into June Workshop\n\n提升 Gemini 技能的 Build with AI 系列活動又來啦！\n延續去年傳統，我們三月到六月期間，每個月都會辦一場工作坊，讓你的 AI 學習之路不中斷",
+      "speakers": [
+        {
+          "name": "何崧宇 LeoHe",
+          "company": "國泰世華銀行",
+          "title": "雲端架構師",
+          "bio": "國泰世華銀行擔任雲端架構師\n曾於補教業擔任講師，經歷橫跨科技業、軟體業、金融業跨國資訊專案\n參與大型網頁軟體架構由單體式到現代化微服務演進架構規劃和設計\n現主責系統上雲評估設計、策略制定和規劃，也從事內部技術講師，是一名方法論實踐者\n具備多項專業證照 (TOGAF 、PMP、GCP-PCA 、AWS-SAA、CKA、CKS)",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-leo_he_UUhCSJt.png"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "1:00 PM",
+          "title": "開場 - Renata",
+          "description": "活動開場、介紹高雄 CDC",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "1:30 PM",
+          "title": "帶你/妳 探索 Gemini 2.0 最新功能並上手！ - Leo",
+          "description": "講者從網頁開發領域一路闖蕩，從 GAI 的浪潮中尋找衝浪板並駕馭，將帶領各位探索 Google Gemini 發表的最新2.0 版本的和對應SDK 供開發者來使用，不僅以往文字和圖片生成，還有新功能帶大家來實作！",
+          "dayTitle": "",
+          "isIntro": false
+        }
+      ]
+    },
+    {
+      "id": 89871,
+      "title": "Build with AI Kaohsiung 2025 - MAY Life Workshop",
+      "year": 2025,
+      "startDate": "2025-05-24T13:00:00+08:00",
+      "endDate": "2025-05-24T17:00:00+08:00",
+      "dateLabel": "2025.05.24",
+      "timeRange": "13:00 - 17:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-build-with-ai-kaohsiung-2025-may-life-workshop/",
+      "venueName": "KO-IN智高點 ｜ 數位孿生實驗基地",
+      "venueAddress": "新興區25號 中正三路",
+      "summary": "五月人生無限工作坊 / MAY Life Workshop\n\n提升 Gemini 技能的 Build with AI 系列活動又來啦！\n延續去年傳統，我們三月到六月期間，每個月都會辦多場工作坊，讓你的 AI 學習之路不中斷",
+      "speakers": [
+        {
+          "name": "Edward Chuang",
+          "company": "Google Cloud",
+          "title": "Developer Relations Engineer",
+          "bio": "Edward 是 Google Cloud 的 Customer Engineer，他的專長在協助遊戲與零售電商行業的客戶如何使用 Google Cloud 的產品與技術來現代化既有的資訊基礎建設與應用服務，同時也能解決客戶的商業問題並且獲得技術的提升。同時也是倡導並推動企業客戶數位轉型的傳教士。\n在加入 Google 之前，Edward 有著超過 13 年的後端工程師、以及網站可靠度工程 (Site-Reliability Engineering, SRE) 的經驗。他的夢想是成為 Google Maps 街景車的駕駛。\nEdward is a Customer Engineer at Google Cloud specialists in Infrastructure Modernization in the Gaming, Retail/E-Commerce industries and advocates digital transformation for enterprise customers. Prior to Google, Edward had 13+ years of experience in backend engineering, site-reliability engineering (SRE), and dreaming of becoming the driver of the Street View Car of Google Maps.",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/IMG_20170519_102758_1_PiEfJbK.jpg"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "1:00 PM",
+          "title": "開場 - Renata",
+          "description": "活動開場、介紹高雄 GDG",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "1:30 PM",
+          "title": "Gemini Code Assist 動手玩 - Edward Chuang",
+          "description": "在這場工作坊中，我們將實際操作 Gemini Code Assist 在軟體開發上的應用，跟可以如何整合到你的開發流程內。我們也將一同探索最新推出的免費版 Gemini Code Assist for Individual 跟付費版的差異，歡迎各位體驗由最新 Gemini 2.0 模型所加持的最新 Gemini Code Assist 的威力！\n（本活動請自備充飽電的筆電）",
+          "dayTitle": "",
+          "isIntro": false
+        }
+      ]
+    },
+    {
+      "id": 82862,
+      "title": "Build with AI Kaohsiung 2025 - May First Workshop",
+      "year": 2025,
+      "startDate": "2025-05-17T13:00:00+08:00",
+      "endDate": "2025-05-17T17:00:00+08:00",
+      "dateLabel": "2025.05.17",
+      "timeRange": "13:00 - 17:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-build-with-ai-kaohsiung-2025-may-first-workshop/",
+      "venueName": "Second Space Coworking",
+      "venueAddress": "新興區中山一路12之5號",
+      "summary": "五月第一場工作坊 / May First Workshop\n\n提升 Gemini 技能的 Build with AI 系列活動又來啦！\n延續去年傳統，我們三月到五月期間，每個月都會辦一場工作坊，讓你的 AI 學習之路不中斷",
+      "speakers": [
+        {
+          "name": "ATai Lin",
+          "company": "GDG Taichung Organizer",
+          "title": "",
+          "bio": "現任微軟最有價值專家，樂於研究與分享新技術，喜歡使用各項網頁技術解決各項問題。主要專研 .NET 相關 Solution 為主，以及 Angular & Vue.js 等前端技術，並在第十二屆 iT 邦幫忙鐵人賽中的 Modern Web 組獲得佳作。於 2022 年出版 ASP.NET Core 6 實戰守則：超易懂的跨平台開發入門教學，並榮登天瓏年度排行第二名",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/blob_fNX2xln"
+        },
+        {
+          "name": "Davis Hsu",
+          "company": "Google Developer Group Taichung",
+          "title": "Team Member",
+          "bio": "於 2022年轉職前端工程師，主要使用框架為 Vue\\n原本從事數位行銷、企劃領域的工作。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/photo_2025-01-26_16-21-53_DCxjL8b.jpg"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "1:00 PM",
+          "title": "開場 - Andy",
+          "description": "活動開場、介紹 GDG 高雄",
+          "dayTitle": "二樓",
+          "isIntro": false
+        },
+        {
+          "time": "1:30 PM",
+          "title": "使用 Vue.js 與 Gemini API 開發 LLM 應用程式 - Davis",
+          "description": "請自備筆電",
+          "dayTitle": "二樓",
+          "isIntro": false
+        },
+        {
+          "time": "3:00 PM",
+          "title": "使用 Vertex AI 與 Gemini Code Assist 快速打造 AI Agent 應用程式 - ATai",
+          "description": "請自備筆電",
+          "dayTitle": "二樓",
+          "isIntro": false
+        }
+      ]
+    },
+    {
+      "id": 82667,
+      "title": "Build with AI Kaohsiung 2025 - Your Workshop in April",
+      "year": 2025,
+      "startDate": "2025-04-20T13:00:00+08:00",
+      "endDate": "2025-04-20T17:00:00+08:00",
+      "dateLabel": "2025.04.20",
+      "timeRange": "13:00 - 17:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-build-with-ai-kaohsiung-2025-your-workshop-in-april/",
+      "venueName": "Second Space Coworking",
+      "venueAddress": "新興區中山一路12之5號",
+      "summary": "四月是你的工作坊 / Your Workshop in April\n\n提升 Gemini 技能的 Build with AI 系列活動又來啦！\n延續去年傳統，我們三月到五月期間，每個月都會辦一場工作坊，讓你的 AI 學習之路不中斷",
+      "speakers": [
+        {
+          "name": "Jimmy Liao",
+          "company": "",
+          "title": "Google Developer Expert - Generative AI",
+          "bio": "議程主題：#AI\n擁有超過 20 年大型企業及新創公司技術領導經驗的 Jimmy Liao，先後就職於 Appier / Microsoft / InfuseAI / IBM，專業技能橫跨應用程式、手機應用、後端開發、廣告投放，以及機器學習專案開發。他目前擔任生成式 AI 解決方案架構師，專注於現代解決方案的架構設計、概念驗證（PoC）及生產落地，同時致力於推廣生成式 AI 的應用的、教育及社群建設，並協助客戶技術落實及技術諮詢。\nWith over 20 years in technical leadership across enterprises and startups like Appier, Microsoft, and IBM, Jimmy Liao has expertise in app development, backend engineering, ad tech, and machine learning. As a Generative AI Solutions Architect and Google Developer Expert (GDE) in GenAI, he focuses on solution design, proof of concept, and implementation, while actively promoting AI applications, community engagement, and education.",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/jimmy-eye%2520-%2520SJLiao%2520Jimmy.jpeg"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "1:00 PM",
+          "title": "開場 - Andy",
+          "description": "活動開場、介紹 GDG 高雄",
+          "dayTitle": "飛行甲板",
+          "isIntro": false
+        },
+        {
+          "time": "1:30 PM",
+          "title": "個人化長輩圖服務, 從零開始到自動化 (Gemini/Imagen/n8n)",
+          "description": "個人化長輩圖服務, 從零開始到自動化 (Gemini/Imagen/n8n)",
+          "dayTitle": "飛行甲板",
+          "isIntro": false
+        }
+      ]
+    },
+    {
+      "id": 90134,
+      "title": "Build with AI Kaohsiung 2025 - April and the Extraordinary Workshop",
+      "year": 2025,
+      "startDate": "2025-04-13T13:00:00+08:00",
+      "endDate": "2025-04-13T17:00:00+08:00",
+      "dateLabel": "2025.04.13",
+      "timeRange": "13:00 - 17:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-build-with-ai-kaohsiung-2025-april-and-the-extraordinary-workshop/",
+      "venueName": "KO-IN智高點 ｜ 數位孿生實驗基地",
+      "venueAddress": "新興區25號 中正三路",
+      "summary": "四月的異想工作坊 / April and the Extraordinary Workshop\n\n提升 Gemini 技能的 Build with AI 系列活動又來啦！\n延續去年傳統，我們三月到六月期間，每個月都會辦多場工作坊，讓你的 AI 學習之路不中斷",
+      "speakers": [
+        {
+          "name": "Edward Chuang",
+          "company": "Google Cloud",
+          "title": "Developer Relations Engineer",
+          "bio": "Edward 是 Google Cloud 的 Customer Engineer，他的專長在協助遊戲與零售電商行業的客戶如何使用 Google Cloud 的產品與技術來現代化既有的資訊基礎建設與應用服務，同時也能解決客戶的商業問題並且獲得技術的提升。同時也是倡導並推動企業客戶數位轉型的傳教士。\n在加入 Google 之前，Edward 有著超過 13 年的後端工程師、以及網站可靠度工程 (Site-Reliability Engineering, SRE) 的經驗。他的夢想是成為 Google Maps 街景車的駕駛。\nEdward is a Customer Engineer at Google Cloud specialists in Infrastructure Modernization in the Gaming, Retail/E-Commerce industries and advocates digital transformation for enterprise customers. Prior to Google, Edward had 13+ years of experience in backend engineering, site-reliability engineering (SRE), and dreaming of becoming the driver of the Street View Car of Google Maps.",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/IMG_20170519_102758_1_PiEfJbK.jpg"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "1:00 PM",
+          "title": "開場 - Andy",
+          "description": "活動開場、介紹 GDG 高雄",
+          "dayTitle": "A1  大演講廳",
+          "isIntro": false
+        },
+        {
+          "time": "1:30 PM",
+          "title": "Gemini 2.0 Flash 動手做 - Edward",
+          "description": "想親自體驗 Google 的 AI 技術嗎？這場 Build with AI 工作坊 將帶領大家透過 hands-on lab，實際操作並學習 Google Gen AI SDK，探索 Gemini 2.0 Flash 的最新功能！\n\n🌟 本次課程重點：\n- Gemini 2.0 Flash 介紹：基於 Gemini 1.5 Pro，速度更快、回應品質更佳，並具備新輸出模式\n- Google Gen AI SDK：動手實測最新 AI 功能，學習如何在應用程式中整合 Gemini 2.0 Flash\n\n不論你是 AI 新手、還是有經驗的開發者，這場工作坊都能讓你獲得寶貴的實戰經驗！\n(活動請準備充飽電的筆電)",
+          "dayTitle": "A1  大演講廳",
+          "isIntro": false
+        }
+      ]
+    },
+    {
+      "id": 82342,
+      "title": "Build with AI Kaohsiung 2025 - March comes in like a workshop",
+      "year": 2025,
+      "startDate": "2025-03-08T13:00:00+08:00",
+      "endDate": "2025-03-08T17:00:00+08:00",
+      "dateLabel": "2025.03.08",
+      "timeRange": "13:00 - 17:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-build-with-ai-kaohsiung-2025-march-comes-in-like-a-workshop/",
+      "venueName": "高雄 85 大樓 19 樓（大港創艦 MEGABAY）",
+      "venueAddress": "苓雅區5號 自強三路",
+      "summary": "提升 Gemini 技能的 Build with AI 系列活動又來啦！延續去年傳統，我們三月到五月期間，每個月都會辦一場工作坊，讓你的 AI 學習之路不中斷",
+      "speakers": [
+        {
+          "name": "Kevin Chiu",
+          "company": "",
+          "title": "GDG Taipei Organizer / AI GDE",
+          "bio": "GDG Taipei Organizer / AI GDE",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2024-11-20%252011.03.43_QpkDxA4.jpg"
+        },
+        {
+          "name": "Fngi",
+          "company": "GDG Taipei",
+          "title": "GDG Taipei 資安組組長",
+          "bio": "GDG-Taipei Oreganier\n數家金融單位資安工程師/主管\n國立大學講師\n行動端開發者",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/IMG_5401%2520-%2520Fngi%2520Shiu.JPG"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "1:00 PM",
+          "title": "開場 - Andy",
+          "description": "活動開場、介紹 GDG 高雄",
+          "dayTitle": "飛行甲板",
+          "isIntro": false
+        },
+        {
+          "time": "1:15 PM",
+          "title": "如何使用 Gemini 2.0 新功能 - Kevin Chiu",
+          "description": "請自備筆電",
+          "dayTitle": "飛行甲板",
+          "isIntro": false
+        },
+        {
+          "time": "3:00 PM",
+          "title": "如何使用 Gemini 2.0 新功能 - Fngi",
+          "description": "請自備筆電",
+          "dayTitle": "飛行甲板",
+          "isIntro": false
+        }
+      ]
+    },
+    {
+      "id": 64479,
+      "title": "Build with AI Kaohsiung 2024 - 六月分享",
+      "year": 2024,
+      "startDate": "2024-06-22T14:00:00+08:00",
+      "endDate": "2024-06-22T17:00:00+08:00",
+      "dateLabel": "2024.06.22",
+      "timeRange": "14:00 - 17:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-build-with-ai-kaohsiung-2024-liu-yue-fen-xiang/",
+      "venueName": "亞灣新創園（基隆港）",
+      "venueAddress": "高雄市前鎮區成功二路25號3樓",
+      "summary": "2024 年，生成式人工智慧（Generative AI）依然是科技發展的熱門領域。它不僅能夠生成文字、圖像、音樂等內容，還能與程式進行互動，創造更多有趣的應用。\n\n為了讓更多人了解和使用生成式人工智慧，GDG Kaohsiung 將於 2024 年 3 月至 6 月舉辦 Build with AI 活動。活動將提供一系列課程、教程和實踐機會，幫助你將生成式人工智慧融入你的程式中，創造更多可能。",
+      "speakers": [
+        {
+          "name": "白勝文 Seven Bai",
+          "company": "聯庭智能",
+          "title": "技術長",
+          "bio": "曾任職於 Corel 及鴻海，近幾年在新創圈流浪，身為技術長，卻一心只想寫 code。\n努力掙扎不被 AI 浪潮淹沒，老婆追劇，我在追技術！",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/Seven%25E5%25A4%25A7%25E9%25A0%25AD%25E7%2585%25A7x2%2520-%2520%25E7%2599%25BD%25E5%258B%259D%25E6%2596%2587.jpeg"
+        },
+        {
+          "name": "饅頭 Mantou",
+          "company": "高谷科技",
+          "title": "UI/UX 設計師",
+          "bio": "粉專：https://www.facebook.com/Mant0u.net\n\nUI/UX 設計師（目前任職於高谷科技）、\n字體愛好者（正在進行饅頭黑體補字作業）、\n業餘插畫家（繪製饅頭小插圖）",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E5%25A4%25A7%25E9%25A0%25AD%25E8%25B2%25BC%2520-%2520Mant0u.jpg"
+        },
+        {
+          "name": "Hugo Wang",
+          "company": "嵙思科技",
+          "title": "Senior Product Manager, Colosscious",
+          "bio": "Senior Product Manager, Colosscious\nlinkedin：www.linkedin.com/in/thisisyuwang",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/profile-photo_2023_600-600%2520-%2520YU%2520WANG.jpeg"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "2:00 PM",
+          "title": "開場 - 戴維廷 Andy",
+          "description": "介紹 GDG 高雄",
+          "dayTitle": "基隆港",
+          "isIntro": false
+        },
+        {
+          "time": "2:10 PM",
+          "title": "給 LLM 一顆核彈按鈕，會發生什麼事？ - 白勝文 Seven",
+          "description": "透過 Function calling，LLM 不只出一張嘴，還知道如何使用工具，小至查詢天氣，大到毀滅世界，通通辦的到！",
+          "dayTitle": "基隆港",
+          "isIntro": false
+        },
+        {
+          "time": "3:10 PM",
+          "title": "使用 Gemini API 製作有趣的 Line 機器人 - 饅頭 / Mant0u",
+          "description": "藉由「饅頭聊天機器人」專案，分享如何利用 Gemini AI 的文字生成功能來製作有趣的小功能。這個專案除了一般的 AI 聊天功能外，還延伸製作成其他有趣的功能，例如：日本籤、塔羅牌、單字例句產生等功能。最後將這些功能串接至 LINE 當中，打造一個可以與朋友一起互動的 AI 機器人～ \\(°ω° )/",
+          "dayTitle": "基隆港",
+          "isIntro": false
+        },
+        {
+          "time": "4:10 PM",
+          "title": "AI 開發百寶箱：LangChain + Streamlit 打造企業級應用 - Huwo Wang",
+          "description": "本次議程將介紹 LangChain 與 Streamlit 兩個 Python 開發者工具包，與 Gemini 搭配打造出生產力工具！",
+          "dayTitle": "基隆港",
+          "isIntro": false
+        },
+        {
+          "time": "5:00 PM",
+          "title": "結束",
+          "description": "",
+          "dayTitle": "基隆港",
+          "isIntro": false
+        }
+      ]
+    },
+    {
+      "id": 63914,
+      "title": "Build with AI Kaohsiung 2024 - 五月實戰",
+      "year": 2024,
+      "startDate": "2024-05-25T13:00:00+08:00",
+      "endDate": "2024-05-25T16:00:00+08:00",
+      "dateLabel": "2024.05.25",
+      "timeRange": "13:00 - 16:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-build-with-ai-kaohsiung-2024-wu-yue-shi-zhan/",
+      "venueName": "KO-IN 智高點（信義國小捷運站 3 號出口步行 1 分鐘可達）",
+      "venueAddress": "高雄市新興區中正三路25號14樓",
+      "summary": "2024 年，生成式人工智慧（Generative AI）依然是科技發展的熱門領域。它不僅能夠生成文字、圖像、音樂等內容，還能與程式進行互動，創造更多有趣的應用。\n\n為了讓更多人了解和使用生成式人工智慧，GDG Kaohsiung 將於 2024 年 3 月至 6 月舉辦 Build with AI 活動。活動將提供一系列課程、教程和實踐機會，幫助你將生成式人工智慧融入你的程式中，創造更多可能。",
+      "speakers": [
+        {
+          "name": "Kevin Chiu",
+          "company": "",
+          "title": "GDG Taipei Organizer / AI GDE",
+          "bio": "GDG Taipei Organizer / AI GDE",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2024-11-20%252011.03.43_QpkDxA4.jpg"
+        },
+        {
+          "name": "Fngi",
+          "company": "GDG Taipei",
+          "title": "GDG Taipei 資安組組長",
+          "bio": "GDG-Taipei Oreganier\n數家金融單位資安工程師/主管\n國立大學講師\n行動端開發者",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/IMG_5401%2520-%2520Fngi%2520Shiu.JPG"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "12:30 PM",
+          "title": "報到",
+          "description": "請準備好 QRCode 簽到",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "12:50 PM",
+          "title": "開場 - Justin",
+          "description": "",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "1:00 PM",
+          "title": "Gemini 應用簡介 - Kevin",
+          "description": "",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "1:30 PM",
+          "title": "RAG 架構簡介 - Fngi",
+          "description": "",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "2:00 PM",
+          "title": "中場休息",
+          "description": "",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "2:30 PM",
+          "title": "工作坊實作 - Kevin+Fngi",
+          "description": "",
+          "dayTitle": "",
+          "isIntro": false
+        }
+      ]
+    },
+    {
+      "id": 64286,
+      "title": "Build with AI Kaohsiung 2024 - 四月教學",
+      "year": 2024,
+      "startDate": "2024-04-09T20:10:00+08:00",
+      "endDate": "2024-04-09T21:00:00+08:00",
+      "dateLabel": "2024.04.09",
+      "timeRange": "20:10 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-build-with-ai-kaohsiung-2024-si-yue-jiao-xue/",
+      "venueName": "大港創艦 MEGABAY（高雄 85 大樓 19 樓）",
+      "venueAddress": "高雄市苓雅區自強三路5號",
+      "summary": "2024 年，生成式人工智慧（Generative AI）依然是科技發展的熱門領域。它不僅能夠生成文字、圖像、音樂等內容，還能與程式進行互動，創造更多有趣的應用。\n\n為了讓更多人了解和使用生成式人工智慧，GDG Kaohsiung 將於 2024 年 3 月至 6 月舉辦 Build with AI 活動。活動將提供一系列課程、教程和實踐機會，幫助你將生成式人工智慧融入你的程式中，創造更多可能。",
+      "speakers": [],
+      "sessions": [
+        {
+          "time": "8:10 PM",
+          "title": "Build with AI Kaohsiung 2024 - 四月教學 - Andy",
+          "description": "為了讓更多人了解和使用生成式人工智慧，GDG Kaohsiung 將於 2024 年 3 月至 6 月舉辦 Build with AI 活動。活動將提供一系列課程、教程和實踐機會，幫助你將生成式人工智慧融入你的程式中，創造更多可能。\n\n活動中將會用一個簡單的安卓 App 示範如何串接 Gemini API。",
+          "dayTitle": "",
+          "isIntro": false
+        }
+      ]
+    },
+    {
+      "id": 64285,
+      "title": "Build with AI Kaohsiung 2024 - 三月實戰",
+      "year": 2024,
+      "startDate": "2024-03-24T13:00:00+08:00",
+      "endDate": "2024-03-24T16:00:00+08:00",
+      "dateLabel": "2024.03.24",
+      "timeRange": "13:00 - 16:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-build-with-ai-kaohsiung-2024-san-yue-shi-zhan/",
+      "venueName": "高雄高鐵站前訓練中心",
+      "venueAddress": "高雄市左營區重惠街201號1樓",
+      "summary": "2024 年，生成式人工智慧（Generative AI）依然是科技發展的熱門領域。它不僅能夠生成文字、圖像、音樂等內容，還能與程式進行互動，創造更多有趣的應用。\n\n為了讓更多人了解和使用生成式人工智慧，GDG Kaohsiung 將於 2024 年 3 月至 6 月舉辦 Build with AI 活動。活動將提供一系列課程、教程和實踐機會，幫助你將生成式人工智慧融入你的程式中，創造更多可能。",
+      "speakers": [
+        {
+          "name": "Jimmy Liao",
+          "company": "",
+          "title": "Google Developer Expert - Generative AI",
+          "bio": "議程主題：#AI\n擁有超過 20 年大型企業及新創公司技術領導經驗的 Jimmy Liao，先後就職於 Appier / Microsoft / InfuseAI / IBM，專業技能橫跨應用程式、手機應用、後端開發、廣告投放，以及機器學習專案開發。他目前擔任生成式 AI 解決方案架構師，專注於現代解決方案的架構設計、概念驗證（PoC）及生產落地，同時致力於推廣生成式 AI 的應用的、教育及社群建設，並協助客戶技術落實及技術諮詢。\nWith over 20 years in technical leadership across enterprises and startups like Appier, Microsoft, and IBM, Jimmy Liao has expertise in app development, backend engineering, ad tech, and machine learning. As a Generative AI Solutions Architect and Google Developer Expert (GDE) in GenAI, he focuses on solution design, proof of concept, and implementation, while actively promoting AI applications, community engagement, and education.",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/jimmy-eye%2520-%2520SJLiao%2520Jimmy.jpeg"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "1:00 PM",
+          "title": "報名開始",
+          "description": "",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "1:15 PM",
+          "title": "開場",
+          "description": "",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "1:30 PM",
+          "title": "Build with AI: Gemini Pro API 基礎與應用 - Jimmy Liao",
+          "description": "Intro to the Gemini Pro API：\n1. Hands-on: AI Studio with Gemini Pro, Vision, Prompt Library。\n\n2. Hands-on: Simple Chat with Gemini Pro。\n\n3. Hands-on: Prompting with Gemini Pro API。\n\n4. Hands-on: Image Recognition with Gemini Pro Vision API。\n\n5. Hands-on: RAG Concept with Gemini Pro API。\n\nCurrent Generative AI Trends",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "5:00 PM",
+          "title": "活動結束",
+          "description": "",
+          "dayTitle": "",
+          "isIntro": false
+        }
+      ]
+    }
+  ]
+}

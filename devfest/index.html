@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DevFest 高雄場 | GDG Kaohsiung</title>
+    <meta
+      name="description"
+      content="DevFest 高雄場歷屆總覽，可直達 DevFest 2026 與 DevFest 2025 專屬活動網站，並瀏覽 2023 與 2024 年議程與講者紀錄。"
+    />
+    <link rel="icon" href="../2026/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../assets/css/portal.css" />
+    <script type="module" src="../assets/js/series-page.js"></script>
+  </head>
+  <body data-nav-active="devfest" data-series-data="data/events.json">
+    <a href="#gdg-main" class="gdg-skip-link">跳到主要內容</a>
+    <header id="gdg-site-header"></header>
+
+    <section class="gdg-page-head">
+      <div class="gdg-container gdg-page-head-row">
+        <div>
+          <h1 class="gdg-page-title">DevFest 高雄場</h1>
+          <p class="gdg-page-sub" id="gdg-page-subtitle">
+            GDG Kaohsiung 年度旗艦技術年會，彙整 2023 至 2026 歷屆議程與專屬網站入口。
+          </p>
+        </div>
+        <a class="gdg-cta gdg-cta-red" href="../2026/">前往 DevFest 2026 專屬網站</a>
+      </div>
+    </section>
+
+    <section class="gdg-tabs-bar" aria-label="年份篩選">
+      <div class="gdg-container">
+        <div class="gdg-segmented" role="tablist" id="gdg-year-tabs"></div>
+      </div>
+    </section>
+
+    <main id="gdg-main" class="gdg-events-main">
+      <div class="gdg-container">
+        <div class="gdg-events-stack" id="gdg-events-list">
+          <p class="gdg-prose">正在載入 DevFest 歷屆資料...</p>
+        </div>
+      </div>
+    </main>
+
+    <footer id="gdg-site-footer"></footer>
+  </body>
+</html>

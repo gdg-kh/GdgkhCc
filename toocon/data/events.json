@@ -1,0 +1,3152 @@
+{
+  "series": "toocon",
+  "title": "TOOCON 天黑黑月會",
+  "subtitle": "堅持大順路以南的每月夜間軟體技術聚會，自 2023 年起持續交流不間斷。",
+  "generatedAt": "2026-12-07T09:25:16.635Z",
+  "events": [
+    {
+      "id": 129102,
+      "title": "TOOCON #48",
+      "year": 2026,
+      "startDate": "2026-12-08T19:00:00+08:00",
+      "endDate": "2026-12-08T21:00:00+08:00",
+      "dateLabel": "2026.12.08",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-48/",
+      "venueName": "Second Space RED — 24/7 co-working",
+      "venueAddress": "新興區294號 七賢一路",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "王心平 Chelsea",
+          "company": "",
+          "title": "",
+          "bio": "過去在 Synology 擔任五年的 QA\n目前在火箭隊 23 梯 JS 組，學習軟體開發相關知識",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E7%2585%25A7%25E7%2589%2587%25EF%25BC%25BF%25E7%258E%258B%25E5%25BF%2583%25E5%25B9%25B3%2520-%2520%25E7%258E%258B%25E5%25BF%2583%25E5%25B9%25B3_ouwH8SV.JPG"
+        },
+        {
+          "name": "Rkai",
+          "company": "",
+          "title": "前後端工程師",
+          "bio": "大家好我是 Rkai 目前開發前後端\nGithub: https://github.com/PiscesXD",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/IMG_5022%2520-%2520kai%2520C_QOdfUaO.jpeg"
+        },
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "Yahoo!",
+          "title": "Sr. Engineer",
+          "bio": "從 Android 2.3 時代開發到現在，Android 開發者。喜歡分享所學及技術，也喜歡摸索酷東西。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
+        },
+        {
+          "name": "mosquito joe",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/22448457_1493618057395602_7962331750880442309_n_9PgAUyY.jpg"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "Ka-iu 小吳",
+          "company": "",
+          "title": "Backend Engineer",
+          "bio": "低調和善的 I 人後端工程師\n正在練習把生活自動化\n熟 Java、C#、PHP、物件導向\n正在學 Golang、Python",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/FEZ%2520-%2520Ka-iu%2520Ngoo%2520%2528Ka-iu%2529_ZApT9pK.png"
+        }
+      ],
+      "sessions": [],
+      "issueNumber": 48
+    },
+    {
+      "id": 129101,
+      "title": "TOOCON #47",
+      "year": 2026,
+      "startDate": "2026-11-10T19:00:00+08:00",
+      "endDate": "2026-11-10T21:00:00+08:00",
+      "dateLabel": "2026.11.10",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-47/",
+      "venueName": "Second Space RED — 24/7 co-working",
+      "venueAddress": "新興區294號 七賢一路",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "王偉程 / 小費",
+          "company": "Tip Studio",
+          "title": "小小員工",
+          "bio": "白天在咖啡廳當店長，負責跟客人聊天\n晚上在 Tip Studio 一人工作室，負責跟 AI 聊天\nhttps://tipstudio.app",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/TOOCON47_%25E8%25AC%259B%25E8%2580%2585%25E7%2585%25A7%25E7%2589%2587_%25E5%25BE%25AE%25E7%25AC%2591%25E7%2589%2588_1200%2520-%2520%25E7%258E%258B%25E5%25B0%258F%25E8%25B2%25BB_gnhAoLt.jpg"
+        },
+        {
+          "name": "Jasper Hung",
+          "company": "ViewSonic",
+          "title": "Software Engineer",
+          "bio": "在 ViewSonic 擔任軟體工程師，今年主要投入 AI agent 與自動化相關工作。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/author-avatar%2520-%2520Jasper%2520Hung_xQQFkCF.png"
+        },
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "Yahoo!",
+          "title": "Sr. Engineer",
+          "bio": "從 Android 2.3 時代開發到現在，Android 開發者。喜歡分享所學及技術，也喜歡摸索酷東西。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
+        },
+        {
+          "name": "mosquito joe",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/22448457_1493618057395602_7962331750880442309_n_9PgAUyY.jpg"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "Ka-iu 小吳",
+          "company": "",
+          "title": "Backend Engineer",
+          "bio": "低調和善的 I 人後端工程師\n正在練習把生活自動化\n熟 Java、C#、PHP、物件導向\n正在學 Golang、Python",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/FEZ%2520-%2520Ka-iu%2520Ngoo%2520%2528Ka-iu%2529_ZApT9pK.png"
+        }
+      ],
+      "sessions": [],
+      "issueNumber": 47
+    },
+    {
+      "id": 129100,
+      "title": "TOOCON #46",
+      "year": 2026,
+      "startDate": "2026-10-06T19:00:00+08:00",
+      "endDate": "2026-10-06T21:00:00+08:00",
+      "dateLabel": "2026.10.06",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-46/",
+      "venueName": "Second Space RED — 24/7 co-working",
+      "venueAddress": "新興區294號 七賢一路",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "Bear",
+          "company": "Titansoft",
+          "title": "Senior Product Developer",
+          "bio": "數學系畢業。\n喜歡咖啡和電影。\n著有一個多年的部落格。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/bear_%25E5%25B7%25A5%25E4%25BD%259C%25E5%258D%2580%25E5%259F%259F%25201_1QmFuVb.png"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "Yahoo!",
+          "title": "Sr. Engineer",
+          "bio": "從 Android 2.3 時代開發到現在，Android 開發者。喜歡分享所學及技術，也喜歡摸索酷東西。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
+        },
+        {
+          "name": "mosquito joe",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/22448457_1493618057395602_7962331750880442309_n_9PgAUyY.jpg"
+        },
+        {
+          "name": "Ka-iu 小吳",
+          "company": "",
+          "title": "Backend Engineer",
+          "bio": "低調和善的 I 人後端工程師\n正在練習把生活自動化\n熟 Java、C#、PHP、物件導向\n正在學 Golang、Python",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/FEZ%2520-%2520Ka-iu%2520Ngoo%2520%2528Ka-iu%2529_ZApT9pK.png"
+        }
+      ],
+      "sessions": [],
+      "issueNumber": 46
+    },
+    {
+      "id": 128564,
+      "title": "TOOCON #45",
+      "year": 2026,
+      "startDate": "2026-09-08T19:00:00+08:00",
+      "endDate": "2026-09-08T21:00:00+08:00",
+      "dateLabel": "2026.09.08",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-45/",
+      "venueName": "Second Space RED — 24/7 co-working",
+      "venueAddress": "新興區294號 七賢一路",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "曾建霖",
+          "company": "高雄市立中醫醫院",
+          "title": "醫師",
+          "bio": "高雄市立中醫醫院 主治醫師, 高雄市中醫師公會 理事 / 門診治病人 下班治流程",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/CleanShot%25202026-07-30%2520at%252002.09.36%25402x%2520-%2520%25E6%259B%25BE%25E5%25BB%25BA%25E9%259C%2596_pmLn5sV.png"
+        },
+        {
+          "name": "Aaron",
+          "company": "",
+          "title": "",
+          "bio": "AI 研發工程師。\n從深度學習演算法開發一路闖關到 Vertical AI 整體解決方案提供者。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/profile-pic%2520-%2520Li-Ren%2520Ng_LkzBajB.jpeg"
+        },
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "Yahoo!",
+          "title": "Sr. Engineer",
+          "bio": "從 Android 2.3 時代開發到現在，Android 開發者。喜歡分享所學及技術，也喜歡摸索酷東西。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
+        },
+        {
+          "name": "mosquito joe",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/22448457_1493618057395602_7962331750880442309_n_9PgAUyY.jpg"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "Ka-iu 小吳",
+          "company": "",
+          "title": "Backend Engineer",
+          "bio": "低調和善的 I 人後端工程師\n正在練習把生活自動化\n熟 Java、C#、PHP、物件導向\n正在學 Golang、Python",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/FEZ%2520-%2520Ka-iu%2520Ngoo%2520%2528Ka-iu%2529_ZApT9pK.png"
+        }
+      ],
+      "sessions": [],
+      "issueNumber": 45
+    },
+    {
+      "id": 123699,
+      "title": "TOOCON #44",
+      "year": 2026,
+      "startDate": "2026-08-04T19:00:00+08:00",
+      "endDate": "2026-08-04T21:00:00+08:00",
+      "dateLabel": "2026.08.04",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-44/",
+      "venueName": "社團法人無礙玩家生活關懷協會（華南銀行樓上）",
+      "venueAddress": "高雄市三民區九如二路 150 號 4 樓之 1",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "丁于真",
+          "company": "黃色小鴨神教",
+          "title": "小鴨怪客",
+          "bio": "WBP Services Full-Stack Engineer (第四區地獄亡命送信人)",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/1767928481680%2520-%2520Yuijuhn%2520Ting_hRH6fuX.jpg"
+        },
+        {
+          "name": "吳伯軒",
+          "company": "",
+          "title": "",
+          "bio": "熟悉雲端、容器化架構與 networking",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/blob_oLHDNuP"
+        },
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "Yahoo!",
+          "title": "Sr. Engineer",
+          "bio": "從 Android 2.3 時代開發到現在，Android 開發者。喜歡分享所學及技術，也喜歡摸索酷東西。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
+        },
+        {
+          "name": "mosquito joe",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/22448457_1493618057395602_7962331750880442309_n_9PgAUyY.jpg"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "Ka-iu 小吳",
+          "company": "",
+          "title": "Backend Engineer",
+          "bio": "低調和善的 I 人後端工程師\n正在練習把生活自動化\n熟 Java、C#、PHP、物件導向\n正在學 Golang、Python",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/FEZ%2520-%2520Ka-iu%2520Ngoo%2520%2528Ka-iu%2529_ZApT9pK.png"
+        }
+      ],
+      "sessions": [],
+      "issueNumber": 44
+    },
+    {
+      "id": 123698,
+      "title": "TOOCON #43",
+      "year": 2026,
+      "startDate": "2026-07-14T19:00:00+08:00",
+      "endDate": "2026-07-14T21:00:00+08:00",
+      "dateLabel": "2026.07.14",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-43/",
+      "venueName": "社團法人無礙玩家生活關懷協會（華南銀行樓上）",
+      "venueAddress": "高雄市三民區九如二路 150 號 4 樓之 1",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "吳伯軒",
+          "company": "",
+          "title": "",
+          "bio": "熟悉雲端、容器化架構與 networking",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/blob_oLHDNuP"
+        },
+        {
+          "name": "Kyo Cheng",
+          "company": "新加坡商鈦坦科技",
+          "title": "Senior Product Developer",
+          "bio": "鈦坦科技資深工程師\n14 年軟體開發經驗，從製造業到軟體業，從瀑布到敏捷，從碼農到 Product Developer\nＷebConf 2024 講者：靈能的挑戰：從碼農開始的通靈王之路",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/IMG_5441%2520-%2520kyoforing%2520Cheng_3YP8Gp5.jpg"
+        },
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "Yahoo!",
+          "title": "Sr. Engineer",
+          "bio": "從 Android 2.3 時代開發到現在，Android 開發者。喜歡分享所學及技術，也喜歡摸索酷東西。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
+        },
+        {
+          "name": "mosquito joe",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/22448457_1493618057395602_7962331750880442309_n_9PgAUyY.jpg"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "Ka-iu 小吳",
+          "company": "",
+          "title": "Backend Engineer",
+          "bio": "低調和善的 I 人後端工程師\n正在練習把生活自動化\n熟 Java、C#、PHP、物件導向\n正在學 Golang、Python",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/FEZ%2520-%2520Ka-iu%2520Ngoo%2520%2528Ka-iu%2529_ZApT9pK.png"
+        }
+      ],
+      "sessions": [],
+      "issueNumber": 43
+    },
+    {
+      "id": 123697,
+      "title": "TOOCON #42",
+      "year": 2026,
+      "startDate": "2026-06-09T19:00:00+08:00",
+      "endDate": "2026-06-09T21:00:00+08:00",
+      "dateLabel": "2026.06.09",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-42/",
+      "venueName": "社團法人無礙玩家生活關懷協會（華南銀行樓上）",
+      "venueAddress": "高雄市三民區九如二路 150 號 4 樓之 1",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "阿星",
+          "company": "SOIC",
+          "title": "",
+          "bio": "業餘的工程師",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/IMG_8621%2520-%2520Lu%2520Lanss_cJVwYRe.jpeg"
+        },
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "Yahoo!",
+          "title": "Sr. Engineer",
+          "bio": "從 Android 2.3 時代開發到現在，Android 開發者。喜歡分享所學及技術，也喜歡摸索酷東西。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
+        },
+        {
+          "name": "mosquito joe",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/22448457_1493618057395602_7962331750880442309_n_9PgAUyY.jpg"
+        },
+        {
+          "name": "Ka-iu 小吳",
+          "company": "",
+          "title": "Backend Engineer",
+          "bio": "低調和善的 I 人後端工程師\n正在練習把生活自動化\n熟 Java、C#、PHP、物件導向\n正在學 Golang、Python",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/FEZ%2520-%2520Ka-iu%2520Ngoo%2520%2528Ka-iu%2529_ZApT9pK.png"
+        }
+      ],
+      "sessions": [],
+      "issueNumber": 42
+    },
+    {
+      "id": 122016,
+      "title": "TOOCON #41",
+      "year": 2026,
+      "startDate": "2026-05-05T19:00:00+08:00",
+      "endDate": "2026-05-05T21:00:00+08:00",
+      "dateLabel": "2026.05.05",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-41/",
+      "venueName": "社團法人無礙玩家生活關懷協會（華南銀行樓上）",
+      "venueAddress": "高雄市三民區九如二路 150 號 4 樓之 1",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "賴志銘",
+          "company": "無礙玩家",
+          "title": "無礙玩家創辦人",
+          "bio": "罕病身障創業家\n勞動部職訓講師\n社團法人無礙玩家生活關懷協會 理事長\n致力於身障中高齡朋友的數位升級",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/FB_IMG_1727396199559%2520-%2520Lai%2520Jimmy_j5Te7in.jpg"
+        },
+        {
+          "name": "Philip Lau",
+          "company": "Thinkwider Co., Ltd.",
+          "title": "Managing Director",
+          "bio": "程式設計師，公司創辦人",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/IMG_2983%2520-%2520Philip%2520Lau-01_2zY0tf2.png"
+        },
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "Yahoo!",
+          "title": "Sr. Engineer",
+          "bio": "從 Android 2.3 時代開發到現在，Android 開發者。喜歡分享所學及技術，也喜歡摸索酷東西。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
+        },
+        {
+          "name": "mosquito joe",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/22448457_1493618057395602_7962331750880442309_n_9PgAUyY.jpg"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "Ka-iu 小吳",
+          "company": "",
+          "title": "Backend Engineer",
+          "bio": "低調和善的 I 人後端工程師\n正在練習把生活自動化\n熟 Java、C#、PHP、物件導向\n正在學 Golang、Python",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/FEZ%2520-%2520Ka-iu%2520Ngoo%2520%2528Ka-iu%2529_ZApT9pK.png"
+        }
+      ],
+      "sessions": [],
+      "issueNumber": 41
+    },
+    {
+      "id": 112212,
+      "title": "TOOCON #40",
+      "year": 2026,
+      "startDate": "2026-04-07T19:00:00+08:00",
+      "endDate": "2026-04-07T21:00:00+08:00",
+      "dateLabel": "2026.04.07",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-40/",
+      "venueName": "國泰高雄資訊開發中心（高雄軟體園區 B 棟）",
+      "venueAddress": "高雄市前鎮區復興四路 2 號 6 樓之 1",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "侯彥廷",
+          "company": "高雄市立圖書館",
+          "title": "資訊專員",
+          "bio": "高雄市立圖書館資訊專員\nhttps://www.facebook.com/yanting.hou",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/1774793746277%25402x%2520-%2520ERIC%2520CHENG_rD9tbx1.jpg"
+        },
+        {
+          "name": "Ben Lue",
+          "company": "康華網路科技（股）公司",
+          "title": "創辦人",
+          "bio": "多次創業者，有失敗、有成功\n喜歡旅遊、美食和開發程式",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/Gemini_Generated_Image_8d8zrk8d8zrk8d8z%2520-%2520Ben%2520Lue_aL6E3fw.png"
+        },
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "Yahoo!",
+          "title": "Sr. Engineer",
+          "bio": "從 Android 2.3 時代開發到現在，Android 開發者。喜歡分享所學及技術，也喜歡摸索酷東西。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
+        },
+        {
+          "name": "mosquito joe",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/22448457_1493618057395602_7962331750880442309_n_9PgAUyY.jpg"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "Ka-iu 小吳",
+          "company": "",
+          "title": "Backend Engineer",
+          "bio": "低調和善的 I 人後端工程師\n正在練習把生活自動化\n熟 Java、C#、PHP、物件導向\n正在學 Golang、Python",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/FEZ%2520-%2520Ka-iu%2520Ngoo%2520%2528Ka-iu%2529_ZApT9pK.png"
+        }
+      ],
+      "sessions": [],
+      "issueNumber": 40
+    },
+    {
+      "id": 112211,
+      "title": "TOOCON #39",
+      "year": 2026,
+      "startDate": "2026-03-10T19:00:00+08:00",
+      "endDate": "2026-03-10T21:00:00+08:00",
+      "dateLabel": "2026.03.10",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-39/",
+      "venueName": "國泰高雄資訊開發中心（高雄軟體園區 B 棟）",
+      "venueAddress": "高雄市前鎮區復興四路 2 號 6 樓之 1",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "Dena KE",
+          "company": "",
+          "title": "",
+          "bio": "6 年 Java 後端工程師，半年前開始導入 Claude 進行 AI 輔助開發。\n從日常 Coding、Debug 到系統設計，親身實測 AI 如何有效提升開發效率與程式碼品質。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/S__4284464_V0kPFaM.jpg"
+        },
+        {
+          "name": "王瑞宇",
+          "company": "",
+          "title": "",
+          "bio": "一個小小的軟體工程師",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/1767862523394%2520-%2520%25E7%258E%258B%25E7%2591%259E%25E5%25AE%2587_roGwJVg.jpg"
+        },
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "Yahoo!",
+          "title": "Sr. Engineer",
+          "bio": "從 Android 2.3 時代開發到現在，Android 開發者。喜歡分享所學及技術，也喜歡摸索酷東西。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
+        },
+        {
+          "name": "mosquito joe",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/22448457_1493618057395602_7962331750880442309_n_9PgAUyY.jpg"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "Ka-iu 小吳",
+          "company": "",
+          "title": "Backend Engineer",
+          "bio": "低調和善的 I 人後端工程師\n正在練習把生活自動化\n熟 Java、C#、PHP、物件導向\n正在學 Golang、Python",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/FEZ%2520-%2520Ka-iu%2520Ngoo%2520%2528Ka-iu%2529_ZApT9pK.png"
+        }
+      ],
+      "sessions": [],
+      "issueNumber": 39
+    },
+    {
+      "id": 112210,
+      "title": "TOOCON #38",
+      "year": 2026,
+      "startDate": "2026-02-03T19:00:00+08:00",
+      "endDate": "2026-02-03T21:00:00+08:00",
+      "dateLabel": "2026.02.03",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-38/",
+      "venueName": "國泰高雄資訊開發中心（高雄軟體園區 B 棟）",
+      "venueAddress": "高雄市前鎮區復興四路 2 號 6 樓之 1",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "Derek Hsu",
+          "company": "",
+          "title": "",
+          "bio": "中冠公司經理，前中鋼公司資訊處工程師，前趨勢科技QA工程師\\n\nMSc in Data Science, University of Southampton\\n\nFull Stack Engineer, Data Scientist.\n• Linkedin：https://www.linkedin.com/in/derekhsu/\n• Facebook：https://facebook.com/derekhsu.taiwan\n• 粉專：https://www.facebook.com/derekhsu.sports/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/Derrick%2520Yamamoto_cOEHxyQ.jpg"
+        },
+        {
+          "name": "Mario.Yu",
+          "company": "國泰人壽",
+          "title": "資深雲端開發工程師",
+          "bio": "現職國泰人壽，資深雲端開發工程師\nHello World Dev Conference 2025 講者 : 從失控幻覺到可控協作：我們是怎麼訓練 AI 副駕，而不是放任 Agent\nmopcon 2025 講者 : 當 AI 寫進 Production：從失控經驗到可治理的人機協作實戰\nmopcon 2024講者 : Keycloak 在跨國金融的身份授權與高可用架構設計",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/mario_%25E5%25B7%25A5%25E4%25BD%259C%25E5%258D%2580%25E5%259F%259F%25201_wIJThhg.png"
+        },
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "Yahoo!",
+          "title": "Sr. Engineer",
+          "bio": "從 Android 2.3 時代開發到現在，Android 開發者。喜歡分享所學及技術，也喜歡摸索酷東西。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
+        },
+        {
+          "name": "mosquito joe",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/22448457_1493618057395602_7962331750880442309_n_9PgAUyY.jpg"
+        },
+        {
+          "name": "Ka-iu 小吳",
+          "company": "",
+          "title": "Backend Engineer",
+          "bio": "低調和善的 I 人後端工程師\n正在練習把生活自動化\n熟 Java、C#、PHP、物件導向\n正在學 Golang、Python",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/FEZ%2520-%2520Ka-iu%2520Ngoo%2520%2528Ka-iu%2529_ZApT9pK.png"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        }
+      ],
+      "sessions": [],
+      "issueNumber": 38
+    },
+    {
+      "id": 110542,
+      "title": "TOOCON #37",
+      "year": 2026,
+      "startDate": "2026-01-06T19:00:00+08:00",
+      "endDate": "2026-01-06T21:00:00+08:00",
+      "dateLabel": "2026.01.06",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-37/",
+      "venueName": "國泰高雄資訊開發中心（高雄軟體園區 B 棟）",
+      "venueAddress": "高雄市前鎮區復興四路 2 號 6 樓之 1",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "阿星",
+          "company": "SOIC",
+          "title": "",
+          "bio": "業餘的工程師",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/IMG_8621%2520-%2520Lu%2520Lanss_cJVwYRe.jpeg"
+        },
+        {
+          "name": "Philip Lau",
+          "company": "Thinkwider Co., Ltd.",
+          "title": "Managing Director",
+          "bio": "程式設計師，公司創辦人",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/IMG_2983%2520-%2520Philip%2520Lau-01_2zY0tf2.png"
+        },
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "Yahoo!",
+          "title": "Sr. Engineer",
+          "bio": "從 Android 2.3 時代開發到現在，Android 開發者。喜歡分享所學及技術，也喜歡摸索酷東西。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
+        },
+        {
+          "name": "mosquito joe",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/22448457_1493618057395602_7962331750880442309_n_9PgAUyY.jpg"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "Ka-iu 小吳",
+          "company": "",
+          "title": "Backend Engineer",
+          "bio": "低調和善的 I 人後端工程師\n正在練習把生活自動化\n熟 Java、C#、PHP、物件導向\n正在學 Golang、Python",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/FEZ%2520-%2520Ka-iu%2520Ngoo%2520%2528Ka-iu%2529_ZApT9pK.png"
+        }
+      ],
+      "sessions": [],
+      "issueNumber": 37
+    },
+    {
+      "id": 108212,
+      "title": "TOOCON #36",
+      "year": 2025,
+      "startDate": "2025-12-09T19:00:00+08:00",
+      "endDate": "2025-12-09T21:00:00+08:00",
+      "dateLabel": "2025.12.09",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-36/",
+      "venueName": "新加坡商鈦坦科技高雄辦公室（國泰高雄商業大樓）",
+      "venueAddress": "高雄市三民區九如一路 502 號 28 樓",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "張哲嘉",
+          "company": "",
+          "title": "",
+          "bio": "前端工程師\nLinkedin: https://www.linkedin.com/in/zhejiazhang\nYoutube: https://youtube.com/@zjtech-cl6wk",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/495310337_9953693954675754_5010536540469594948_n%2520-%2520%25E5%25BC%25B5%25E5%2593%25B2%25E5%2598%2589%25EF%25BC%2588Zhe-Jia%2520Zhang%25EF%25BC%2589_MHdJlkr.jpg"
+        },
+        {
+          "name": "饅頭和他的快樂夥伴",
+          "company": "",
+          "title": "",
+          "bio": "饅頭與身邊一群參加 iThome 寫到上癮的鐵人們的聚集地，我們定義了一個名為「饅頭和他的快樂夥伴」的講者實體，其資料結構為集合 (Set)，並由五個不可變動的元素組成。members = setOf(\"饅頭\", \"章魚燒\", \"瑞元\", \"維廷\", \"喬閔\")",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/ChatGPT%2520Image%25202025%25E5%25B9%25B410%25E6%259C%258823%25E6%2597%25A5%2520%25E4%25B8%258B%25E5%258D%258804_39_11%2520-%2520%25E7%25AB%25A0%25E9%25AD%259A%25E7%2587%2592_dkIWxer.png"
+        },
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "Yahoo!",
+          "title": "Sr. Engineer",
+          "bio": "從 Android 2.3 時代開發到現在，Android 開發者。喜歡分享所學及技術，也喜歡摸索酷東西。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
+        },
+        {
+          "name": "mosquito joe",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/22448457_1493618057395602_7962331750880442309_n_9PgAUyY.jpg"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "Ka-iu 小吳",
+          "company": "",
+          "title": "Backend Engineer",
+          "bio": "低調和善的 I 人後端工程師\n正在練習把生活自動化\n熟 Java、C#、PHP、物件導向\n正在學 Golang、Python",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/FEZ%2520-%2520Ka-iu%2520Ngoo%2520%2528Ka-iu%2529_ZApT9pK.png"
+        }
+      ],
+      "sessions": [],
+      "issueNumber": 36
+    },
+    {
+      "id": 106290,
+      "title": "TOOCON #35",
+      "year": 2025,
+      "startDate": "2025-11-04T19:00:00+08:00",
+      "endDate": "2025-11-04T21:00:00+08:00",
+      "dateLabel": "2025.11.04",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-35/",
+      "venueName": "新加坡商鈦坦科技高雄辦公室（國泰高雄商業大樓）",
+      "venueAddress": "高雄市三民區九如一路 502 號 28 樓",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "XC",
+          "company": "GDG on Campus National University of Kaohsiung",
+          "title": "Organizer",
+          "bio": "自從大二接觸 GDSC 便遊走在社群及年會當中的資工大四生。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/XC_%25E5%25B7%25A5%25E4%25BD%259C%25E5%258D%2580%25E5%259F%259F%25201_qDdCN7S.png"
+        },
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "Yahoo!",
+          "title": "Sr. Engineer",
+          "bio": "從 Android 2.3 時代開發到現在，Android 開發者。喜歡分享所學及技術，也喜歡摸索酷東西。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
+        },
+        {
+          "name": "mosquito joe",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/22448457_1493618057395602_7962331750880442309_n_9PgAUyY.jpg"
+        },
+        {
+          "name": "Renata Kao",
+          "company": "國泰金融控股股份有限公司",
+          "title": "專案管理師",
+          "bio": "GDG Kaohsiung 新入群組織者｜ 從行銷人到 PM ｜ENFP 靈魂行動派\n橫跨人才招募與社群活動，致力打造開發者與職涯人才的橋樑\n今年新加入 GDG 高雄團隊，持續點燃高雄技術社群的連結與火花",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/blob_t2v3SED"
+        }
+      ],
+      "sessions": [],
+      "issueNumber": 35
+    },
+    {
+      "id": 101593,
+      "title": "TOOCON #34",
+      "year": 2025,
+      "startDate": "2025-10-14T19:00:00+08:00",
+      "endDate": "2025-10-14T21:00:00+08:00",
+      "dateLabel": "2025.10.14",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-34/",
+      "venueName": "新加坡商鈦坦科技高雄辦公室（國泰高雄商業大樓）",
+      "venueAddress": "高雄市三民區九如一路 502 號 28 樓",
+      "summary": "TOOCON 介紹TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。從 2023 年開始，每個月第二週的星期二...",
+      "speakers": [
+        {
+          "name": "吳品毅 A-mi",
+          "company": "敦謙國際智能股份有限公司 - Hexa",
+          "title": "研發經理",
+          "bio": "敦謙國際 - Hexa 旅宿通路管理系統 研發經理\n2025敏捷大賞 - 敏捷傳教士\n一個愛跑社群愛分享的人",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/49834120_2427604920587516_4697769669983993856_n%2520-%2520%25E5%2590%25B3%25E5%2593%2581%25E6%25AF%2585_G3mCGJ4.jpg"
+        },
+        {
+          "name": "Shan",
+          "company": "TWCSA / vLAB Online",
+          "title": "營運組 組長",
+          "bio": "當前擔任資安產品工程師，專注於端點防護（ EDR / MDR ）、威脅偵測與攻防實戰應用，協助企業導入兼具效率與效能的資安防護架構，涵蓋前期技術諮詢、解決方案設計、導入落地與持續性策略優化。具備超過 16 年資安與網路整合經驗，擅長依據企業規模與產業特性，設計符合治理與合規要求的資安管理制度與防護流程，強化企業整體風險掌控能力。\n推動資安從技術議題躍升為組織文化與治理核心。持續關注攻擊趨勢與技術演進，並於社群平台分享第一線觀察與洞察，期盼攜手更多夥伴共創穩健資安生態與信任環境。\nhttps://www.facebook.com/people/VLAB-Online-ICT-SecOps/61566137267368/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/350828823_656552442953013_9087602627455905277_n%2520-%2520Chengshan%2520Lin%2520%2528Shan%2529_DXqy4EP.jpg"
+        },
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "Yahoo!",
+          "title": "Sr. Engineer",
+          "bio": "從 Android 2.3 時代開發到現在，Android 開發者。喜歡分享所學及技術，也喜歡摸索酷東西。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
+        },
+        {
+          "name": "mosquito joe",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/22448457_1493618057395602_7962331750880442309_n_9PgAUyY.jpg"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "Renata Kao",
+          "company": "國泰金融控股股份有限公司",
+          "title": "專案管理師",
+          "bio": "GDG Kaohsiung 新入群組織者｜ 從行銷人到 PM ｜ENFP 靈魂行動派\n橫跨人才招募與社群活動，致力打造開發者與職涯人才的橋樑\n今年新加入 GDG 高雄團隊，持續點燃高雄技術社群的連結與火花",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/blob_t2v3SED"
+        }
+      ],
+      "sessions": [],
+      "issueNumber": 34
+    },
+    {
+      "id": 99270,
+      "title": "TOOCON #33",
+      "year": 2025,
+      "startDate": "2025-09-09T19:00:00+08:00",
+      "endDate": "2025-09-09T21:00:00+08:00",
+      "dateLabel": "2025.09.09",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-33/",
+      "venueName": "新加坡商鈦坦科技高雄辦公室（國泰高雄商業大樓）",
+      "venueAddress": "高雄市三民區九如一路 502 號 28 樓",
+      "summary": "TOOCON 介紹TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。從 2023 年開始，每個月第二週的星期二...",
+      "speakers": [
+        {
+          "name": "周呈陽 EricccTaiwan",
+          "company": "成大電通所",
+          "title": "新鮮的肝",
+          "bio": "成大電通所碩畢、系統軟體愛好者、新鮮的肝",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/blob_QKgIYkQ"
+        },
+        {
+          "name": "Coach Ella",
+          "company": "Ella's Global Network (Discord)",
+          "title": "Talent Development Coach",
+          "bio": "12+年加拿大業界經驗\n大部份時間在遊戲界打滾\n為了幫助更多人\n近年來轉為人才培育教練\n幫助大家發揮真正的潛能\nhttps://ellaexcellence.carrd.co/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/blob_ZJaX0gx"
+        },
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "Yahoo!",
+          "title": "Sr. Engineer",
+          "bio": "從 Android 2.3 時代開發到現在，Android 開發者。喜歡分享所學及技術，也喜歡摸索酷東西。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
+        },
+        {
+          "name": "mosquito joe",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/22448457_1493618057395602_7962331750880442309_n_9PgAUyY.jpg"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "Renata Kao",
+          "company": "國泰金融控股股份有限公司",
+          "title": "專案管理師",
+          "bio": "GDG Kaohsiung 新入群組織者｜ 從行銷人到 PM ｜ENFP 靈魂行動派\n橫跨人才招募與社群活動，致力打造開發者與職涯人才的橋樑\n今年新加入 GDG 高雄團隊，持續點燃高雄技術社群的連結與火花",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/blob_t2v3SED"
+        }
+      ],
+      "sessions": [],
+      "issueNumber": 33
+    },
+    {
+      "id": 94527,
+      "title": "TOOCON #32",
+      "year": 2025,
+      "startDate": "2025-08-05T19:00:00+08:00",
+      "endDate": "2025-08-05T21:00:00+08:00",
+      "dateLabel": "2025.08.05",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-32/",
+      "venueName": "Second Space by Cubeworks",
+      "venueAddress": "高雄市新興區中山一路12之5號",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "廖洧杰",
+          "company": "六角學院",
+          "title": "校長",
+          "bio": "- 六角學院執行長\n- 高雄火箭隊前端教練",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/474041779_9472182622801298_985590766243742041_n%2520%25283%2529%2520-%2520%25E5%25BB%2596%25E6%25B4%25A7%25E6%259D%25B0_2GYByXR.jpg"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "mosquito joe",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/22448457_1493618057395602_7962331750880442309_n_9PgAUyY.jpg"
+        },
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "Yahoo!",
+          "title": "Sr. Engineer",
+          "bio": "從 Android 2.3 時代開發到現在，Android 開發者。喜歡分享所學及技術，也喜歡摸索酷東西。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "7:00 PM",
+          "title": "開場 - 戴維廷 Andy",
+          "description": "介紹 GDG 高雄和 TOOCON。如果有高雄程式相關社群，或者公司徵才需要實體宣傳，歡迎使用臉書訊息與我連絡，知道連結的朋友直接修改投影片就好。",
+          "dayTitle": "Second Space - 二樓",
+          "isIntro": true
+        },
+        {
+          "time": "7:10 PM",
+          "title": "用 AI 寫程式解決問題 - 以公司遇到的痛點為例 - 洧杰",
+          "description": "隨著公司組織規模變得越變越大，許多公務流程也會變得更加繁瑣，究竟該如何透過 AI 來改善工作品質，從「努力工作」升級為「聰明工作」？本議程將透過自家公司案例來分享實務案例，並與團隊夥伴共同逐步導入 AI 流程",
+          "dayTitle": "Second Space - 二樓",
+          "isIntro": false
+        },
+        {
+          "time": "8:10 PM",
+          "title": "徵求講者，歡迎填表單",
+          "description": "https://forms.gle/Vv8s2NkSrttMyaS88",
+          "dayTitle": "Second Space - 二樓",
+          "isIntro": false
+        },
+        {
+          "time": "9:00 PM",
+          "title": "活動結束",
+          "description": "下次再見",
+          "dayTitle": "Second Space - 二樓",
+          "isIntro": false
+        }
+      ],
+      "issueNumber": 32
+    },
+    {
+      "id": 94526,
+      "title": "TOOCON #31",
+      "year": 2025,
+      "startDate": "2025-07-08T19:00:00+08:00",
+      "endDate": "2025-07-08T21:00:00+08:00",
+      "dateLabel": "2025.07.08",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-31/",
+      "venueName": "Second Space by Cubeworks",
+      "venueAddress": "高雄市新興區中山一路12之5號",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "黃立仁 Aaron Ng",
+          "company": "",
+          "title": "",
+          "bio": "AI 研發工程師",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-aaron_ng_uJ567kC.png"
+        },
+        {
+          "name": "吳品毅 A-mi",
+          "company": "敦謙國際智能股份有限公司 - Hexa",
+          "title": "研發經理",
+          "bio": "敦謙國際 - Hexa 旅宿通路管理系統 研發經理\n2025敏捷大賞 - 敏捷傳教士\n一個愛跑社群愛分享的人",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/49834120_2427604920587516_4697769669983993856_n%2520-%2520%25E5%2590%25B3%25E5%2593%2581%25E6%25AF%2585_G3mCGJ4.jpg"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "mosquito joe",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/22448457_1493618057395602_7962331750880442309_n_9PgAUyY.jpg"
+        },
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "Yahoo!",
+          "title": "Sr. Engineer",
+          "bio": "從 Android 2.3 時代開發到現在，Android 開發者。喜歡分享所學及技術，也喜歡摸索酷東西。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "7:00 PM",
+          "title": "開場 - 戴維廷 Andy",
+          "description": "介紹 GDG 高雄和 TOOCON。如果有高雄程式相關社群，或者公司徵才需要實體宣傳，歡迎使用臉書訊息與我連絡，知道連結的朋友直接修改投影片就好。",
+          "dayTitle": "Second Space - 二樓",
+          "isIntro": true
+        },
+        {
+          "time": "7:10 PM",
+          "title": "撥開 LLM 的黑盒子：從 AI 發展史到語意空間探索 - 黃立仁（Aaron）",
+          "description": "面對 Claude、Gemini 等大型語言模型時，常被其「黑盒子」特性所困惑，彷彿AI已超越人類認知邊界。然而，這是一種錯覺。\n\n從人本歷史角度出發，結合數學理論、資訊科技與工程技術的發展脈絡，從 ANN、CNN、LSTM 到 Transformer 的演進歷程，我們會發現 AI 模型並未脫離人類認知框架，而 LLM 是來探索人類這個黑盒子的運作機制。",
+          "dayTitle": "Second Space - 二樓",
+          "isIntro": false
+        },
+        {
+          "time": "8:10 PM",
+          "title": "DDD + Event Storming 領域驅動設計落地與實踐 - 吳品毅（A-mi）",
+          "description": "你是否曾經遇到這樣的情況？PM口頭敘述了需求，給了一份企劃書，並希望你創建一個完整的系統，但對於系統行為的細節卻不夠詳細？你只能一項一項的去確認並完善系統。\n\nDDD + Event Storming 可以幫助我們使用共同的語言來設計整個系統，巧妙地將 PM 的規格、設計師的 UX 以及工程師的系統緊密結合。我將分享 Hexa Booking System 的經驗，告訴大家如何將這些技巧落地並實踐。",
+          "dayTitle": "Second Space - 二樓",
+          "isIntro": false
+        },
+        {
+          "time": "9:00 PM",
+          "title": "活動結束",
+          "description": "下次再見",
+          "dayTitle": "Second Space - 二樓",
+          "isIntro": false
+        }
+      ],
+      "issueNumber": 31
+    },
+    {
+      "id": 94525,
+      "title": "TOOCON #30",
+      "year": 2025,
+      "startDate": "2025-06-10T19:00:00+08:00",
+      "endDate": "2025-06-10T21:00:00+08:00",
+      "dateLabel": "2025.06.10",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-30/",
+      "venueName": "Second Space",
+      "venueAddress": "高雄市新興區中山一路12之5號",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "賴泓瑋",
+          "company": "高雄科技大學-資工系",
+          "title": "黑客松生存專家 / Mamba 飼育員（研究中）",
+          "bio": "大家好，我是資工系的大三學生，熱愛技術與實作，至今已參加過超過 20 場大小型黑客松。\n從 Next.js 前端開發、Docker 部署，到深度學習模型設計與 CUDA 加速，都有實戰經驗。\n目前專注於模型加速的研究，特別對新興的 Mamba 架構著迷不已，深入探索它在效能與記憶機制上的潛力。\n同時也在研究如何透過 Chebyshev 多項式進行離散化，以加速矩陣運算——希望能讓模型在各種平台上更快、更輕、更實用！\nhttps://www.linkedin.com/in/%E6%B3%93%E7%91%8B-%E8%B3%B4-4a19212b6/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/S__58155027_TbCKUfP.jpg"
+        },
+        {
+          "name": "陳俊尹 Lays",
+          "company": "",
+          "title": "後端工程師",
+          "bio": "後端工程師，熟悉 Typescript 與 Firebase 後端\n喜歡用快速原型探索各種技術可能性",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E9%2599%25B3%25E4%25BF%258A%25E5%25B0%25B9_1_bv4ly2a.jpeg"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "mosquito joe",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/22448457_1493618057395602_7962331750880442309_n_9PgAUyY.jpg"
+        },
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "Yahoo!",
+          "title": "Sr. Engineer",
+          "bio": "從 Android 2.3 時代開發到現在，Android 開發者。喜歡分享所學及技術，也喜歡摸索酷東西。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "7:00 PM",
+          "title": "開場 - 戴維廷 Andy",
+          "description": "介紹 GDG 高雄和 TOOCON。如果有高雄程式相關社群，或者公司徵才需要實體宣傳，歡迎使用臉書訊息與我連絡，知道連結的朋友直接修改投影片就好。",
+          "dayTitle": "Second Space - 二樓",
+          "isIntro": true
+        },
+        {
+          "time": "7:10 PM",
+          "title": "讓 Mamba 輕盈飛奔在 Jetson：從理論到極限實作 - 賴泓瑋",
+          "description": "帶大家認識深度學習界的明日之星——Mamba！\n\n它有潛力顛覆 Transformer 霸權，那麼它到底怎麼運作？\n\n本場將從概念出發，帶你從無到有理解 Mamba 架構的核心原理。\n\n更進一步，我們也會實作探討：如何將這類原本僅支援 server 的重量級模型，成功部署到 Jetson 等邊緣設備上？\n\n對於深度學習或是邊緣運算有興趣的你，絕對不能錯過！",
+          "dayTitle": "Second Space - 二樓",
+          "isIntro": false
+        },
+        {
+          "time": "8:10 PM",
+          "title": "從黑客松出發 : 用 IOT 控制器製作可互動彈跳球 - 陳俊尹 / Lays",
+          "description": "回顧在陌生平台上，一天內做出互動原型的快速開發挑戰",
+          "dayTitle": "Second Space - 二樓",
+          "isIntro": false
+        },
+        {
+          "time": "9:00 PM",
+          "title": "活動結束",
+          "description": "下次再見",
+          "dayTitle": "Second Space - 二樓",
+          "isIntro": false
+        }
+      ],
+      "issueNumber": 30
+    },
+    {
+      "id": 94524,
+      "title": "TOOCON #29",
+      "year": 2025,
+      "startDate": "2025-05-06T19:00:00+08:00",
+      "endDate": "2025-05-06T21:00:00+08:00",
+      "dateLabel": "2025.05.06",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-29/",
+      "venueName": "Second Space by Cubeworks",
+      "venueAddress": "高雄市新興區中山一路12之5號",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "張喬閔",
+          "company": "University of Liverpool",
+          "title": "Data science and ai",
+          "bio": "工作約五年經驗，主要從事國際 B2B 銷售與參展採購，但其實與數據與工程師密切合作，包括日常決策、平台溝通建立、流程優化與系統建議。最終希望轉換職涯方向，因此前往 University of Liverpool 攻讀 Data Science and AI 碩士。希望藉由分享第一手資訊，讓更多人能參考。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/chiao%2520min%2520chang%25200421%2520-%2520chiao%2520min%2520chang_eJgqHD3.png"
+        },
+        {
+          "name": "mosquito joe",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/22448457_1493618057395602_7962331750880442309_n_9PgAUyY.jpg"
+        },
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "Yahoo!",
+          "title": "Sr. Engineer",
+          "bio": "從 Android 2.3 時代開發到現在，Android 開發者。喜歡分享所學及技術，也喜歡摸索酷東西。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "7:00 PM",
+          "title": "開場 - 戴維廷 Andy",
+          "description": "介紹 GDG 高雄和 TOOCON。如果有高雄程式相關社群，或者公司徵才需要實體宣傳，歡迎使用臉書訊息與我連絡，知道連結的朋友直接修改投影片就好。",
+          "dayTitle": "Second Space - 二樓",
+          "isIntro": true
+        },
+        {
+          "time": "7:10 PM",
+          "title": "用 Firebase Studio 製作和發佈 TOOCON 官網 - 戴維廷 Andy",
+          "description": "toocon.org 這個網域我從 2023 年 2 月購買，但是一直沒時間把官網完成，但現在我們有 Firebase Studio，到底 Firebase Studio 會不會成為 MVP 呢？",
+          "dayTitle": "Second Space - 二樓",
+          "isIntro": false
+        },
+        {
+          "time": "8:10 PM",
+          "title": "University of Liverpool Data Science and AI Master 轉職之旅",
+          "description": "開箱 University of Liverpool Data Science and AI 碩士實際學習歷程，包括課程方向介紹、實作專案（課堂作業）、碩士論文：信用卡詐欺偵測（使用三個機器學習模型組成 soft voting），以及校內外資源探索與產業交流經驗分享。",
+          "dayTitle": "Second Space - 二樓",
+          "isIntro": false
+        },
+        {
+          "time": "9:00 PM",
+          "title": "活動結束",
+          "description": "下次再見",
+          "dayTitle": "Second Space - 二樓",
+          "isIntro": false
+        }
+      ],
+      "issueNumber": 29
+    },
+    {
+      "id": 91672,
+      "title": "TOOCON #28",
+      "year": 2025,
+      "startDate": "2025-04-08T19:00:00+08:00",
+      "endDate": "2025-04-08T21:00:00+08:00",
+      "dateLabel": "2025.04.08",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-28/",
+      "venueName": "高雄85大樓19樓 大港創艦 MEGABAY",
+      "venueAddress": "高雄市苓雅區自強三路5號",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "卡斯伯",
+          "company": "",
+          "title": "",
+          "bio": "六角學院共同創辦人\n前端開發者\n六屆 IT 鐵人邦獲選紀錄",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/D20220125%252001%2520%25E7%258E%258B%25E5%25BF%2597%25E8%25AA%25A0%25202897%2520-%2520%25E7%258E%258B%25E5%25BF%2597%25E8%25AA%25A0_1_gANMH7T.jpg"
+        },
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "Yahoo!",
+          "title": "Sr. Engineer",
+          "bio": "從 Android 2.3 時代開發到現在，Android 開發者。喜歡分享所學及技術，也喜歡摸索酷東西。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "mosquito joe",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/22448457_1493618057395602_7962331750880442309_n_9PgAUyY.jpg"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "7:00 PM",
+          "title": "開場 - 戴維廷 Andy",
+          "description": "介紹 GDG 高雄和 TOOCON。如果有高雄程式相關社群，或者公司徵才需要實體宣傳，歡迎使用臉書訊息與我連絡，知道連結的朋友直接修改投影片就好。",
+          "dayTitle": "飛行甲板",
+          "isIntro": true
+        },
+        {
+          "time": "7:10 PM",
+          "title": "在本機運行 Gemma 3 模型、MCP Server - 卡斯伯",
+          "description": "如何促成國際數位合作、一同開發META遊戲、使用AI工具創作遊戲內容",
+          "dayTitle": "飛行甲板",
+          "isIntro": false
+        },
+        {
+          "time": "8:10 PM",
+          "title": "快快樂樂學習命令列 - Ray Yuan Liu",
+          "description": "分享地震及防災相關軟體的開發過程，遇到的困難，困難的克服過程等。",
+          "dayTitle": "飛行甲板",
+          "isIntro": false
+        },
+        {
+          "time": "9:00 PM",
+          "title": "活動結束",
+          "description": "下次再見",
+          "dayTitle": "飛行甲板",
+          "isIntro": false
+        }
+      ],
+      "issueNumber": 28
+    },
+    {
+      "id": 86560,
+      "title": "TOOCON #27",
+      "year": 2025,
+      "startDate": "2025-03-04T19:00:00+08:00",
+      "endDate": "2025-03-04T21:00:00+08:00",
+      "dateLabel": "2025.03.04",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-27/",
+      "venueName": "高雄85大樓19樓 大港創艦 MEGABAY",
+      "venueAddress": "高雄市苓雅區自強三路5號",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "YuYu1015",
+          "company": "ExpTech Studio",
+          "title": "ExpTech",
+          "bio": "YuYu1015 是個 21 歲的普通大學生，目前就讀於高雄科技大學的電機工程系，喜愛開發地震防災相關應用程式（DPIP）的他，現在也同時作為全端工程師，就職於 ExpTech 探索科技。\nYuYu1015 is a 21-year-old university student currently studying in the Department of Electrical Engineering at National Kaohsiung University of Science and Technology (NKUST). Passionate about developing earthquake disaster prevention applications (DPIP), he is also working as a full stack engineer at ExpTech, Ltd.",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/chen-yu-guo_kVU8e2V.jpg"
+        },
+        {
+          "name": "楊崇侑",
+          "company": "",
+          "title": "META GAMI 臺灣區負責人/時空印記－台日戀想  負責人/奧德賽創藝工作室-導演",
+          "bio": "目前專注於文化創意與數位創新領域，透過創新方法將小眾文化轉化為現代化體驗，打造出兼具教育與娛樂價值的文化活動與數位導覽體驗。\n近年開發了多項數位導覽體驗：AR、MR互動體驗，將文化與科技結合，開拓新型態的文化傳播方式。METACITY遊戲引擎-雲端體驗系統\n專案經歷與成就\n2024 MWC世界行動通訊大會 - 4YFN臺灣區展示-遊戲展示\n2024 Gitex Expand North Star 2024 X TTA 臺灣新創館-遊戲展示\n2024 Compdeep與高雄市舊城文化協會合作備忘錄簽約 - 國際合作\n2023 公益創新徵案100 - 擔任計畫共同主持人，成功通過兩階段評選\n2023 智在家鄉數位社會創新競賽 - 擔任聯發科技計畫主持人，項目入圍\n2023 數位服務據點推動計畫 - 擔任T大使計畫主持人，推動數位轉型",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E6%25A5%258A%25E5%25B4%2587%25E4%25BE%2591_800_1R6d1AT.png"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "mosquito joe",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/22448457_1493618057395602_7962331750880442309_n_9PgAUyY.jpg"
+        },
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "Yahoo!",
+          "title": "Sr. Engineer",
+          "bio": "從 Android 2.3 時代開發到現在，Android 開發者。喜歡分享所學及技術，也喜歡摸索酷東西。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "7:00 PM",
+          "title": "開場 - 戴維廷 Andy",
+          "description": "介紹 GDG 高雄和 TOOCON。如果有高雄程式相關社群，或者公司徵才需要實體宣傳，歡迎使用臉書訊息與我連絡，知道連結的朋友直接修改投影片就好。",
+          "dayTitle": "飛行甲板",
+          "isIntro": true
+        },
+        {
+          "time": "7:10 PM",
+          "title": "文化結合AI與虛擬遊戲 - 楊崇侑",
+          "description": "如何促成國際數位合作、一同開發META遊戲、使用AI工具創作遊戲內容",
+          "dayTitle": "飛行甲板",
+          "isIntro": false
+        },
+        {
+          "time": "8:10 PM",
+          "title": "地震及防災軟體的開發 - YuYu1015",
+          "description": "分享地震及防災相關軟體的開發過程，遇到的困難，困難的克服過程等。",
+          "dayTitle": "飛行甲板",
+          "isIntro": false
+        },
+        {
+          "time": "9:00 PM",
+          "title": "活動結束",
+          "description": "下次再見",
+          "dayTitle": "飛行甲板",
+          "isIntro": false
+        }
+      ],
+      "issueNumber": 27
+    },
+    {
+      "id": 82674,
+      "title": "TOOCON #26",
+      "year": 2025,
+      "startDate": "2025-02-04T19:00:00+08:00",
+      "endDate": "2025-02-04T21:00:00+08:00",
+      "dateLabel": "2025.02.04",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-26/",
+      "venueName": "高雄85大樓19樓 大港創艦 MEGABAY",
+      "venueAddress": "高雄市苓雅區自強三路5號",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "Lovena Huang (Piano)",
+          "company": "",
+          "title": "",
+          "bio": "卓著傳媒教學部副總 \\ 中華亞太交流音樂協會常務監事 \\ AlAA 會員\n\nYouTube 頻道 - SunoAI Musical Studio\nhttps://www.youtube.com/@lovenaaimusic",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/Lovena%2520Huang_0WHeL5w.jpg"
+        },
+        {
+          "name": "Chi",
+          "company": "",
+          "title": "摸索方向的打雜工",
+          "bio": "主要關注 ASP.NET.CORE, JS, PYTHON 的超菜鳥",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E9%2583%25AD%25E5%25B0%258F_OhrW4pd.jpg"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "mosquito joe",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/22448457_1493618057395602_7962331750880442309_n_9PgAUyY.jpg"
+        },
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "Yahoo!",
+          "title": "Sr. Engineer",
+          "bio": "從 Android 2.3 時代開發到現在，Android 開發者。喜歡分享所學及技術，也喜歡摸索酷東西。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "7:00 PM",
+          "title": "開場 - 戴維廷 Andy",
+          "description": "介紹 GDG 高雄和 TOOCON。如果有高雄程式相關社群，或者公司徵才需要實體宣傳，歡迎使用臉書訊息與我連絡，知道連結的朋友直接修改投影片就好。",
+          "dayTitle": "飛行甲板",
+          "isIntro": true
+        },
+        {
+          "time": "7:10 PM",
+          "title": "AI 分身與數字人 - Lovena Huang (Piano)",
+          "description": "利用簡易工具來訓練臉部模型及聲音克隆創造自己AI分身的形象",
+          "dayTitle": "飛行甲板",
+          "isIntro": false
+        },
+        {
+          "time": "8:10 PM",
+          "title": "我所知道的開發者工具 - Chi",
+          "description": "主要關注 ASP.NET.CORE, JS, PYTHON 的超菜鳥",
+          "dayTitle": "飛行甲板",
+          "isIntro": false
+        },
+        {
+          "time": "9:00 PM",
+          "title": "活動結束",
+          "description": "下次再見",
+          "dayTitle": "飛行甲板",
+          "isIntro": false
+        }
+      ],
+      "issueNumber": 26
+    },
+    {
+      "id": 80553,
+      "title": "TOOCON #25",
+      "year": 2025,
+      "startDate": "2025-01-07T19:00:00+08:00",
+      "endDate": "2025-01-07T21:00:00+08:00",
+      "dateLabel": "2025.01.07",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-25/",
+      "venueName": "大港創艦 MEGABAY（高雄 85 大樓 19 樓）",
+      "venueAddress": "高雄市苓雅區自強三路5號",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "Khan",
+          "company": "OakMega",
+          "title": "Cofounder",
+          "bio": "創業中的工程師\n熱愛各種軟硬技術和各種程式語言",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/12389E7E-C4E3-4F9F-9821-6483A4432E31%2520-%2520Khan%2520L_GwZhwEt.JPG"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "mosquito joe",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/22448457_1493618057395602_7962331750880442309_n_9PgAUyY.jpg"
+        },
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "Yahoo!",
+          "title": "Sr. Engineer",
+          "bio": "從 Android 2.3 時代開發到現在，Android 開發者。喜歡分享所學及技術，也喜歡摸索酷東西。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "7:00 PM",
+          "title": "開場 - 戴維廷 Andy",
+          "description": "介紹 GDG 高雄和 TOOCON。如果有高雄程式相關社群，或者公司徵才需要實體宣傳，歡迎使用臉書訊息與我連絡，知道連結的朋友直接修改投影片就好。",
+          "dayTitle": "飛行甲板",
+          "isIntro": true
+        },
+        {
+          "time": "7:10 PM",
+          "title": "回到 NVDA 一股 0.5 USD 的時代看看語意理解模型 - Khan",
+          "description": "LLM 很強勢，HuggingFace 讓我們 10 行 Code 就能跑 local GenAI，再 10 行 Code 就能做 Embedding。\n這次讓我們回到 2015 年，看看那個年代的工程師是怎麼善用 Intent Classification、Name Entity Recognition、Slot Filling、Word2Vec、LSTM 等上一代技術來做到語意理解模型。",
+          "dayTitle": "飛行甲板",
+          "isIntro": false
+        },
+        {
+          "time": "8:10 PM",
+          "title": "GDG 高雄在做什麼 - 戴維廷 AndyAWD",
+          "description": "GDG 高雄，一個一年在高雄辦十八場軟體社群活動的神秘組織你知道 GDG 高雄的組織者平常在做什麼嗎？\n你知道 GDG 高雄今年正在找組織者嗎？\n\n今晚大劇透！",
+          "dayTitle": "飛行甲板",
+          "isIntro": false
+        },
+        {
+          "time": "9:00 PM",
+          "title": "活動結束",
+          "description": "下次再見",
+          "dayTitle": "飛行甲板",
+          "isIntro": false
+        }
+      ],
+      "issueNumber": 25
+    },
+    {
+      "id": 70344,
+      "title": "TOOCON #24",
+      "year": 2024,
+      "startDate": "2024-12-10T19:00:00+08:00",
+      "endDate": "2024-12-10T21:00:00+08:00",
+      "dateLabel": "2024.12.10",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-24/",
+      "venueName": "新加坡商鈦坦科技高雄辦公室（國泰高雄商業大樓）",
+      "venueAddress": "高雄市三民區九如一路 502 號 28 樓",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "陳葵懋 Ian Chen",
+          "company": "K.NET",
+          "title": "",
+          "bio": "微軟 AI 人工智慧最有價值專家（MVP），同時也是微軟認證講師（MCT）。\n熟悉 .NET、Azure 、容器化、Azure OpenAI 與生成式AI應用解決方案，曾任微軟 TechDay、Devdays、MWC、MOPCON 等研討會講師。\n共同著作：\nLangChain 奇幻旅程：OpenAI x Gemini x 多模態應用開發指南\n極速 ChatGPT 開發者兵器指南：跨界整合 Prompt Flow、LangChain 與 Semantic Kernel 框架\n駕馭 ChatGPT 4: 探索 Azure OpenAI 與 Cognitive Service for Language 開發實踐 （使用 .NET 與 Node.js）",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/ian%2520-%2520Ian%2520Chen_KWHDXqT.jpg"
+        },
+        {
+          "name": "Jun",
+          "company": "",
+          "title": "全端軟體開發者",
+          "bio": "想當前端的後端工程師，以數位遊牧為目標的玩家。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/avatar-0008f0c3%2520%25281%2529%2520-%2520Jun%2520Zhang%2520%2528Jun%2529_76Hz9fT.png"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "mosquito joe",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/22448457_1493618057395602_7962331750880442309_n_9PgAUyY.jpg"
+        },
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "Yahoo!",
+          "title": "Sr. Engineer",
+          "bio": "從 Android 2.3 時代開發到現在，Android 開發者。喜歡分享所學及技術，也喜歡摸索酷東西。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "7:00 PM",
+          "title": "開場 - 戴維廷 Andy",
+          "description": "介紹 GDG 高雄和 TOOCON。如果有高雄程式相關社群，或者公司徵才需要實體宣傳，歡迎使用臉書訊息與我連絡，知道連結的朋友直接修改投影片就好。",
+          "dayTitle": "TOOCON",
+          "isIntro": true
+        },
+        {
+          "time": "7:10 PM",
+          "title": "AI Agent 初體驗 - 陳葵懋/Ian Chen",
+          "description": "生成式AI熱潮從文字生成發展至近期開始被討論觀注的AI Agent議題，那什麼是AI Agent，該怎麼做AI Agent，AI Agent與過去的GPTs，外掛Plugins有什麼差異，AI Agent 真的很神嗎 , 透過範例來了解AI Agent的實作過程以及解答上述疑惑",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        },
+        {
+          "time": "8:10 PM",
+          "title": "用 uniapp 來斂財 - Jun",
+          "description": "一個亂七八糟功能卻非常多的跨平台框架，其實非常適合只需要能上線的客戶。當然，肯定不適合有完美主義的工程師。不過拿來快速結案是個非常理想的玩具呢！",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        },
+        {
+          "time": "8:55 PM",
+          "title": "抽獎 & 大合照 - 戴維廷 Andy",
+          "description": "抽 JetBrains IDE 一年訂閱 和 大合照",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        }
+      ],
+      "issueNumber": 24
+    },
+    {
+      "id": 70342,
+      "title": "TOOCON #23",
+      "year": 2024,
+      "startDate": "2024-11-05T19:00:00+08:00",
+      "endDate": "2024-11-05T21:00:00+08:00",
+      "dateLabel": "2024.11.05",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-23/",
+      "venueName": "新加坡商鈦坦科技高雄辦公室（國泰高雄商業大樓）",
+      "venueAddress": "高雄市三民區九如一路 502 號 28 樓",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "G兄",
+          "company": "",
+          "title": "",
+          "bio": "一位當不了神人的老兵。我們今天不聊技術，聊態度。技術有神人們會分享。\nhttps://www.youtube.com/@BeTenPercent",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/G%25E5%2585%2584%2520-%2520G%25E5%2585%2584_7tgSPwL.png"
+        },
+        {
+          "name": "Shawn Wang",
+          "company": "KaLUG",
+          "title": "組織者",
+          "bio": "愛玩 OpenSource 更愛推坑一起玩",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/Shawn%2520Wang.jpg"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "mosquito joe",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/22448457_1493618057395602_7962331750880442309_n_9PgAUyY.jpg"
+        },
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "Yahoo!",
+          "title": "Sr. Engineer",
+          "bio": "從 Android 2.3 時代開發到現在，Android 開發者。喜歡分享所學及技術，也喜歡摸索酷東西。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "7:00 PM",
+          "title": "開場 - 戴維廷 Andy",
+          "description": "介紹 GDG 高雄和 TOOCON。如果有高雄程式相關社群，或者公司徵才需要實體宣傳，歡迎使用臉書訊息與我連絡，知道連結的朋友直接修改投影片就好。",
+          "dayTitle": "TOOCON",
+          "isIntro": true
+        },
+        {
+          "time": "7:10 PM",
+          "title": "我可能錯了 - G 兄",
+          "description": "為什麼拍影片、\n換了位置必須換腦袋、\n把穩方向的團隊、\n我可能錯了、\n三思而後行、\n廢碼的存在、\n干我屁事、\n設定檔的預置運算邏輯、\n少做多錯。",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        },
+        {
+          "time": "8:10 PM",
+          "title": "從 bootc 聊 Bootable Container - 王榮祥 / Shawn Wang",
+          "description": "Immutable Linux 讓我們有穩定的core部分，並且可以無痛升級等，在 systemd/RHEL/nix 等不同社群努力下逐漸有一些有用的方案；其中 bootc 可以協助我們讓 Container Image 可以開機。\n討論主題將涵蓋：\n- systemd / usr-merge\n- bootc / ostree\n- composefs",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        },
+        {
+          "time": "8:55 PM",
+          "title": "抽獎 & 大合照 - 戴維廷 Andy",
+          "description": "抽 JetBrains IDE 一年訂閱 和 大合照",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        }
+      ],
+      "issueNumber": 23
+    },
+    {
+      "id": 70341,
+      "title": "TOOCON #22",
+      "year": 2024,
+      "startDate": "2024-10-08T19:00:00+08:00",
+      "endDate": "2024-10-08T21:00:00+08:00",
+      "dateLabel": "2024.10.08",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-22/",
+      "venueName": "新加坡商鈦坦科技高雄辦公室（國泰高雄商業大樓）",
+      "venueAddress": "高雄市三民區九如一路 502 號 28 樓",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "鄭芃予 Rain.py",
+          "company": "",
+          "title": "",
+          "bio": "23-24 GDSC NUK Lead",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/AP1GczNtk5xtfvUUljj54aS6AnrLROlbzutMqQgJQ7ZtKfyLj99vigAp4nA62Aw902-h1347-s-no-gm_zLGFWwt.png"
+        },
+        {
+          "name": "Horry",
+          "company": "",
+          "title": "DevOps",
+          "bio": "DevOps工程師",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/48078371_10216459699078947_3141860871576223744_n_2ccyqte.jpg"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "mosquito joe",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/22448457_1493618057395602_7962331750880442309_n_9PgAUyY.jpg"
+        },
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "Yahoo!",
+          "title": "Sr. Engineer",
+          "bio": "從 Android 2.3 時代開發到現在，Android 開發者。喜歡分享所學及技術，也喜歡摸索酷東西。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "7:00 PM",
+          "title": "開場 - 戴維廷 Andy",
+          "description": "介紹 GDG 高雄和 TOOCON。如果有高雄程式相關社群，或者公司徵才需要實體宣傳，歡迎使用臉書訊息與我連絡，知道連結的朋友直接修改投影片就好。",
+          "dayTitle": "TOOCON",
+          "isIntro": true
+        },
+        {
+          "time": "7:10 PM",
+          "title": "口述影像生成 — Gemini 影像理解應用 - 鄭芃予(Rain.py) w/ 莊印哲、劉川愷",
+          "description": "幾位大學生在教授的\"指引\"下，踏入了這個用金錢和顯卡堆砌的大語言模型世界，在手無寸鐵的情況下，該如何殺出一條血路? 抑或是戰死沙場? 在征戰的路途上，我們遇到了 Gemini ! Gemini 作為目前主流 LLM 中極少數原生支援影片輸入的大型語言模型，在無法進行 fine tune 的情況下，我們該如何利用模型打敗昆圖庫塔卡提考特蘇瓦西拉松。",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        },
+        {
+          "time": "8:10 PM",
+          "title": "victoriametrics 介紹和實務利用 - Horry",
+          "description": "想必公司都會使用prometheus，當metric量大就會遇到奇奇怪怪問題，來聽看看什麼是victoriametrics，在實務上如何使用又遇過什麼雷吧!!!",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        },
+        {
+          "time": "8:55 PM",
+          "title": "抽獎 & 大合照 - 戴維廷 Andy",
+          "description": "抽 JetBrains IDE 一年訂閱 和 大合照",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        }
+      ],
+      "issueNumber": 22
+    },
+    {
+      "id": 69347,
+      "title": "TOOCON #21",
+      "year": 2024,
+      "startDate": "2024-09-10T19:00:00+08:00",
+      "endDate": "2024-09-10T21:00:00+08:00",
+      "dateLabel": "2024.09.10",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-21/",
+      "venueName": "國泰高雄資訊開發中心（高雄軟體園區 B 棟）",
+      "venueAddress": "高雄市前鎮區復興四路 2 號 6 樓之 1",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "王柏凱 Leo",
+          "company": "",
+          "title": "什麼都寫一點的全端工程師",
+          "bio": "Neovim 用戶、Colemak 使用者、分離式鍵盤愛好者",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/20230306_100405%2520-%2520%25E7%258E%258B%25E6%259F%258F%25E5%2587%25B1-1_yJowpWq.jpg"
+        },
+        {
+          "name": "李健榮 Simen / 白牌工程師",
+          "company": "友達光電系統開發工程處",
+          "title": "經理",
+          "bio": "工程道士、幾本書的作/譯者",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/1011206_385949608191813_1788914237_n%2520-%2520simen%2520Li.jpeg"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "mosquito joe",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/22448457_1493618057395602_7962331750880442309_n_9PgAUyY.jpg"
+        },
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "Yahoo!",
+          "title": "Sr. Engineer",
+          "bio": "從 Android 2.3 時代開發到現在，Android 開發者。喜歡分享所學及技術，也喜歡摸索酷東西。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "7:00 PM",
+          "title": "開場 - 戴維廷 Andy",
+          "description": "介紹 GDG 高雄和 TOOCON",
+          "dayTitle": "TOOCON",
+          "isIntro": true
+        },
+        {
+          "time": "7:10 PM",
+          "title": "解開心中的系統整合之謎 - 李健榮 / Simen / 白牌工程師",
+          "description": "你是否和我一樣，覺得五花八門的「系統整合」簡直就是個謎？我將在這40分鐘，分享我所見聞的系統整合，大到應用系統、小至晶片級的整合是怎麼一回事，順便聊聊軟體APIs和硬體APIs有何不同。若時間足夠，再來看看系統是怎麼樣從一顆晶片開始，有層次地和其他系統整合起來，最終煉成各種巨大的應用系統。\n希望藉由這個在地活動結識駐在大南方的各路江湖豪傑！",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        },
+        {
+          "time": "8:10 PM",
+          "title": "打造一把最適合自己的人體工學鍵盤 - 王柏凱",
+          "description": "在這場講座中，我將分享我從筆電鍵盤到人體工學鍵盤，再到分離式鍵盤的過程。\n介紹如何利用開源資源打造專屬鍵盤、不斷優化鍵位配置和輸入法，同時也介紹各種特別的設計，像是 30 鍵分離式鍵盤、軌跡球、曲面鍵盤等。",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        },
+        {
+          "time": "8:55 PM",
+          "title": "抽獎 & 大合照 - 戴維廷 Andy",
+          "description": "抽 JetBrains IDE 一年訂閱 和 大合照",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        }
+      ],
+      "issueNumber": 21
+    },
+    {
+      "id": 66254,
+      "title": "TOOCON #20",
+      "year": 2024,
+      "startDate": "2024-08-13T19:00:00+08:00",
+      "endDate": "2024-08-13T21:00:00+08:00",
+      "dateLabel": "2024.08.13",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-20/",
+      "venueName": "亞灣新創園 Startup Terrace Kaohsiung",
+      "venueAddress": "高雄市前鎮區成功二路25號3樓",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "莊昀皓 Aaron",
+          "company": "",
+          "title": "研究生",
+          "bio": "影像處理研究生，但偶爾研究一下虛擬化技術\n前端, 後端, Android, Flutter 都接觸過一點 a 工程師\nhttps://www.facebook.com/profile.php?id=100000859952915",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E5%25A4%25A7%25E9%25A0%25AD%25E8%25B2%25BC%2520-%2520%25E7%25AB%25A0%25E9%25AD%259A%25E7%2587%2592_qm6ERrs.png"
+        },
+        {
+          "name": "陳庭宇 Mazer",
+          "company": "",
+          "title": "網頁後端工程師、演算法工程師",
+          "bio": "網頁後端工程師、演算法工程師\nhttps://www.facebook.com/profile.php?id=100002884488246",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/S__92200964%2520-%2520%25E8%25BF%25B7%25E5%25AE%25AE%25E5%2585%2594_zpYyyt1.jpg"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "mosquito joe",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/22448457_1493618057395602_7962331750880442309_n_9PgAUyY.jpg"
+        },
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "Yahoo!",
+          "title": "Sr. Engineer",
+          "bio": "從 Android 2.3 時代開發到現在，Android 開發者。喜歡分享所學及技術，也喜歡摸索酷東西。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "7:00 PM",
+          "title": "開場 - 戴維廷 Andy",
+          "description": "介紹 GDG 高雄和 TOOCON",
+          "dayTitle": "TOOCON",
+          "isIntro": true
+        },
+        {
+          "time": "7:10 PM",
+          "title": "learning DLsite trend function by rankNet - 陳庭宇 / Mazer",
+          "description": "Side Project 分享，\n實作 rankNet 來學習日本大型的二次元類型產品數位發行平台 DLsite 中的熱門排名公式。\n並探討 learning to rank 中容易遇到的 distribution shift 問題",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        },
+        {
+          "time": "8:10 PM",
+          "title": "Ollama + Open WebUI：Docker 自架經驗分享 - 莊昀皓 / Aaron",
+          "description": "Ollama 是一款開源軟體，允許使用者在個人硬體上部署、開發並共享大型語言模型服務。在議程中主要會分享：\n1. 使用 Docker 自架 Ollama 和 Open WebUI 的實戰經驗。\n2. 如何選擇和下載模型。\n3. 如何實作 Modelfile。",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        }
+      ],
+      "issueNumber": 20
+    },
+    {
+      "id": 66253,
+      "title": "TOOCON #19",
+      "year": 2024,
+      "startDate": "2024-07-09T19:00:00+08:00",
+      "endDate": "2024-07-09T21:00:00+08:00",
+      "dateLabel": "2024.07.09",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-19/",
+      "venueName": "亞灣新創園 Startup Terrace Kaohsiung",
+      "venueAddress": "高雄市前鎮區成功二路25號3樓",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "Lovena Huang (Piano)",
+          "company": "",
+          "title": "",
+          "bio": "卓著傳媒教學部副總 \\ 中華亞太交流音樂協會常務監事 \\ AlAA 會員\n\nYouTube 頻道 - SunoAI Musical Studio\nhttps://www.youtube.com/@lovenaaimusic",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/Lovena%2520Huang_0WHeL5w.jpg"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "7:00 PM",
+          "title": "開場 - 戴維廷 Andy",
+          "description": "介紹 GDG 高雄和 TOOCON",
+          "dayTitle": "TOOCON",
+          "isIntro": true
+        },
+        {
+          "time": "7:10 PM",
+          "title": "Google I/O Extended 之 New in Android - 戴維廷 / AndyAWD",
+          "description": "今年的 Google I/O 對 Andoird 開發者來說有什麼新鮮事呢？\n一起來看懶人包整理吧",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        },
+        {
+          "time": "8:10 PM",
+          "title": "AI 生成式音樂 - 黃束靜 / Lovena Huang",
+          "description": "音樂生成工具簡介\n曲風樂器簡介\nMeta指令簡介\nMV相關應用簡介",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        }
+      ],
+      "issueNumber": 19
+    },
+    {
+      "id": 66252,
+      "title": "TOOCON #18",
+      "year": 2024,
+      "startDate": "2024-06-04T19:00:00+08:00",
+      "endDate": "2024-06-04T21:00:00+08:00",
+      "dateLabel": "2024.06.04",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-18/",
+      "venueName": "亞灣新創園 Startup Terrace Kaohsiung",
+      "venueAddress": "高雄市前鎮區成功二路25號3樓",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "黃于真 Heiyuyu",
+          "company": "HTC Corporation",
+          "title": "Sr.Engineer",
+          "bio": "現職軟體專案經理，職涯中曾擔任前端工程師、UIUX設計師、藝術家，\n2022年《muktā》入選SS新銳藝術徵件計劃。\n2022年 ITHome 鐵人賽 mobile development 組獲得優選，於2024年出版書籍《職涯履歷進化論》。\nwww.linkedin.com/in/heiyuyu",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E9%25BB%2583%25E4%25BA%258E%25E7%259C%259F%25E6%2596%25B9%25E5%259C%2596-01.png"
+        },
+        {
+          "name": "楊志仁 Robert Yang （矽谷水果哥）",
+          "company": "",
+          "title": "",
+          "bio": "Robert 老師在高科技產業服務 30年，在多家美商500強公司，包括戴爾電腦丶蘋果丶旭電，擔任 PM 多年。\n1992 畢業於喬治亞理工學院電機系，並擁有工業工程及企業管理 （MBA) 雙碩士。\n50歲從美國蘋果退休，回到台灣定居。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E6%259C%25AA%25E5%2591%25BD%25E5%2590%258D%2520-%25207.jpg"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "7:00 PM",
+          "title": "開場 - 戴維廷 Andy",
+          "description": "介紹 GDG 高雄和 TOOCON",
+          "dayTitle": "TOOCON",
+          "isIntro": true
+        },
+        {
+          "time": "7:10 PM",
+          "title": "職涯履歷進化論的奇幻之旅 - 黃于真 Heiyuyu",
+          "description": "現職軟體專案經理，職涯中曾擔任前端工程師、UIUX設計師、藝術家，\n2022年《muktā》入選SS新銳藝術徵件計劃。\n2022年 ITHome 鐵人賽 mobile development 組獲得優選，於2024年出版書籍《職涯履歷進化論》。",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        },
+        {
+          "time": "8:10 PM",
+          "title": "財富自由 快樂人生 - 楊志仁 Robert Yang",
+          "description": "高科技產業 50歲退休的方程式；\n開源、節流、身心靈成長；\n資產配置；\n風險管理；\n快樂人生的秘訣；",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        }
+      ],
+      "issueNumber": 18
+    },
+    {
+      "id": 66251,
+      "title": "TOOCON #17",
+      "year": 2024,
+      "startDate": "2024-05-07T19:00:00+08:00",
+      "endDate": "2024-05-07T21:00:00+08:00",
+      "dateLabel": "2024.05.07",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-17/",
+      "venueName": "亞灣新創園 Startup Terrace Kaohsiung",
+      "venueAddress": "高雄市前鎮區成功二路25號3樓",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "Hugo Wang",
+          "company": "嵙思科技",
+          "title": "Senior Product Manager, Colosscious",
+          "bio": "Senior Product Manager, Colosscious\nlinkedin：www.linkedin.com/in/thisisyuwang",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/profile-photo_2023_600-600%2520-%2520YU%2520WANG.jpeg"
+        },
+        {
+          "name": "白勝文 Seven Bai",
+          "company": "聯庭智能",
+          "title": "技術長",
+          "bio": "曾任職於 Corel 及鴻海，近幾年在新創圈流浪，身為技術長，卻一心只想寫 code。\n努力掙扎不被 AI 浪潮淹沒，老婆追劇，我在追技術！",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/Seven%25E5%25A4%25A7%25E9%25A0%25AD%25E7%2585%25A7x2%2520-%2520%25E7%2599%25BD%25E5%258B%259D%25E6%2596%2587.jpeg"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "陳強尼",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E9%2599%25B3%25E5%25BC%25B7%25E5%25B0%25BC_Cs6WSvt.jpg"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "7:00 PM",
+          "title": "開場 - 戴維廷 Andy",
+          "description": "介紹 GDG 高雄和 TOOCON",
+          "dayTitle": "TOOCON",
+          "isIntro": true
+        },
+        {
+          "time": "7:10 PM",
+          "title": "Gemini + Whisper 自製 AI 會議助手 - Hugo Wang",
+          "description": "寫會議記錄跟總結比開會花更多時間？本次議程將分享，結合不同的 LLM，打造萬用的會議助手，內容包含：\n - LLM有好多種\n - 用 python 快速打造 AI 工具\n -  prompts 管理",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        },
+        {
+          "time": "8:10 PM",
+          "title": "快快樂樂學 RAG - 白勝文",
+          "description": "RAG (Retrieval-Augmented Generation 檢索增強生成)是LLM (Large Language Model 大型語言模型)非常重要的應用。透過RAG技術，LLM不需要重新訓練就可以回答特定領域的問題，大大提高了LLM的實用性。本次分享將帶大家從text embedding原理切入，逐步建構一個完整的RAG應用，深入淺出，快快樂樂！",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        }
+      ],
+      "issueNumber": 17
+    },
+    {
+      "id": 62679,
+      "title": "TOOCON #16",
+      "year": 2024,
+      "startDate": "2024-04-09T19:00:00+08:00",
+      "endDate": "2024-04-09T21:00:00+08:00",
+      "dateLabel": "2024.04.09",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-16/",
+      "venueName": "大港創艦 MEGABAY（高雄 85 大樓 19 樓）",
+      "venueAddress": "高雄市苓雅區自強三路5號",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "Yahoo!",
+          "title": "Sr. Engineer",
+          "bio": "從 Android 2.3 時代開發到現在，Android 開發者。喜歡分享所學及技術，也喜歡摸索酷東西。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "陳強尼",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E9%2599%25B3%25E5%25BC%25B7%25E5%25B0%25BC_Cs6WSvt.jpg"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "7:00 PM",
+          "title": "開場 - 戴維廷 Andy",
+          "description": "介紹 GDG 高雄和 TOOCON",
+          "dayTitle": "TOOCON",
+          "isIntro": true
+        },
+        {
+          "time": "7:10 PM",
+          "title": "初探 visionOS 開發 - Ray Yuan Liu  劉瑞元",
+          "description": "Apple 第一部空間運算設備 Vision Pro 終於誕生了！雖然真的太貴了真希望有熱心人士抖內一台，但我們還是可以透過模擬器來展示 visionOS app 大概會怎麼呈現在機器中。\n(劇透：很酷) 本議程會有實際在模擬器上(我也希望有實機好嗎)展示的 Demo App，並且說明簡易的開發學習心得。",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        },
+        {
+          "time": "8:10 PM",
+          "title": "Build with AI Kaohsiung 2024 - 四月教學 - 戴維廷 Andy",
+          "description": "為了讓更多人了解和使用生成式人工智慧，GDG Kaohsiung 將於 2024 年 3 月至 6 月舉辦 Build with AI 活動。活動將提供一系列課程、教程和實踐機會，幫助你將生成式人工智慧融入你的程式中，創造更多可能。\n\n活動中將會用一個簡單的安卓 App 示範如何串接 Gemini API。",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        }
+      ],
+      "issueNumber": 16
+    },
+    {
+      "id": 62678,
+      "title": "TOOCON #15",
+      "year": 2024,
+      "startDate": "2024-03-05T19:00:00+08:00",
+      "endDate": "2024-03-05T21:00:00+08:00",
+      "dateLabel": "2024.03.05",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-15/",
+      "venueName": "大港創艦 MEGABAY（高雄 85 大樓 19 樓）",
+      "venueAddress": "高雄市苓雅區自強三路5號",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "王柏凱 Leo",
+          "company": "",
+          "title": "什麼都寫一點的全端工程師",
+          "bio": "Neovim 用戶、Colemak 使用者、分離式鍵盤愛好者",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/20230306_100405%2520-%2520%25E7%258E%258B%25E6%259F%258F%25E5%2587%25B1-1_yJowpWq.jpg"
+        },
+        {
+          "name": "貝克菜",
+          "company": "lihi.io",
+          "title": "",
+          "bio": "美國回來的創業者，曾任職IBM、杜克大學醫院、Verizon Business等不同規模企業。\n擅長流量成長、德州撲克、釣魚。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/IMG_7232%2520-%2520Tony%2520Tsai.jpeg"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "陳強尼",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E9%2599%25B3%25E5%25BC%25B7%25E5%25B0%25BC_Cs6WSvt.jpg"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "7:00 PM",
+          "title": "開場 - 戴維廷 Andy",
+          "description": "介紹 GDG 高雄和 TOOCON",
+          "dayTitle": "TOOCON",
+          "isIntro": true
+        },
+        {
+          "time": "7:10 PM",
+          "title": "Vimium C  插件： 只用鍵盤就能瀏覽網頁 - 王柏凱 / Leo",
+          "description": "我想和大家分享  Vimium C  -  一個參考 Vim motion 的瀏覽器插件， 它讓人也能像用 Vim 一樣，只使用鍵盤就能快速瀏覽網頁，我會分享插件的基本操作，還有比較進階的設定，像是客製化主題、綁定快捷鍵等等。",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        },
+        {
+          "time": "8:10 PM",
+          "title": "軟體創業規模化遇到的瓶頸 - 貝克菜",
+          "description": "lihi 短網址創業以來遇到過的問題跟我們怎麼解決",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        }
+      ],
+      "issueNumber": 15
+    },
+    {
+      "id": 62675,
+      "title": "TOOCON #14",
+      "year": 2024,
+      "startDate": "2024-02-06T19:00:00+08:00",
+      "endDate": "2024-02-06T21:00:00+08:00",
+      "dateLabel": "2024.02.06",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-14/",
+      "venueName": "大港創艦 MEGABAY（高雄 85 大樓 19 樓）",
+      "venueAddress": "高雄市苓雅區自強三路5號",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "Shawn Wang",
+          "company": "KaLUG",
+          "title": "組織者",
+          "bio": "愛玩 OpenSource 更愛推坑一起玩",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/Shawn%2520Wang.jpg"
+        },
+        {
+          "name": "ericpi",
+          "company": "",
+          "title": "MOPCON / KSDG",
+          "bio": "曾任 KKBOX 集團資深後端幕僚工程師、開放平台營運部門經理，負責 IoT 音樂硬體合作整合業務；爾後加入 Webduino 營運管理業務，認為 IoT 不應該只在地面上，目前取得民航局無人機普通、專業基本級 I、專業高級 Ia G3 三張操作證，還在繼續往更高級別努力中。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/received_844226804162807%7E2%2520-%2520Hsuan-i%2520Bi.jpeg"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "陳強尼",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E9%2599%25B3%25E5%25BC%25B7%25E5%25B0%25BC_Cs6WSvt.jpg"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "7:00 PM",
+          "title": "開場 - 戴維廷 Andy",
+          "description": "介紹 GDG 高雄和 TOOCON",
+          "dayTitle": "飛行甲板",
+          "isIntro": true
+        },
+        {
+          "time": "7:10 PM",
+          "title": "Kubernetes 遇上 Rust - Shawn Wang",
+          "description": "Rust 一個以快速安全安全著名的程式語言, 橫跨低階kernel層到高階應用程式面. 　\n而在 kubernetes 世界中, rust 程式庫 kube.rs 成熟度與方便性已經不亞於原生Golang.　\n1. 簡單介紹kubernetes的基本概念\n2. 擴展性的CDR (Custom Resources) 與 operator\n3. 使用 kube.rs 開發 operator\n4. 好用的 rust 開發的 k8s 工具",
+          "dayTitle": "飛行甲板",
+          "isIntro": false
+        },
+        {
+          "time": "8:10 PM",
+          "title": "開源無人機入門介紹 - ericpi",
+          "description": "ArduPilot/APM、PX4、Betaflight 等開源飛控專案都已經相當成熟，但要讓一架開源無人機升空依然需要電路、航空機械、飛控軟體設定等知識，本議程幫忙劃好入門重點，讓有興趣探索開源無人機領域的朋友不會那麼痛 (但還是會痛)",
+          "dayTitle": "飛行甲板",
+          "isIntro": false
+        }
+      ],
+      "issueNumber": 14
+    },
+    {
+      "id": 62348,
+      "title": "TOOCON #13",
+      "year": 2024,
+      "startDate": "2024-01-09T19:00:00+08:00",
+      "endDate": "2024-01-09T21:00:00+08:00",
+      "dateLabel": "2024.01.09",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-13/",
+      "venueName": "大港創艦 MEGABAY（高雄 85 大樓 19 樓）",
+      "venueAddress": "高雄市苓雅區自強三路5號",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "陳媛安",
+          "company": "",
+          "title": "UX designer, Product Manager",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/Profile%2520-%2520YUAN-AN%2520CHEN.jpeg"
+        },
+        {
+          "name": "陳強尼",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E9%2599%25B3%25E5%25BC%25B7%25E5%25B0%25BC_Cs6WSvt.jpg"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "7:00 PM",
+          "title": "開場 - 戴維廷 Andy",
+          "description": "介紹 GDG 高雄和 TOOCON",
+          "dayTitle": "TOOCON",
+          "isIntro": true
+        },
+        {
+          "time": "7:10 PM",
+          "title": "Google Cloud 培訓計劃四季：GenAI 特別篇 - 戴維廷 Andy",
+          "description": "Google Cloud 培訓計劃讓參加的開發人員能夠以自己的步調，學習 Google Cloud 的基礎技能。在 GenAI 特別篇中，除了學習基礎的 Google Cloud 平台之外，也增加關於 Generative AI 相關的服務。完成指定的學習項目還能贏得 Google Cloud 相關禮品！\n\n活動將在 2024.01.15 結束，讓我們在活動截止前一起最後衝刺拿獎品吧！",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        },
+        {
+          "time": "8:10 PM",
+          "title": "串流平台的 UX Case Study - 陳媛安",
+          "description": "UX Case Study 怎麼開始？應該注意哪些事？ \n該如何解白板題與設計作業？ \n我如何增進軟實力？ \n分享我個人經驗與各位交流，期待有更多碰撞與火花",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        }
+      ],
+      "issueNumber": 13
+    },
+    {
+      "id": 56897,
+      "title": "TOOCON #12",
+      "year": 2023,
+      "startDate": "2023-12-12T19:00:00+08:00",
+      "endDate": "2023-12-12T21:00:00+08:00",
+      "dateLabel": "2023.12.12",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-12/",
+      "venueName": "國泰高雄資訊開發中心",
+      "venueAddress": "高雄市前鎮區復興四路2號6樓之1",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "陳庭宇 Mazer",
+          "company": "",
+          "title": "網頁後端工程師、演算法工程師",
+          "bio": "網頁後端工程師、演算法工程師\nhttps://www.facebook.com/profile.php?id=100002884488246",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/S__92200964%2520-%2520%25E8%25BF%25B7%25E5%25AE%25AE%25E5%2585%2594_zpYyyt1.jpg"
+        },
+        {
+          "name": "饅頭 Mantou",
+          "company": "高谷科技",
+          "title": "UI/UX 設計師",
+          "bio": "粉專：https://www.facebook.com/Mant0u.net\n\nUI/UX 設計師（目前任職於高谷科技）、\n字體愛好者（正在進行饅頭黑體補字作業）、\n業餘插畫家（繪製饅頭小插圖）",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E5%25A4%25A7%25E9%25A0%25AD%25E8%25B2%25BC%2520-%2520Mant0u.jpg"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "陳強尼",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E9%2599%25B3%25E5%25BC%25B7%25E5%25B0%25BC_Cs6WSvt.jpg"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "7:00 PM",
+          "title": "開場",
+          "description": "介紹 GDG 高雄和 TOOCON",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        },
+        {
+          "time": "7:15 PM",
+          "title": "淺談全文檢索 inverted index and all that jazz - 陳庭宇 (Mazer)",
+          "description": "分享全文檢索技術中的基礎概念 (index、query、ranking)，使聽眾對其有初步認識。內容不涉及實作，只講述資料結構或算法概念，適合所有想入門的朋友們。",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        },
+        {
+          "time": "8:15 PM",
+          "title": "隨機亂數在小專案開發中的應用與心得分享 - 饅頭 / Mantou",
+          "description": "由於平常喜歡嘗試開發一些小網頁或小程式，而剛好最近所開發的「扭蛋機網頁」與「饅頭 LINE 聊天機器人」，都是利用「隨機亂數」所帶來的趣味性，藉由不同的互動與介面呈現方式，使簡單的小功能也能讓使用者產生獨特的操作體驗。\n\n將會由這兩項小專案，與大家分享在開發過程中的一些心得。",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        }
+      ],
+      "issueNumber": 12
+    },
+    {
+      "id": 56896,
+      "title": "TOOCON #11",
+      "year": 2023,
+      "startDate": "2023-11-07T19:00:00+08:00",
+      "endDate": "2023-11-07T21:00:00+08:00",
+      "dateLabel": "2023.11.07",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-11/",
+      "venueName": "國泰高雄資訊開發中心",
+      "venueAddress": "高雄市前鎮區復興四路2號6樓之1",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "Yahoo!",
+          "title": "Sr. Engineer",
+          "bio": "從 Android 2.3 時代開發到現在，Android 開發者。喜歡分享所學及技術，也喜歡摸索酷東西。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
+        },
+        {
+          "name": "James 地域列車車長",
+          "company": "",
+          "title": "Titansoft Product Developer",
+          "bio": "第四區域統治王者",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/IMG20230717135903%2520-%2520%25E5%259C%25B0%25E5%259F%259F%25E5%2588%2597%25E8%25BB%258A%25E8%25BB%258A%25E9%2595%25B7%25EF%25BC%2588%25E7%25AC%25AC%25E5%259B%259B%25E5%258D%2580%25E5%259C%25B0%25E7%258D%2584%25E7%25B5%25B1%25E6%25B2%25BB%25E7%258E%258B%25E8%2580%2585%25EF%25BC%2589.png"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "陳強尼",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E9%2599%25B3%25E5%25BC%25B7%25E5%25B0%25BC_Cs6WSvt.jpg"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "7:00 PM",
+          "title": "開場",
+          "description": "介紹 GDG 高雄和 TOOCON",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        },
+        {
+          "time": "7:10 PM",
+          "title": "讓 IDE 成為 VIM - Ray Yuan Liu",
+          "description": "讓你的 IDE (主要是 JetBrains 一家與 VSCode 啦) 與電腦界傳奇編輯器的雙劍合璧。也可能會讓你回到像第一次用你的 IDE 般，享受初次見面的磨合。",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        },
+        {
+          "time": "8:15 PM",
+          "title": "讓 Vim 成為 IDE - James 地域列車車長",
+          "description": "手把手讓 Terminal 轉成 IDE",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        }
+      ],
+      "issueNumber": 11
+    },
+    {
+      "id": 56893,
+      "title": "TOOCON #10",
+      "year": 2023,
+      "startDate": "2023-10-17T19:00:00+08:00",
+      "endDate": "2023-10-17T21:00:00+08:00",
+      "dateLabel": "2023.10.17",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-10/",
+      "venueName": "國泰高雄資訊開發中心",
+      "venueAddress": "高雄市前鎮區復興四路2號6樓之1",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "丁于真",
+          "company": "黃色小鴨神教",
+          "title": "小鴨怪客",
+          "bio": "WBP Services Full-Stack Engineer (第四區地獄亡命送信人)",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/1767928481680%2520-%2520Yuijuhn%2520Ting_hRH6fuX.jpg"
+        },
+        {
+          "name": "粿粉史蒂芬 / Steven Yeh",
+          "company": "",
+          "title": "",
+          "bio": "從事數位行銷與數位應用相關工作十年經歷，期間曾服務於義美聯電（義美集團）數位發展部與金色三麥餐飲集團數位服務部，而後於2017年創立Able Studio。並於2020年榮獲德國國家設計獎優勝 （2020 German Design Award, Winner）。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/sunmai%2520-%2520Steven%2520Yeh.jpg"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "陳強尼",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E9%2599%25B3%25E5%25BC%25B7%25E5%25B0%25BC_Cs6WSvt.jpg"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "7:00 PM",
+          "title": "開場",
+          "description": "介紹 GDG 高雄和 TOOCON",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        },
+        {
+          "time": "7:15 PM",
+          "title": "跨越設計與程式的鴻溝 - 粿粉史蒂芬 / Steven Yeh",
+          "description": "介面設計，是為了人設計，不為設計而設計，不僅追求美學，更是回到客戶的目標、開發團隊的需求、產品用戶的體驗。我們將透過「最佳實踐」、「設計工程」、「數位品牌」這三個角度來思考 UI/UX 的設計建議。",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        },
+        {
+          "time": "8:15 PM",
+          "title": "Android 端爬蟲實戰! 利用 AccessibilityService 完成爬螢幕自動化工作 - 丁于真",
+          "description": "在 Mobile First 的浪潮下, 有許多新興服務已不再提供網頁版資訊 如果只有 APP 用戶端, 還能夠像在 html 上一樣爬取資料嗎？\n本議程將分享對此問題的思考過程，介紹 Android 上的 Accessibility Service 是什麼，為什麼選用這個方法，我碰到 Accessibility Service 使用上的限制，以及最終使用 Accessibility Service 來實現自動化的心得。",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        }
+      ],
+      "issueNumber": 10
+    },
+    {
+      "id": 56889,
+      "title": "TOOCON #9",
+      "year": 2023,
+      "startDate": "2023-09-12T19:00:00+08:00",
+      "endDate": "2023-09-12T21:00:00+08:00",
+      "dateLabel": "2023.09.12",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-9/",
+      "venueName": "國泰高雄資訊開發中心（高雄軟體園區 B 棟）",
+      "venueAddress": "高雄市前鎮區復興四路2號6樓之1",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "張景隆",
+          "company": "國泰金控數數發",
+          "title": "資深架構師",
+          "bio": "國泰金控數數發 高雄資訊開發中心 資深架構師",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E5%25BC%25B5%25E6%2599%25AF%25E9%259A%2586-%25E6%25AD%25A3%25E6%2596%25B9%25E5%25BD%25A2_EVq2tLy.jpg"
+        },
+        {
+          "name": "James 地域列車車長",
+          "company": "",
+          "title": "Titansoft Product Developer",
+          "bio": "第四區域統治王者",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/IMG20230717135903%2520-%2520%25E5%259C%25B0%25E5%259F%259F%25E5%2588%2597%25E8%25BB%258A%25E8%25BB%258A%25E9%2595%25B7%25EF%25BC%2588%25E7%25AC%25AC%25E5%259B%259B%25E5%258D%2580%25E5%259C%25B0%25E7%258D%2584%25E7%25B5%25B1%25E6%25B2%25BB%25E7%258E%258B%25E8%2580%2585%25EF%25BC%2589.png"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "陳強尼",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E9%2599%25B3%25E5%25BC%25B7%25E5%25B0%25BC_Cs6WSvt.jpg"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "7:00 PM",
+          "title": "開場",
+          "description": "介紹 GDG 高雄和 TOOCON",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        },
+        {
+          "time": "7:15 PM",
+          "title": "Kubernetes: CKA 考試經驗 & 實務分享 - 張景隆",
+          "description": "「Kubernetes: CKA考試經驗&實務分享」是一場關於Certified Kubernetes Administrator考試的經驗分享。我們分享準備策略、考試經驗，以及在實務中應用Kubernetes的案例和最佳實踐。\n\n加入我們，了解如何提升你在Kubernetes領域的技能，並且成為業界需要的人才。",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        },
+        {
+          "time": "8:15 PM",
+          "title": "當個願望小天使: 使用 Golang 監聽 Discord 頻道延遲 - 薛華慶",
+          "description": "當個哆啦A夢，透過Golang 實作小專案",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        }
+      ],
+      "issueNumber": 9
+    },
+    {
+      "id": 55056,
+      "title": "TOOCON #8",
+      "year": 2023,
+      "startDate": "2023-08-15T19:00:00+08:00",
+      "endDate": "2023-08-15T21:00:00+08:00",
+      "dateLabel": "2023.08.15",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-8/",
+      "venueName": "新加坡商鈦坦科技高雄辦公室（國泰高雄商業大樓 28 樓）",
+      "venueAddress": "高雄市三民區九如一路502號",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "Nilson Yu 余鴻駿",
+          "company": "",
+          "title": "IOT Syetem Integrator, Toastmasters Div. D Director",
+          "bio": "IOT Syetem Integrator, Toastmasters Div. D Director",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/Nilson%2520Yu_6f5NEQG.jpg"
+        },
+        {
+          "name": "陳毓慧",
+          "company": "亞家管理顧問股份有限公司",
+          "title": "創辦人",
+          "bio": "人力資源管理專家\n20年以上人才市場經驗，專精於人才招募、職涯規劃及服務，對人才市場上的用人新趨勢經驗豐富且持續關注。\n其產品HowJobs 全球首創全新用人概念的共享人才平台，讓企業在聘雇與外包的委任關係之外， 獨創一個讓人才專注在用專業協助企業主、讓企業主能節省成本的雙贏新商業模式。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E4%25BA%259E%25E5%25AE%25B6%25E7%25AE%25A1%25E9%25A1%25A7-%25E9%2599%25B3%25E6%25AF%2593%25E6%2585%25A7%2520%25E5%2589%25B5%25E8%25BE%25A6%25E4%25BA%25BA%2520-%2520legendinnomarketing_Wl1mZ5p.png"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "陳強尼",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E9%2599%25B3%25E5%25BC%25B7%25E5%25B0%25BC_Cs6WSvt.jpg"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "7:00 PM",
+          "title": "開場",
+          "description": "介紹 GDG 高雄和 TOOCON",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        },
+        {
+          "time": "7:15 PM",
+          "title": "快速整合物聯網及客戶端需求的解決方案 - Nilson Yu 余鴻駿",
+          "description": "內容涵蓋硬體電路修改整合及物聯網設備軟體客製化到最後的系統整合的除錯介紹",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        },
+        {
+          "time": "8:15 PM",
+          "title": "HowJobs 共享人才新趨勢，你跟上了嗎？ - 陳毓慧",
+          "description": "空間能被共享，民宿能被共享，乘車能被共享，專業也可以被共享！HowJobs 想告訴你的是：在共享人才平台上，人才的專業能透過同時與 4、5家企業主共事進而累積自己專業並獲得長期穩定的收入！\n\n另外，在人才媒合市場耕耘 20 年的創辦人想透過這次同與會的研發、開發人才分享：在 Head Hunter 的眼裡，怎麼樣的履歷是亮眼的；在面試官的眼裡，怎麼表達是加分的；又再面試的過程中如何應用自己的特質讓面試官另眼相看？想了解的來賓一定不要錯過！",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        }
+      ],
+      "issueNumber": 8
+    },
+    {
+      "id": 55055,
+      "title": "TOOCON #7",
+      "year": 2023,
+      "startDate": "2023-07-11T19:00:00+08:00",
+      "endDate": "2023-07-11T21:00:00+08:00",
+      "dateLabel": "2023.07.11",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-7/",
+      "venueName": "新加坡商鈦坦科技高雄辦公室（國泰高雄商業大樓 28 樓）",
+      "venueAddress": "高雄市三民區九如一路502號",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "Khan Lee",
+          "company": "",
+          "title": "後端工程師",
+          "bio": "後端工程師",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/Khan%2520Lee-2-01.png"
+        },
+        {
+          "name": "Jimmy Fang",
+          "company": "",
+          "title": "全端工程師",
+          "bio": "全端工程師",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/114121183%2520-%2520jimmy%2520fang_uNQyLF8.jpeg"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "陳強尼",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E9%2599%25B3%25E5%25BC%25B7%25E5%25B0%25BC_Cs6WSvt.jpg"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "7:00 PM",
+          "title": "開場 - Andy",
+          "description": "介紹 GDG 高雄和 TOOCON",
+          "dayTitle": "TOOCON",
+          "isIntro": true
+        },
+        {
+          "time": "7:15 PM",
+          "title": "在 Google Cloud Run 上運行前端/後端程式碼 - Khan Lee",
+          "description": "Serverless Computing 便宜又高擴展的特性，在開發和產品上非常地實用。\n用了好多年的 Cloud Run，想和大家分享我的使用經驗，然後一起部署幾個大眾的架構（vue、react、express、flask）上 Cloud Run 運行看看。",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        },
+        {
+          "time": "8:15 PM",
+          "title": "初學者也可貢獻 golang module，以台灣身分證為例 - Jimmy Fang",
+          "description": "這是一個初學者等級的分享，主要介紹自己在開發golang module 的心得感想、如何發布module、以及分享目前已開發的台灣身分證驗證的golang module, 也希望藉由此機會可以歡迎前輩和新朋友多多指教建議",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        }
+      ],
+      "issueNumber": 7
+    },
+    {
+      "id": 52650,
+      "title": "TOOCON #6",
+      "year": 2023,
+      "startDate": "2023-06-06T19:00:00+08:00",
+      "endDate": "2023-06-06T21:00:00+08:00",
+      "dateLabel": "2023.06.06",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-6/",
+      "venueName": "新加坡商鈦坦科技高雄辦公室（國泰高雄商業大樓 28 樓）",
+      "venueAddress": "高雄市三民區九如一路502號",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "謝亭均/Tony",
+          "company": "",
+          "title": "",
+          "bio": "Android 工程師",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E8%25AC%259D%25E4%25BA%25AD%25E5%259D%2587-1.jpg"
+        },
+        {
+          "name": "楊志仁 Robert Yang （矽谷水果哥）",
+          "company": "",
+          "title": "",
+          "bio": "Robert 老師在高科技產業服務 30年，在多家美商500強公司，包括戴爾電腦丶蘋果丶旭電，擔任 PM 多年。\n1992 畢業於喬治亞理工學院電機系，並擁有工業工程及企業管理 （MBA) 雙碩士。\n50歲從美國蘋果退休，回到台灣定居。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E6%259C%25AA%25E5%2591%25BD%25E5%2590%258D%2520-%25207.jpg"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "陳強尼",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E9%2599%25B3%25E5%25BC%25B7%25E5%25B0%25BC_Cs6WSvt.jpg"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "7:00 PM",
+          "title": "開場",
+          "description": "介紹 GDG 高雄和 TOOCON",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        },
+        {
+          "time": "7:15 PM",
+          "title": "在外商擔任 PM 的十八般武藝 - 楊志仁 Robert Yang （矽谷水果哥）",
+          "description": "外商許多硬體軟體項目，都會有專案經理負責責統籌，一流的 PM，必須身懷十八般武藝，必須能夠見招拆招，使命必達，在不斷變化的環境下，能夠把產品丶專案，如期完成！ 演講者在高科技產業30年，來聽他分享戴爾電腦丶蘋果，產業龍頭的真實案例。",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        },
+        {
+          "time": "8:15 PM",
+          "title": "接案經驗談 - 謝亭均/Tony",
+          "description": "分享接案的前置作業以及辛酸血淚、注意事項等等",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        }
+      ],
+      "issueNumber": 6
+    },
+    {
+      "id": 52649,
+      "title": "TOOCON #5",
+      "year": 2023,
+      "startDate": "2023-05-09T19:00:00+08:00",
+      "endDate": "2023-05-09T21:00:00+08:00",
+      "dateLabel": "2023.05.09",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-5/",
+      "venueName": "新加坡商鈦坦科技高雄辦公室（國泰高雄商業大樓 28 樓）",
+      "venueAddress": "高雄市502 九如一路",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "Khan",
+          "company": "OakMega",
+          "title": "Cofounder",
+          "bio": "創業中的工程師\n熱愛各種軟硬技術和各種程式語言",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/12389E7E-C4E3-4F9F-9821-6483A4432E31%2520-%2520Khan%2520L_GwZhwEt.JPG"
+        },
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "Yahoo!",
+          "title": "Sr. Engineer",
+          "bio": "從 Android 2.3 時代開發到現在，Android 開發者。喜歡分享所學及技術，也喜歡摸索酷東西。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "陳強尼",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E9%2599%25B3%25E5%25BC%25B7%25E5%25B0%25BC_Cs6WSvt.jpg"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "7:00 PM",
+          "title": "開場",
+          "description": "介紹 GDG 高雄和 TOOCON",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        },
+        {
+          "time": "7:15 PM",
+          "title": "用 Extension 寫一個不用打字的 ChatGPT 使用介面 - 李瑋航",
+          "description": "開發上因為很常使用到 ChatGPT，但程式碼是英文，問問題想用中文，切換起來還要打字有點累。準備分享 Chrome Extension V3 的架構和 manifest.json 寫法，直接做一個語音操控 ChatGPT 的 Chrome Extension",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        },
+        {
+          "time": "8:15 PM",
+          "title": "用 Kotlin Multiplatform 創建跨平台的 Android DeepLink 測試工具：Compose Desktop 實踐分享 - 劉瑞元 (Ray Yuan Liu)",
+          "description": "這個議程將會分享 Kotlin Multiplatform 及 Compose Desktop 的使用心得。包含快速入們、如何撰寫測試、如何引入 Library 以及 Compose 在 Desktop 上與 Android 上使用的不同之處。",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        }
+      ],
+      "issueNumber": 5
+    },
+    {
+      "id": 52261,
+      "title": "TOOCON #4",
+      "year": 2023,
+      "startDate": "2023-04-11T19:00:00+08:00",
+      "endDate": "2023-04-11T21:00:00+08:00",
+      "dateLabel": "2023.04.11",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-4/",
+      "venueName": "桌覓桌遊休閒空間",
+      "venueAddress": "高雄市苓雅區林泉街38巷9弄7號1樓",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "陳強尼",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E9%2599%25B3%25E5%25BC%25B7%25E5%25B0%25BC_Cs6WSvt.jpg"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "7:00 PM",
+          "title": "開場",
+          "description": "介紹 GDG 高雄和 TOOCON",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        },
+        {
+          "time": "7:15 PM",
+          "title": "用 Android Compose 寫 BMI 計算機之近期減肥心得",
+          "description": "本次分享分為兩個部分\n第一個是介紹如何用 Android 最新的 Compose UI 框架寫一個 BMI 計算機\n第二個是分享我這一年來減重八公斤的過程和心得",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        },
+        {
+          "time": "8:15 PM",
+          "title": "會眾交流分享",
+          "description": "現場會眾自我介紹 & 交流",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        }
+      ],
+      "issueNumber": 4
+    },
+    {
+      "id": 50966,
+      "title": "TOOCON #3",
+      "year": 2023,
+      "startDate": "2023-03-07T19:00:00+08:00",
+      "endDate": "2023-03-07T21:00:00+08:00",
+      "dateLabel": "2023.03.07",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-3/",
+      "venueName": "桌覓桌遊休閒空間",
+      "venueAddress": "高雄市苓雅區林泉街38巷9弄7號1樓",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "蔡秀吉 Tsai, Hsiu-Chi",
+          "company": "",
+          "title": "",
+          "bio": "清大電資院學士班（拜訪研究）, GDSC NYCU Lead",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/me%2520-%2520Alex%2520Tsai.png"
+        },
+        {
+          "name": "亞瀾 Jacob",
+          "company": "",
+          "title": "",
+          "bio": "Polylingual Development, 構建字典和識字工具",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/Jacob-profile%2520-%2520J%2520Bowdoin.JPG"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "陳強尼",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E9%2599%25B3%25E5%25BC%25B7%25E5%25B0%25BC_Cs6WSvt.jpg"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "7:00 PM",
+          "title": "開場",
+          "description": "介紹 GDG 高雄和 TOOCON",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        },
+        {
+          "time": "7:10 PM",
+          "title": "原生雲 (Google Cloud) 部屬 5G O-RAN 開放基站的發展及展望",
+          "description": "本議程將介紹傳統電信基站架構與開放基站架構 (O-RAN) 的不同之處，以及O-RAN是如何利用 Kubernetes (container) 來安裝 xAPP 進一步實現網路智慧化，以及原生雲 (Google Cloud) 部屬 5G O-RAN 的發展及展望。\n希望能透過相關經驗的分享，鼓勵更多有志青年投入開放基站開源軟體的開發。\n\n（考量 GCP 需要額外費用，且模擬基站對硬體配置有一定的要求，因此本議程為純演講形式，非動手做工作坊）",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        },
+        {
+          "time": "8:15 PM",
+          "title": "Polylingual Development, 構建字典和識字工具",
+          "description": "了解我如何使用 OpenAI 和 SvelteKit 為 Svelte 文檔站點構建類似 ChatGPT 的多語言對話搜索。\n\n了解我如何使用 Firebase Auth 保護我的 API，並獲得一些關於如何使用 Firebase 為您自己或您的公司創建多語言搜索工具的想法。",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        },
+        {
+          "time": "8:55 PM",
+          "title": "結束 ＆ 交流 ＆ TOOCON #4（4/11） 再見",
+          "description": "歡迎您報名 TOOCON #4（4/11） 講者，講者報名連結：\nhttps://forms.gle/Jxrgwp1UovNKDbtUA",
+          "dayTitle": "TOOCON",
+          "isIntro": false
+        }
+      ],
+      "issueNumber": 3
+    },
+    {
+      "id": 50626,
+      "title": "TOOCON #2",
+      "year": 2023,
+      "startDate": "2023-02-07T19:00:00+08:00",
+      "endDate": "2023-02-07T21:00:00+08:00",
+      "dateLabel": "2023.02.07",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-2/",
+      "venueName": "桌覓桌遊休閒空間",
+      "venueAddress": "高雄市苓雅區林泉街38巷9弄7號1樓",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "李健榮 Simen / 白牌工程師",
+          "company": "友達光電系統開發工程處",
+          "title": "經理",
+          "bio": "工程道士、幾本書的作/譯者",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/1011206_385949608191813_1788914237_n%2520-%2520simen%2520Li.jpeg"
+        },
+        {
+          "name": "Vin",
+          "company": "",
+          "title": "",
+          "bio": "國立地名大學外文系學士，鄉民口中的死文組 / 傳產採購 => web 後端碼農",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/S__22536287.jpg"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "7:00 PM",
+          "title": "開場 By Andy",
+          "description": "介紹 GDG 高雄和 TOOCON",
+          "dayTitle": "TOOCON #2",
+          "isIntro": false
+        },
+        {
+          "time": "7:10 PM",
+          "title": "打工仔的 SaaS 產品之路 By 李健榮 / Simen / 白牌工程師",
+          "description": "原本是世人眼中的硬體人，後來改行做軟體。\n從最早做 IoT 開源軟體與產品，到後來變成悲慘的接案打工仔。\n兩年前從台北舉家南遷歸鄉，結束了十餘年的北漂，返鄉後決定潛心打造出一個 SaaS 產品。\n想隨意分享這一路走來遇到的挑戰與諸多妙事，也希望藉這個機會多認識高雄的大家。",
+          "dayTitle": "TOOCON #2",
+          "isIntro": false
+        },
+        {
+          "time": "8:10 PM",
+          "title": "關於我轉職成碼農的那檔事 By Vin",
+          "description": "如果你現在有以下症頭，歡迎來聽聽：\n1. 線上課程五花八門，一堆人畢業轉職年薪百萬/翻倍，好想變成其中之一 ！\n2. 我適合寫程式嗎？\n3. 我想學，不知道怎麼開始、不知道要學什麼比較好？\n4. 要學到什麼程度才能找到工作？\n5. 我的 XX 方面很弱，寫程式是不是要 XX 很強啊？(自行代入國英數物理化學歷史地理公民體育家政等各種科目)\n6. 我現在已經 XX 歲了，還有機會轉職嗎？\n\n我會在聚會中針對以上問題，提出一點看法和大家交流，不保證是解藥，但希望能讓你稍微有點頭緒，少浪費一點時間在無謂的事情上。",
+          "dayTitle": "TOOCON #2",
+          "isIntro": false
+        }
+      ],
+      "issueNumber": 2
+    },
+    {
+      "id": 50527,
+      "title": "TOOCON #1",
+      "year": 2023,
+      "startDate": "2023-01-10T19:00:00+08:00",
+      "endDate": "2023-01-10T21:00:00+08:00",
+      "dateLabel": "2023.01.10",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-1/",
+      "venueName": "桌覓桌遊休閒空間",
+      "venueAddress": "高雄市苓雅區林泉街38巷9弄7號1樓",
+      "summary": "TOOCON 是由 GDG 高雄主辦，堅持大順路以南的中小型軟體相關交流聚會，因為活動跟二有關連，而且都在晚上舉辦，所以用 TWO 的諧音 TOO，於是中文名稱就叫「天黑黑月會」。",
+      "speakers": [
+        {
+          "name": "戴 維廷",
+          "company": "",
+          "title": "",
+          "bio": "安卓工程師、GDG 高雄組織者。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E6%25AD%25A3%25E6%2596%25B9%25E5%25BD%25A2%25E6%25BD%259B%25E6%25B0%25B4%25E8%25A1%25A3.png"
+        },
+        {
+          "name": "G7",
+          "company": "",
+          "title": "",
+          "bio": "foodpanda 後端工程師",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/Genchi%2520Lu.jpg"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "7:00 PM",
+          "title": "用最輕鬆的方式經營臉書程式社團",
+          "description": "原本 GDG Kaohsiung 臉書社團每篇貼文觸及人數大概三十上下；2022 年一月開始，我們每週大約花費一小時經營社團，到現在每篇貼文觸及人數最少四百、好一點破千、最高三萬，此外也有六百多位新朋友加入社團。\n分享我們的經營方法，同時也是 GDG Kaohsiung 臉書社團年度總結。",
+          "dayTitle": "TOOCON #1",
+          "isIntro": false
+        },
+        {
+          "time": "8:00 PM",
+          "title": "How Index Work in MySQL's InnoDB",
+          "description": "MySQL 的 InnoDB 中的索引運作原理簡介。",
+          "dayTitle": "TOOCON #1",
+          "isIntro": false
+        }
+      ],
+      "issueNumber": 1
+    }
+  ]
+}

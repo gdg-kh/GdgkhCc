@@ -1,0 +1,1221 @@
+{
+  "series": "devfest",
+  "title": "DevFest 高雄場",
+  "subtitle": "GDG Kaohsiung 年度旗艦技術年會，彙整 2023 至 2026 歷屆議程與專屬網站入口。",
+  "generatedAt": "2026-12-07T09:25:16.635Z",
+  "events": [
+    {
+      "id": 129908,
+      "title": "DevFest Kaohsiung 2026",
+      "year": 2026,
+      "startDate": "2026-11-14T09:00:54+08:00",
+      "endDate": "2026-11-14T18:00:00+08:00",
+      "dateLabel": "2026.11.14",
+      "timeRange": "09:00 - 18:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-devfest-kaohsiung-2026/",
+      "venueName": "KO-IN智高點 ｜ 數位孿生實驗基地",
+      "venueAddress": "新興區25號 中正三路",
+      "summary": "DevFest 2026 高雄場是 GDG Kaohsiung 舉辦的軟體技術年會。我們致力邀請外地的技術大神，讓高雄的開發者不用舟車勞頓就能與頂尖講者交流；我們更希望能打造一個專屬「高雄」的技術年會，讓高雄的講者、社群、和社群友善企業有更多交流的機會！",
+      "speakers": [
+        {
+          "name": "Eric ShangKuan",
+          "company": "Google",
+          "title": "Google 大中華區開發者生態系負責人",
+          "bio": "現任 Google 大中華區開發者生態系計劃主持人，透過 Google 開發技術、GDG 及 GDE 計劃來提供開發人員瞭解學習 Google 開發技術的資源，也協助討論並使用 Google 開發技術的開發人員成功。\n過去 Eric 曾在 Microsoft 擔任資深技術傳教士、GDG Taipei 創辦人、中華電信從事開發的工作，持續與開發社群互動\nhttps://gdgkh.cc/2026/share/speakers/eric_shangkuan/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/eric_shangkuan_dQLaDz5.jpg"
+        },
+        {
+          "name": "Kevin Chiu",
+          "company": "",
+          "title": "GDG Taipei Organizer / AI GDE",
+          "bio": "GDG Taipei Organizer / AI GDE",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2024-11-20%252011.03.43_QpkDxA4.jpg"
+        },
+        {
+          "name": "Simon Liu",
+          "company": "",
+          "title": "Google Cloud AI GDE",
+          "bio": "議程主題：#AI\n講師網站：https://www.linkedin.com/in/simonliuyuwei/\nSimon（劉育維）希望能夠嘗試應用 AI 解決客戶痛點，過去曾擔任過電信業的資深工程師和軟體業 MLOps 客戶技術成功工程師，幫助各大知名企業進行機器學習、深度學習、大型語言模型等人工智慧議題，並進行人工智慧架構規劃的討論，目前在 Medium 上已經公開超過 80 篇技術文章。\nSimon aims to apply AI to solve customer pain points. He previously worked as a senior engineer in the telecommunications industry and as an MLOps Customer Success Engineer in the software sector, assisting major companies with machine learning, deep learning, and large language models, as well as discussing AI architecture planning. He has published over 80 technical articles on Medium.",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-simon_liu_VKoC40f.png"
+        },
+        {
+          "name": "Weizhong Yang (a.k.a zonble)",
+          "company": "",
+          "title": "Google Flutter GDE",
+          "bio": "議程主題：#Mobile\nWeizhong Yang (a.k.a zonble) 是一位專注於行動平臺開發的工程師，已有數十年的 Objective C 和 macOS、iOS App 開發經驗。他曾參與 Cerence 語音產品、KKBOX 多個平臺的開發，以及 KKTIX 和 Uta Pass 的 iOS 版本，並且也貢獻於香草輸入法、小麥注音輸入法，以及各類 Flutter 插件的開源專案。\nWeizhong Yang (a.k.a zonble) is a mobile platform engineer with extensive experience in Objective C, macOS, and iOS app development. He has contributed to Cerence’s products, multiple platforms for KKBOX, and the iOS versions of KKTIX and Uta Pass. He has also contributed to open-source projects like OpenVanilla, McBopomofo, and Flutter plugins.",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/53011%2520-%2520Weizhong%2520Yang_0OmUYCv.jpeg"
+        },
+        {
+          "name": "史蒂夫•葉",
+          "company": "精誠集團",
+          "title": "技術處長",
+          "bio": "現任精誠集團技術處長，創立 I.D.E.A. 團隊並率先導入 FDE（前線部署工程）與 AI 驅動工作流，致力於 UI/UX 策略與系統架構的深度整合。曾創立 Able Studio（獲 2020 德國國家設計獎），帶領團隊主持千萬級「勞保局 e 化服務系統」重構。具備豐富跨領域實戰經驗，涵蓋金融交易系統、半導體供應鏈 CPQ 平台、零售與娛樂 POS/ERP/SCO 系統、FMCG 食品巨頭經銷數據整合，以及製造業 ERP 升級 POC 等高難度專案。獲選為 Gamma 全球創始品牌大使，相信透過深刻洞察與高確定性架構執行力，能持續為企業創造成長。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/steve_yeh_OvLbVxQ.jpg"
+        },
+        {
+          "name": "設計師勞哥",
+          "company": "SOTA Design",
+          "title": "Founder and Design Engineer",
+          "bio": "設計師勞哥 maylogger（formerly Even Wu），擁有超過 20 年的設計與數位產品開發經驗，現為 SOTA Design 創辦人。曾任 Gogoro Digital Design Lead、臺北市政府數位服務設計顧問，以及實踐大學 UI/UX 專業講師。\n跨足使用者體驗、產品設計與前端工程，長期參與大型網站、數位服務及複雜產品系統的設計與開發。曾參與科技、智慧交通、網路媒體、公共服務、文化創意及教育科技等不同產業領域的數位產品與使用者體驗設計。\nhttps://gdgkh.cc/2026/share/speakers/maylogger/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/maylogger_aXuXhBv.jpg"
+        },
+        {
+          "name": "王晟譯 / 饅頭",
+          "company": "",
+          "title": "",
+          "bio": "目前於高雄的網頁設計師，參與「診所通」網頁與 APP 的開發，以及多款系統後台介面製作。個人專案的部分，目前持續製作 3D 互動的 GACHAGO 抽獎網站、LINE 群組機器人以及開源字體「饅頭黑體」等。\nhttps://gdgkh.cc/2026/share/speakers/mantou/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/mantou_m19Wv0Y.jpg"
+        },
+        {
+          "name": "曾建霖",
+          "company": "高雄市立中醫醫院",
+          "title": "主治醫師",
+          "bio": "高雄市立中醫醫院 主治醫師\n喜歡研究 AI、程式設計與醫療資訊工具，並將這些技術實際應用在病歷生成、醫療資料整理與臨床工作流程改善上。關注的並不是「AI 能否取代醫師」，而是第一線醫療人員能否利用 AI 與軟體，重新設計真正符合臨床需求的醫療工具。\nhttps://gdgkh.cc/2026/share/speakers/jianlin/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/jianlin_cnNcHmk.jpg"
+        },
+        {
+          "name": "李坤峰",
+          "company": "",
+          "title": "",
+          "bio": "一位愛亂玩 AI 各式工具的腎臟科醫師，透過 AI 的幫助實現腦中各式的胡思亂想\nhttps://gdgkh.cc/2026/share/speakers/kunfeng_li/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/kunfeng_li_2eCG2Hi.jpg"
+        },
+        {
+          "name": "黃士峯",
+          "company": "高雄榮總",
+          "title": "主治醫師",
+          "bio": "我是黃士峯，目前在高雄榮總大腸直腸外科擔任主治醫師，同時也是成功大學資訊工程系醫學資訊組的博士生。臨床上主要做機器人微創手術，研究方向是把手術影像、術中資料跟臨床結果結合起來做預測模型。我把自己定位成 surgical data scientist，希望讓外科的經驗不只留在刀房裡，而是能變成可以被驗證、被複製的資料與模型。\nhttps://gdgkh.cc/2026/share/speakers/fredric_huang/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/fredric_huang_P1Ozkvr.jpg"
+        },
+        {
+          "name": "韋亞圖 Arturs Vancans",
+          "company": "Second Space",
+          "title": "Founder / 創辦人",
+          "bio": "Arturs Vancans 是科技創業者，也是高雄 Second Space 的創辦人。專注在 AI、軟體與自動化，只有一個執念：讓小團隊也能做到大團隊的戰鬥力。\nhttps://gdgkh.cc/2026/share/speakers/arturs_vancans/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/arturs_vancans_ggFc0JR.jpg"
+        },
+        {
+          "name": "劉瑞元",
+          "company": "",
+          "title": "",
+          "bio": "喜歡電腦、也愛寫程式，去年還在手作，今年風雲變色。變化很大，但也有更多的東西等著去學習。\n前幾週參加了神秘活動代班 AI 警察，事後卻來介紹 AI。\n請不要告訴之前那個活動的相關人員。🫢\nhttps://gdgkh.cc/2026/share/speakers/ray_yuan_liu/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/ray_yuan_liu_Tg1KH9q.jpg"
+        },
+        {
+          "name": "吳楷鈞",
+          "company": "GDGoC NSYSU",
+          "title": "GDGoC NSYSU ex Organizer",
+          "bio": "大家好我是 Kai，中山資工大四，目前在實驗室做最佳化與 AI 研究。近期在鑽研如何讓 Agent 更穩定地執行多步驟任務，很期待在 DevFest Kaohsiung 與大家見面，分享 Google ADK 的實務開發心得與技巧！\nhttps://gdgkh.cc/2026/share/speakers/kai_wu/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/kai_wu_KVHmkFN.jpg"
+        },
+        {
+          "name": "賴志銘",
+          "company": "社團法人無礙玩家生活關懷協會",
+          "title": "理事長",
+          "bio": "一位苦苦跟隨在AI進步的浪潮下為罕病身障家庭傳授AI工具能力的講師。\n南台/大仁/輔英科大業界講師\n生命分享教育課程>880場\n勞動部職訓AI課程講師\n屏果新報環宇時報記者\n創業輔導顧問\nhttps://gdgkh.cc/2026/share/speakers/chih_ming/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/chih_ming_NA7GHSK.jpg"
+        },
+        {
+          "name": "徐方繹（Fngi）",
+          "company": "GDG Taipei",
+          "title": "AIDefendLabs Fngi",
+          "bio": "GDG Taipei Organizer，DevFest Taipei 2024、2026 總召，開源 AI 資安組織 AIDEFEND Labs 兼任資深研究員。\n十五年以上全端工程與資安經驗，主要在受監理的金融體系，近年專注 LLM 紅隊、Agentic AI 安全架構與 AI 治理框架（NIST AI RMF、ISO 42001、OWASP LLM／Agentic Top 10、MITRE ATLAS）。\n曾於 RSAC 2026、InfoSec Taiwan 2026、COSCUP x UbuCon Asia 2026 分享 AI 安全實戰。平常用 DGX Spark 和 Mac 跑各種模型攻防，相信「先量出來，再談安全」。\nhttps://gdgkh.cc/2026/share/speakers/fngi_shiu/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/fngi_shiu_KcIJ8Uu.jpg"
+        },
+        {
+          "name": "李冠緯",
+          "company": "WordPress Taiwan Community",
+          "title": "Full-stack Developer & Community Organizer",
+          "bio": "李小胖 Bruce Lee，哈拉設計創辦人、全端開發者，擁有超過 10 年網站開發與自由接案經驗，長期投入 WordPress、Web 開發、AI 與自動化應用。目前為 WordPress 台北小聚主辦人及 GDG Taipei Organizer，持續參與技術社群與開源活動。近年專注於 AI Agent、WebMCP、生成式 AI 與開發工作流，探索如何讓 AI 從「回答問題」進一步理解網站、操作工具，並真正參與產品開發與日常工作流程。\nhttps://gdgkh.cc/2026/share/speakers/bruce_lee/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/bruce_lee_tMZQ99F.jpg"
+        },
+        {
+          "name": "Johnny Sung (宋岡諺)",
+          "company": "GDG Taipei",
+          "title": "DevOps/SRE",
+          "bio": "現任企業 DevOps / SRE 工程師，熱衷鑽研前瞻技術與自動化實踐。\n開發背景深厚，具備從 App 原生開發到容器化架構的完整資歷。\n同時也是社群技術推廣者，不定時會在各社群出沒，喜歡玩一些有意思的東西。\nhttps://gdgkh.cc/2026/share/speakers/johnny_sung/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/johnny_sung_dPGtAc4.jpg"
+        },
+        {
+          "name": "John Lu",
+          "company": "",
+          "title": "Senior Machine Learning Engineer",
+          "bio": "John 是一線大廠的 Senior Machine Learning Engineer，實務經驗涵蓋大型語言模型 (LLM) 與視覺語言模型 (VLM) 的訓練，以及 RAG 與 AI Agent 的建構。他喜歡拆解事物的底層邏輯，再重組成可執行的程式，應用到真實問題上。曾在 PyCon APAC 與 COSCUP 擔任講者，分享機器學習應用與 On-Device ML，講題包括「TasteGram：以 TensorFlow 與 Python 進行影像美學評分」與「Kimoji：以 On-Device LLM 打造心情日記的智慧撰稿系統」。\nhttps://gdgkh.cc/2026/share/speakers/john_lu/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/john_lu_OrRyNWP.jpg"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "森麟 Leigh",
+          "company": "",
+          "title": "",
+          "bio": "報到桌解說\n閱讀與編織狂熱者。\n\nhttps://gdgkh.cc/2026/share/staff/leigh/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/leigh_jcB8BcV.jpg"
+        },
+        {
+          "name": "布魯克 Brook",
+          "company": "開發者 Buffet",
+          "title": "",
+          "bio": "報到桌解說\n前端工程師，開發者 Buffet 成員，喜歡交朋友但不擅長認臉\n\nhttps://gdgkh.cc/2026/share/staff/brook/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/brook_IXRkgX1.jpg"
+        },
+        {
+          "name": "Mac",
+          "company": "開發者 Buffet",
+          "title": "",
+          "bio": "報到桌解說\nRWD - Response Wow Developer\n\nhttps://gdgkh.cc/2026/share/staff/mac/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/mac_JSAYoQg.jpg"
+        },
+        {
+          "name": "阿朱 A Ju",
+          "company": "",
+          "title": "",
+          "bio": "報到桌解說\n你好你好👋\n\nhttps://gdgkh.cc/2026/share/staff/a_ju/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/a_ju_dN8bnvJ.jpg"
+        },
+        {
+          "name": "種子 Corey",
+          "company": "",
+          "title": "System Analyst",
+          "bio": "影像紀錄者\nHello 大家安安，我是 Corey，也可以叫我種子，目前住高雄，主要做 System Analyst。以前在新創產業當了八年一條龍網站工程師，從 MIS + Programmer 一路摸到 MVC、前後端分離架構，最後變成 SA、Team Leader。現在則持續在系統分析、跨團隊協作、雲端與 GenAI 之間到處亂跑。興趣是動漫、遊戲、旅行、3C，歡迎認識聊聊～\n\nhttps://gdgkh.cc/2026/share/staff/corey/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/corey_9saEqph.jpg"
+        },
+        {
+          "name": "張哲嘉 Zhe-Jia Zhang",
+          "company": "",
+          "title": "Senior Full-Stack Engineer",
+          "bio": "影片紀錄者\n嗨，我是哲嘉，資深全端工程師。\n目前在高雄活躍於各類技術社群活動。\n經營 YouTube「ZJ 科技誌」，分享規格驅動開發、實用 AI 工具落地與技術深度訪談。\nLinkedIn: https://www.linkedin.com/in/zhejiazhang\nYouTube: https://youtube.com/@zjtech-cl6wk\n\nhttps://gdgkh.cc/2026/share/staff/zhejia_zhang/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/zhejia_zhang_wSO56z1.jpg"
+        },
+        {
+          "name": "胤瑄 Bella",
+          "company": "",
+          "title": "管線管理工程師",
+          "bio": "影片紀錄者\n軟體有 pipeline，我是管實體的 pipeline\n\nhttps://gdgkh.cc/2026/share/staff/bella/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/bella_rRZ4x5E.jpg"
+        },
+        {
+          "name": "黃立仁 Aaron Ng",
+          "company": "",
+          "title": "",
+          "bio": "專業掃描手\n從 AI 演算法開發到致力於將 AI 技術落地到真實場域問題\n\nhttps://gdgkh.cc/2026/share/staff/aaron_ng/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/aaron_ng_Iui86nF.jpg"
+        },
+        {
+          "name": "鄭詠鴻 Rix",
+          "company": "GDG on Campus NSYSU",
+          "title": "Project Team Leader",
+          "bio": "專業掃描手\n嗨~我是Rix，我是GDGoC NSYSU的成員！\n\nhttps://gdgkh.cc/2026/share/staff/rix/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/rix_KJABNft.jpg"
+        },
+        {
+          "name": "饅頭 Mant0u",
+          "company": "",
+          "title": "",
+          "bio": "視覺設計師\n曾經做了一個開源字體，也做了一個神奇的抽獎網站，現在是一個打雜的介面設計師\n\nhttps://gdgkh.cc/2026/share/staff/mantou/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/mantou_Z1OEt1H.jpg"
+        },
+        {
+          "name": "小吳 Ka-iu",
+          "company": "",
+          "title": "Backend Engineer",
+          "bio": "餐飲小天使\n低調和善的後端工程師。\n不管是寫程式還是看劇情，都會忍不住想追究背後的邏輯與假設。\n#WFH #Linux-gamer #ACG\n\nhttps://gdgkh.cc/2026/share/staff/ka_iu/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/ka_iu_63KSzIC.jpg"
+        },
+        {
+          "name": "淇翔 Aaron",
+          "company": "中華電信",
+          "title": "電信後端工程師",
+          "bio": "餐飲小天使\n假日無聊出來走走\n\nhttps://gdgkh.cc/2026/share/staff/chixiang/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/chixiang_Bp7RR18.jpg"
+        },
+        {
+          "name": "高挺哲 Ko Theng Tiat",
+          "company": "",
+          "title": "硬體工程師 PM",
+          "bio": "議程廳助手\n智慧產品的工程師 PM です！\n\nhttps://gdgkh.cc/2026/share/staff/ting_zhe/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/ting_zhe_46NpEEu.jpg"
+        },
+        {
+          "name": "文博 Ace",
+          "company": "",
+          "title": "",
+          "bio": "議程廳助手\n大家好，我是 文博！\n熱愛交流與團隊協作，平時喜歡接觸新事物。\n很高興能以志工身分參與，期待在活動現場為大家提供最好的協助！\n\nhttps://gdgkh.cc/2026/share/staff/ace/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/ace_RDGsjew.jpg"
+        },
+        {
+          "name": "莊承恩 Taick",
+          "company": "GDGoc NSYSU",
+          "title": "GDGoc NSYSU 教學",
+          "bio": "議程廳助手\n我是 Taick，是 GDGoc NSYSU 的教學\n\nhttps://gdgkh.cc/2026/share/staff/taick/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/taick_ZvikFqh.jpg"
+        },
+        {
+          "name": "陳展皝 David",
+          "company": "GDGoC NSYSU",
+          "title": "",
+          "bio": "議程廳助手\n離不開GDG的人\n\nhttps://gdgkh.cc/2026/share/staff/david_chen/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/david_chen_4nvZEyX.jpg"
+        },
+        {
+          "name": "皮蛋 Pidan",
+          "company": "超達網路科技有限公司",
+          "title": "Chief Customer Support",
+          "bio": "議程廳助手\n嗨，這裡是皮蛋。\n目前中山資工大二，同時也是 GDGoC NSYSU 的 Organizer。\n主要寫 Discord Bot，歡迎大家互相交流！\n也歡迎來我的 Blog 逛逛：https://bruh0422.xyz/\n\nhttps://gdgkh.cc/2026/share/staff/pidan/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/pidan_BwgIq3i.jpg"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "9:00 上午",
+          "title": "開幕 - 戴維廷 Andy",
+          "description": "介紹今日活動",
+          "dayTitle": "第一會場",
+          "isIntro": false
+        },
+        {
+          "time": "09:20",
+          "title": "AI Agents 新典範：軟體工程師在 Agentic Era 的重塑與機遇 - Eric ShangKuan",
+          "description": "https://gdgkh.cc/2026/share/speakers/eric_shangkuan/",
+          "dayTitle": "第一會場",
+          "isIntro": false
+        },
+        {
+          "time": "10:00",
+          "title": "當解析變免費，考古題平台還剩下什麼價值？ - 李坤峰",
+          "description": "https://gdgkh.cc/2026/share/speakers/kunfeng_li/",
+          "dayTitle": "第一會場",
+          "isIntro": false
+        },
+        {
+          "time": "11:00",
+          "title": "Vibe Code 不翻車：AI + 10,000 個測試 - 韋亞圖",
+          "description": "https://gdgkh.cc/2026/share/speakers/arturs_vancans/",
+          "dayTitle": "第一會場",
+          "isIntro": false
+        },
+        {
+          "time": "11:50",
+          "title": "Pizza Time",
+          "description": "",
+          "dayTitle": "第一會場",
+          "isIntro": false
+        },
+        {
+          "time": "12:30",
+          "title": "如何找到適合自己的 Agentic Workflow - 劉瑞元",
+          "description": "https://gdgkh.cc/2026/share/speakers/ray_yuan_liu/",
+          "dayTitle": "第一會場",
+          "isIntro": false
+        },
+        {
+          "time": "13:00",
+          "title": "WebMCP：讓 AI 知道你的網站可以怎麼操作 - 李冠緯",
+          "description": "https://gdgkh.cc/2026/share/speakers/bruce_lee/",
+          "dayTitle": "第一會場",
+          "isIntro": false
+        },
+        {
+          "time": "13:30",
+          "title": "Everything as Code：用 Google Antigravity, ADK 與 Open-X 驅動文件自動化 - 劉育維",
+          "description": "https://gdgkh.cc/2026/share/speakers/simon_liu/",
+          "dayTitle": "第一會場",
+          "isIntro": false
+        },
+        {
+          "time": "14:20",
+          "title": "準備中",
+          "description": "https://gdgkh.cc/2026/share/session/session_5_3/",
+          "dayTitle": "第一會場",
+          "isIntro": false
+        },
+        {
+          "time": "15:00",
+          "title": "它拒絕了，但思考鏈出賣了它：Gemma 4 紅隊實測、一個我撤回的結論，與上線前的三道護欄 - 徐方繹（Fngi）",
+          "description": "https://gdgkh.cc/2026/share/speakers/fngi_shiu/",
+          "dayTitle": "第一會場",
+          "isIntro": false
+        },
+        {
+          "time": "16:00",
+          "title": "當設計遇到 AI — 末日崛起 - 王晟譯 / 饅頭、設計師勞哥、史蒂夫•葉",
+          "description": "https://gdgkh.cc/2026/share/speakers/mantou/、https://gdgkh.cc/2026/share/speakers/maylogger/、https://gdgkh.cc/2026/share/speakers/steve_yeh/",
+          "dayTitle": "第一會場",
+          "isIntro": false
+        },
+        {
+          "time": "17:30",
+          "title": "閉幕 - 戴維廷 Andy",
+          "description": "GDG 高雄社群名牌卡結算",
+          "dayTitle": "第一會場",
+          "isIntro": false
+        },
+        {
+          "time": "10:00",
+          "title": "從臨場發揮到穩定交付: 利用 Antigravity 構建穩定、可重用的Google ADK 個人助理 - 吳楷鈞",
+          "description": "https://gdgkh.cc/2026/share/speakers/kai_wu/",
+          "dayTitle": "第二會場",
+          "isIntro": false
+        },
+        {
+          "time": "11:00",
+          "title": "從臨床痛點到 Chrome Extension：醫師打造「更好的健保雲端 2.0」的實戰故事 - 曾建霖",
+          "description": "https://gdgkh.cc/2026/share/speakers/jianlin/",
+          "dayTitle": "第二會場",
+          "isIntro": false
+        },
+        {
+          "time": "11:30",
+          "title": "從手術室到教室：我如何打造自己的即時 AI 學習助手 - 黃士峯",
+          "description": "https://gdgkh.cc/2026/share/speakers/fredric_huang/",
+          "dayTitle": "第二會場",
+          "isIntro": false
+        },
+        {
+          "time": "12:30",
+          "title": "從受助者到賦能者：AI 如何重塑社會安全網的「數位平權」 - 賴志銘",
+          "description": "https://gdgkh.cc/2026/share/speakers/chih_ming/",
+          "dayTitle": "第二會場",
+          "isIntro": false
+        },
+        {
+          "time": "13:00",
+          "title": "我用 Antigravity 和 Gemini 寫了生平第一部交響曲 - zonble",
+          "description": "https://gdgkh.cc/2026/share/speakers/zonble/",
+          "dayTitle": "第二會場",
+          "isIntro": false
+        },
+        {
+          "time": "13:30",
+          "title": "當 API Gateway 遇上 MCP：讓企業既有 API 變成 AI Agent 的工具 - Johnny Sung (宋岡諺)",
+          "description": "https://gdgkh.cc/2026/share/speakers/johnny_sung/",
+          "dayTitle": "第二會場",
+          "isIntro": false
+        },
+        {
+          "time": "15:00",
+          "title": "AI 攻防技術擂台：從 Jailbreak 到 AutoDAN，LLM 如何被攻破、又該怎麼防守 - John Lu",
+          "description": "https://gdgkh.cc/2026/share/speakers/john_lu/",
+          "dayTitle": "第二會場",
+          "isIntro": false
+        },
+        {
+          "time": "13:00",
+          "title": "用 Agy 和 Google ADK 打造你的「全自動 AI 虛擬團隊」 - 邱哲綸",
+          "description": "https://gdgkh.cc/2026/share/speakers/kevin_chiu/",
+          "dayTitle": "第三會場",
+          "isIntro": false
+        }
+      ],
+      "dedicatedSiteUrl": "2026/",
+      "sideEvent": {
+        "id": 131962,
+        "title": "DevFest Kaohsiung 2026 After Buffet",
+        "dateLabel": "2026.11.14",
+        "timeRange": "19:00 - 21:00",
+        "venueName": "都會美饌餐廳",
+        "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-devfest-kaohsiung-2026-after-buffet/"
+      }
+    },
+    {
+      "id": 100790,
+      "title": "DevFest Kaohsiung X S. TW Communities Gathering 2025",
+      "year": 2025,
+      "startDate": "2025-11-22T08:30:00+08:00",
+      "endDate": "2025-11-23T18:00:00+08:00",
+      "dateLabel": "2025.11.22",
+      "timeRange": "08:30 - 18:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-devfest-kaohsiung-x-s-tw-communities-gathering-2025/",
+      "venueName": "KO-IN智高點",
+      "venueAddress": "高雄市新興區中正三路25號",
+      "summary": "今年 GDG Kaohsiung 和開發者 Buffet 一起在高雄舉辦軟體社群年會，英文名稱為「DevFest Kaohsiung X S. TW Communities Gathering 2025」，中文名稱為「DevFest 高雄場 X 南臺灣技術社群大聚 2025」。",
+      "speakers": [
+        {
+          "name": "Kevin Chiu",
+          "company": "",
+          "title": "GDG Taipei Organizer / AI GDE",
+          "bio": "GDG Taipei Organizer / AI GDE",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2024-11-20%252011.03.43_QpkDxA4.jpg"
+        },
+        {
+          "name": "Simon Liu",
+          "company": "",
+          "title": "Google Cloud AI GDE",
+          "bio": "議程主題：#AI\n講師網站：https://www.linkedin.com/in/simonliuyuwei/\nSimon（劉育維）希望能夠嘗試應用 AI 解決客戶痛點，過去曾擔任過電信業的資深工程師和軟體業 MLOps 客戶技術成功工程師，幫助各大知名企業進行機器學習、深度學習、大型語言模型等人工智慧議題，並進行人工智慧架構規劃的討論，目前在 Medium 上已經公開超過 80 篇技術文章。\nSimon aims to apply AI to solve customer pain points. He previously worked as a senior engineer in the telecommunications industry and as an MLOps Customer Success Engineer in the software sector, assisting major companies with machine learning, deep learning, and large language models, as well as discussing AI architecture planning. He has published over 80 technical articles on Medium.",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-simon_liu_VKoC40f.png"
+        },
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "Yahoo!",
+          "title": "Sr. Engineer",
+          "bio": "從 Android 2.3 時代開發到現在，Android 開發者。喜歡分享所學及技術，也喜歡摸索酷東西。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
+        },
+        {
+          "name": "何崧宇 LeoHe",
+          "company": "國泰世華銀行",
+          "title": "雲端架構師",
+          "bio": "國泰世華銀行擔任雲端架構師\n曾於補教業擔任講師，經歷橫跨科技業、軟體業、金融業跨國資訊專案\n參與大型網頁軟體架構由單體式到現代化微服務演進架構規劃和設計\n現主責系統上雲評估設計、策略制定和規劃，也從事內部技術講師，是一名方法論實踐者\n具備多項專業證照 (TOGAF 、PMP、GCP-PCA 、AWS-SAA、CKA、CKS)",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-leo_he_UUhCSJt.png"
+        },
+        {
+          "name": "Matthias Geisler",
+          "company": "Thermondo",
+          "title": "Senior Software Engineer",
+          "bio": "True believer in (Kotlin) Multiplatform and working with it since 2019. Builds solutions for Android.\nOrganizer of KUG Berlin, GDG Android Berlin, XTC Berlin and more.",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/matthias-geisler.jpg"
+        },
+        {
+          "name": "Denken Chen",
+          "company": "",
+          "title": "",
+          "bio": "數位身分研究者，《立法院大小聲》app 開發者，《台灣電子書搜尋》與《Web3Matters 馬特週報》發起者，曾任《數位時代》專欄作者。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/IMG_1850%2520-%2520Denken%2520Chen_Am8fHgk.jpeg"
+        },
+        {
+          "name": "瓦特老師 CHENG, YUNG-CHUN",
+          "company": "",
+          "title": "",
+          "bio": "桃園市大勇國小教師\n桃園市LDS科技藝術社群\n親子天下創新100教師",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-yung_chun_vJJjq2J.png"
+        },
+        {
+          "name": "韋亞圖 Arturs Vancans",
+          "company": "Second Space",
+          "title": "Founder",
+          "bio": "Arturs Vancans is the founder of Second Space, a 24/7 members-only coworking hub in Kaohsiung designed for entrepreneurs, digital nomads, and students. With a Master’s in Electronics and Computer Engineering from the University of York, his experience spans IoT, AI/ML, fintech, and large-scale distributed systems—now channeled into creating a vibrant space that fuses technology with creative collaboration.",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-arturs_vancans_Gaodnj3.png"
+        },
+        {
+          "name": "史蒂夫•葉 Steve Yeh",
+          "company": "精誠集團",
+          "title": "技術處長",
+          "bio": "現任精誠集團技術處長，致力於 UI/UX 設計與技術開發的整合與創新。2017 年創立 Able Studio，帶領團隊以人本設計為核心，成功為國內上市櫃企業、勞保局 e 化服務系統、零售通路、影音串流平台及矽谷新創企業等多領域客戶打造數位轉型解決方案，並於 2020 年榮獲德國國家設計獎優勝。曾任職於義美聯電與金色三麥餐飲集團，擔任數位內容與創意策劃部門經理，擁有豐富的跨領域產品開發及創新策劃經驗。相信透過深刻的使用者洞察與創新技術，能夠持續為企業創造成長與長遠價值。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-steve_yeh_Bd4GxcV.png"
+        },
+        {
+          "name": "黃立仁 Aaron Ng",
+          "company": "",
+          "title": "",
+          "bio": "AI 研發工程師",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-aaron_ng_uJ567kC.png"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "8:30 AM",
+          "title": "開放報到",
+          "description": "",
+          "dayTitle": "11/22 - 會場 1",
+          "isIntro": false
+        },
+        {
+          "time": "9:00 AM",
+          "title": "開幕",
+          "description": "1. GDG 高雄介紹。\n2. 誠研創新介紹。\n3. 高雄市府介紹。",
+          "dayTitle": "11/22 - 會場 1",
+          "isIntro": false
+        },
+        {
+          "time": "10:00 AM",
+          "title": "敬請期待",
+          "description": "「中文議程」：敬請期待",
+          "dayTitle": "11/22 - 會場 1",
+          "isIntro": false
+        },
+        {
+          "time": "11:00 AM",
+          "title": "我如何使用 Firebase 打造 AI 機器人咖啡師！- 韋亞圖 / Arturs Vancans",
+          "description": "「英文議程」：我使用了 Firebase 和 Google Cloud 服務，將我們的 AI 機器人咖啡師 與跨越多個 IoT 設備（臉部掃描儀、機器人本身和我們的行動應用程式）的即時數據流連接起來。\n\n訂單、身份驗證和即時狀態更新全部透過 Firebase 的即時資料庫（Real-time Database）和 雲端函式（Cloud Functions）瞬間同步。",
+          "dayTitle": "11/22 - 會場 1",
+          "isIntro": false
+        },
+        {
+          "time": "12:30 PM",
+          "title": "Multi-agent 協作時代：Agent2Agent Protocol 初探與實作 - 黃立仁 / Aaron Ng",
+          "description": "「中文議程」：在我們看不到的 AI Agent 背後，每一次的任務都宛如多個 Agent 組成的智慧團隊在幫我們工作，Agent 與 Agent 之間協作的重要性將越來越重要，Agentic AI 應用也正式來到了 Multi-agent 協作的時代。\n\nGoogle 今年推出的 Agent2Agent(A2A) Protocol 在當中扮演什麼樣的角色呢？讓我們呼應這一次 DevFest 主題 — 實作（Implements），初探其應用。MCP (Model Context Protocol) 讓 Agent 使用工具的方式標準化，A2A 讓 Agent 間用同樣的語言溝通，這次的分享將實作並初探目前主流架構之間如何協作，如：Pydantic AI, LangChain, LangGraph 等。",
+          "dayTitle": "11/22 - 會場 1",
+          "isIntro": false
+        },
+        {
+          "time": "1:30 PM",
+          "title": "生成式 AI 賦能日常辦公與決策：案例經驗談 - 何崧宇 / LeoHe",
+          "description": "「中文議程」：「生成式 AI 賦能日常辦公與決策：案例經驗談」，將深入剖析生成式 AI 在企業日常辦公、協作與決策流程中的真實應用場景。\n\n透過在金融產業實務案例，分享 AI 工具如何提升工作效率、優化團隊溝通，帶領聽眾了解從 AI 技術使用、流程整合到責任式 AI 的挑戰與解方，協助把握生成式 AI 驅動數位轉型的關鍵契機。",
+          "dayTitle": "11/22 - 會場 1",
+          "isIntro": false
+        },
+        {
+          "time": "2:30 PM",
+          "title": "老師，我覺得 AI 生圖不是我的作品。 - 瓦特老師 / CHENG, YUNG-CHUN",
+          "description": "「中文議程」：1. 一個在電腦教室教藝術的老師；了解當小智說：「皮卡丘，就是你了！」皮卡丘的心情。\n2. 對一切好奇的小學生：求學歷程中，學生從動物變植物最後變成礦物的台灣教育。\n3. 老師我覺得 AI 生出來的圖，不是我的作品。\n4. 最好的有感方式就是 - 創作。\n5. 創作來自於生活中的點滴。\n6. Gemini AI輔助生成式藝術（Generative Art）創作。\n7. PBL是AI時代教育的好方法。",
+          "dayTitle": "11/22 - 會場 1",
+          "isIntro": false
+        },
+        {
+          "time": "3:10 PM",
+          "title": "Pizza Time & 交流時間",
+          "description": "",
+          "dayTitle": "11/22 - 會場 1",
+          "isIntro": false
+        },
+        {
+          "time": "4:30 PM",
+          "title": "當設計遇到現實世界 — 荔枝到了，但她沒笑 - 史蒂夫•葉 / Steve Yeh",
+          "description": "「中文議程」：設計的理想，美得如詩句般優雅：「千里送荔枝，只為博君一笑。」\n但在真實的專案裡，荔枝送到了，卻沒人笑，甚至沒人發現它來過。\n煞費苦心打造的無障礙設計、自助服務平台、國際等級的體驗，最終的成果往往是「平順無聲」，就像氧氣一樣重要卻不被察覺。\n\n本場分享延續 WebConf 2024《人月鬼話》的觀察視角，談設計落地時的各種現實困境與心理落差，從 UI/UX 實作、無障礙體驗到科技向善的內功修煉，邀請大家一起思考：\n• 設計被看不見，是做對了，還是做錯了？\n• 當「沒抱怨」成為唯一的回饋，我們還剩下什麼驕傲？\n• 如何讓科技真正落實「善」，而非淪為漂亮的標籤？\n\n這不是一場談夢想的演講，而是一場關於「把理想送出去後，它能否真的被接受」的真實練習。",
+          "dayTitle": "11/22 - 會場 1",
+          "isIntro": false
+        },
+        {
+          "time": "5:30 PM",
+          "title": "閉幕",
+          "description": "活動總結 & GDG 高雄社群名牌卡結算贈獎",
+          "dayTitle": "11/22 - 會場 1",
+          "isIntro": false
+        },
+        {
+          "time": "7:00 PM",
+          "title": "After Buffet",
+          "description": "高雄商旅 Urban Café 都會美饌",
+          "dayTitle": "11/22 - 會場 1",
+          "isIntro": false
+        },
+        {
+          "time": "11:00 AM",
+          "title": "Gemini in Android development - 劉瑞元 / RayYuan Liu",
+          "description": "「中文議程」：今年 Gemini 整合更多功能到 Android Studio 裡頭了，這些新功能如何增加工作的效率、改變工作的方式呢？Gemini 還能怎麼協助軟體開發？這個議程將會介紹 Gemini in Android Studio 的各種功能，以及用 Google 提供的工具來改善我們工作的每一天。",
+          "dayTitle": "11/22 - 會場 2",
+          "isIntro": false
+        },
+        {
+          "time": "1:30 PM",
+          "title": "XP (極限開發) 遇上 AI？ - Matthias Geisler",
+          "description": "「英文議程」：「AI 革命」的一大承諾是讓工程師的生活更輕鬆。但它真的能實現這個目標嗎？\n\n另一方面，我們有主要屬於極限編程 (eXtreme Programming, XP) 範疇的技術，這些技術強調協作工作。這些實務經驗證實能夠提升軟體開發的生產力與穩定性。\n\nAI 會讓你更快還是更慢？我們真的能靠「說」來產生程式碼嗎？這是一個好的組合嗎？你能擴展你的邊界上下文（Bounded Context） 嗎？它在程式碼審查 (Code Review) 方面表現如何？文件撰寫呢？它對團隊的影響是什麼？XP 是否有助於應對複雜性？這對我們行業的未來意味著什麼？",
+          "dayTitle": "11/22 - 會場 2",
+          "isIntro": false
+        },
+        {
+          "time": "2:30 PM",
+          "title": "Google 零知識證明：隱私向善之路 - Denken Chen",
+          "description": "「中文議程」：Google 推出零知識證明技術 Longfellow，在數位身分領域引發關注，並計畫透過 Google Wallet 於歐盟展開試點。這項可用於出示官方證件、但僅揭露「是否成年」的密碼學隱私技術，背後有哪些關鍵設計與挑戰？",
+          "dayTitle": "11/22 - 會場 2",
+          "isIntro": false
+        },
+        {
+          "time": "3:30 PM",
+          "title": "Gemini CLI 如何賦能 Android 開發者：從智能助手到應用創新 - 邱哲綸 / Kevin Chiu",
+          "description": "「中文議程」：Gemini CLI（命令列介面）是一個開源的 AI 代理，它將 Gemini 的強大功能直接帶到您的終端機 (Terminal)，尤其適合習慣在命令列環境中工作的開發人員。\n\n雖然許多 Android 專屬的 AI 功能集成在 Android Studio 中的 Gemini，但 Gemini CLI 提供了底層的 AI 能力和自動化潛力，涵蓋從程式碼到 DevOps 的整個開發生命週期。",
+          "dayTitle": "11/22 - 會場 2",
+          "isIntro": false
+        },
+        {
+          "time": "4:30 PM",
+          "title": "議程",
+          "description": "「中文議程」：敬請期待",
+          "dayTitle": "11/22 - 會場 2",
+          "isIntro": false
+        },
+        {
+          "time": "10:30 AM",
+          "title": "開放報到",
+          "description": "南臺灣技術社群大聚介紹",
+          "dayTitle": "11/23 - 會場 1",
+          "isIntro": false
+        },
+        {
+          "time": "11:00 AM",
+          "title": "開幕",
+          "description": "",
+          "dayTitle": "11/23 - 會場 1",
+          "isIntro": false
+        },
+        {
+          "time": "11:30 AM",
+          "title": "「全天活動」：交流活動 & 第一屆技術創作市集",
+          "description": "",
+          "dayTitle": "11/23 - 會場 1",
+          "isIntro": false
+        },
+        {
+          "time": "4:30 PM",
+          "title": "閉幕",
+          "description": "",
+          "dayTitle": "11/23 - 會場 1",
+          "isIntro": false
+        },
+        {
+          "time": "12:30 PM",
+          "title": "第二屆生成大賽第一場 - 劉育維 / Simon Liu",
+          "description": "「從 Google Stitch 到 Google Firebase Studio - AI-First Coding 平台撰寫」：從 Google Stich 到 Google Firebase Studio - AI-First Coding 平台撰寫：透過 Google 一系列的平台工具，讓大家可以從過去的想像，變成現在實際的樣貌，你可以在這個議程中了解到：\n1. 透過 Google Stitch 了解到如何進行 UI/UX 的規劃。\n2. 透過 Google Firebase Studio 來進行平台建置，並且說明如何進行修改。\nHope you enjoy the workshop!",
+          "dayTitle": "11/23 - 會場 2",
+          "isIntro": false
+        },
+        {
+          "time": "4:30 PM",
+          "title": "第二屆生成大賽第二場 - 邱哲綸 / Kevin Chiu",
+          "description": "「Vertex AI 多媒體：用 Veo 3 和 Image 4，與您『1314』共創視覺未來」：Vertex AI 多媒體：用 Veo 3 和 Image 4，與您『1314』共創視覺未來：\n1. 什麼是 Vertex AI 上的 Imagen / Veo？\n2. 深入了解 Imagen 4：功能與實例。\n3. 探索 Veo 3 ：強大的創作力。",
+          "dayTitle": "11/23 - 會場 2",
+          "isIntro": false
+        }
+      ],
+      "dedicatedSiteUrl": "2025/",
+      "sideEvent": {
+        "id": 107631,
+        "title": "DevFest 高雄場 X 南臺灣技術社群大聚 2025 Before Party",
+        "dateLabel": "2025.11.16",
+        "timeRange": "11:30 - 14:30",
+        "venueName": "高雄市",
+        "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-devfest-gao-xiong-chang-x-nan-tai-wan-ji-shu-she-qun-da-ju-2025-before-party/"
+      }
+    },
+    {
+      "id": 69121,
+      "title": "DevFest Kaohsiung 2024",
+      "year": 2024,
+      "startDate": "2024-11-23T08:45:00+08:00",
+      "endDate": "2024-11-23T21:00:00+08:00",
+      "dateLabel": "2024.11.23",
+      "timeRange": "08:45 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-devfest-kaohsiung-2024/",
+      "venueName": "KO-IN智高點 ｜ 數位孿生實驗基地",
+      "venueAddress": "新興區25號 中正三路",
+      "summary": "DevFest 是 Google 開發者社群 (Google Developer Groups, GDG) 每年底在全球各地舉辦的年度盛會，\n今年 DevFest Kaohsiung 2024 的主題為「負責任的人工智慧（Responsible AI）」，副主題為「超越（Beyond）」。",
+      "speakers": [
+        {
+          "name": "Eric ShangKuan",
+          "company": "Google",
+          "title": "Developer Ecosystem Regional Lead - Greater China",
+          "bio": "現任 Google 大中華區開發者生態系計劃主持人，透過 Google 開發技術、GDG 及 GDE 計劃來提供開發人員瞭解學習 Google 開發技術的資源，也協助討論並使用 Google 開發技術的開發人員成功。\n過去 Eric 曾在 Microsoft 擔任資深技術傳教士、GDG Taipei 創辦人、中華電信從事開發的工作，持續與開發社群互動",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/ericsk%2520-%2520Eric%2520ShangKuan.jpeg"
+        },
+        {
+          "name": "Khan",
+          "company": "OakMega",
+          "title": "Cofounder",
+          "bio": "創業中的工程師\n熱愛各種軟硬技術和各種程式語言",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/12389E7E-C4E3-4F9F-9821-6483A4432E31%2520-%2520Khan%2520L_GwZhwEt.JPG"
+        },
+        {
+          "name": "Weizhong Yang (a.k.a zonble)",
+          "company": "",
+          "title": "Google Flutter GDE",
+          "bio": "議程主題：#Mobile\nWeizhong Yang (a.k.a zonble) 是一位專注於行動平臺開發的工程師，已有數十年的 Objective C 和 macOS、iOS App 開發經驗。他曾參與 Cerence 語音產品、KKBOX 多個平臺的開發，以及 KKTIX 和 Uta Pass 的 iOS 版本，並且也貢獻於香草輸入法、小麥注音輸入法，以及各類 Flutter 插件的開源專案。\nWeizhong Yang (a.k.a zonble) is a mobile platform engineer with extensive experience in Objective C, macOS, and iOS app development. He has contributed to Cerence’s products, multiple platforms for KKBOX, and the iOS versions of KKTIX and Uta Pass. He has also contributed to open-source projects like OpenVanilla, McBopomofo, and Flutter plugins.",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/53011%2520-%2520Weizhong%2520Yang_0OmUYCv.jpeg"
+        },
+        {
+          "name": "hohshen 後端里長伯",
+          "company": "",
+          "title": "backend engineer",
+          "bio": "嗨！我是後端里長伯(Hohshen)！\n你的後端大小事，都是我的事！",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/S__35029051%2520-%2520code%2520hohshen_F5A4LJU.jpg"
+        },
+        {
+          "name": "陳毓慧",
+          "company": "亞家管理顧問股份有限公司",
+          "title": "創辦人",
+          "bio": "人力資源管理專家\n20年以上人才市場經驗，專精於人才招募、職涯規劃及服務，對人才市場上的用人新趨勢經驗豐富且持續關注。\n其產品HowJobs 全球首創全新用人概念的共享人才平台，讓企業在聘雇與外包的委任關係之外， 獨創一個讓人才專注在用專業協助企業主、讓企業主能節省成本的雙贏新商業模式。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E4%25BA%259E%25E5%25AE%25B6%25E7%25AE%25A1%25E9%25A1%25A7-%25E9%2599%25B3%25E6%25AF%2593%25E6%2585%25A7%2520%25E5%2589%25B5%25E8%25BE%25A6%25E4%25BA%25BA%2520-%2520legendinnomarketing_Wl1mZ5p.png"
+        },
+        {
+          "name": "John Lu",
+          "company": "全曜財經資訊股份有限公司",
+          "title": "AI Engineer",
+          "bio": "議程主題：#AI\nJohn 是「全曜財經」的 AI Engineer，負責開發 NLP 應用。他致力於結合學術研究和軟體工程，以構建創新實用的人工智慧。\nJohn is an AI Engineer at CMoney, where he focuses on developing NLP applications. He combines academic research with software engineering to build innovative and practical AI solutions.",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/f901-200o200o2-Vx2cfanCYto3Ldu5S3qyXQ.png"
+        },
+        {
+          "name": "Jerry 老師",
+          "company": "APMIC",
+          "title": "Founder & CEO",
+          "bio": "Jerry 老師是現任亞太智能機器 (APMIC) 的創辦人兼執行長，也是Google機器學習開發專家 (GDE)，專注在自然語言理解 (NLU)。在亞太智能機器，Jerry 帶領團隊開發了基於 LLM 解決方案 APMIC CaiGunn，提供企業級的 LLM 工具，該產品於 2023 年入選 NVIDIA 的 GenAI 軟體供應鏈，同步也於 2024 年入選亞太區 Google Cloud 的機器學習個案廠商，他致力於將 AI 工具化，讓人人都可以使用 AI 來創造價值。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/Screenshot%25202024-09-27%2520at%252012.00.01%2520-%2520Jerry%2520Wu_v2H6PlR.png"
+        },
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "Yahoo!",
+          "title": "Sr. Engineer",
+          "bio": "從 Android 2.3 時代開發到現在，Android 開發者。喜歡分享所學及技術，也喜歡摸索酷東西。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
+        },
+        {
+          "name": "楊佳安 Anna Yang",
+          "company": "Seidor APA Ltd 賽鐸臺灣",
+          "title": "資深前端工程師",
+          "bio": "致力縮短使用者與前端的距離，理想與現實總是存在那道鴻溝！",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/IMG_2905%2520-%2520Chia-An%2520Y_l0Z1aXV.jpeg"
+        },
+        {
+          "name": "賴志銘",
+          "company": "無礙玩家",
+          "title": "無礙玩家創辦人",
+          "bio": "罕病身障創業家\n勞動部職訓講師\n社團法人無礙玩家生活關懷協會 理事長\n致力於身障中高齡朋友的數位升級",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/FB_IMG_1727396199559%2520-%2520Lai%2520Jimmy_j5Te7in.jpg"
+        },
+        {
+          "name": "Denken Chen",
+          "company": "",
+          "title": "",
+          "bio": "數位身分研究者，《立法院大小聲》app 開發者，《台灣電子書搜尋》與《Web3Matters 馬特週報》發起者，曾任《數位時代》專欄作者。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/IMG_1850%2520-%2520Denken%2520Chen_Am8fHgk.jpeg"
+        },
+        {
+          "name": "Simon Liu",
+          "company": "",
+          "title": "Cloud AI GDE",
+          "bio": "議程主題：#AI\n講師網站：https://www.linkedin.com/in/simonliuyuwei/\nSimon（劉育維）希望能夠嘗試應用 AI 解決客戶痛點，過去曾擔任過電信業的資深工程師和軟體業 MLOps 客戶技術成功工程師，幫助各大知名企業進行機器學習、深度學習、大型語言模型等人工智慧議題，並進行人工智慧架構規劃的討論，目前在 Medium 上已經公開超過 80 篇技術文章。\nSimon aims to apply AI to solve customer pain points. He previously worked as a senior engineer in the telecommunications industry and as an MLOps Customer Success Engineer in the software sector, assisting major companies with machine learning, deep learning, and large language models, as well as discussing AI architecture planning. He has published over 80 technical articles on Medium.",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E6%259C%25AA%25E5%2591%25BD%25E5%2590%258D%25E8%25A8%25AD%25E8%25A8%2588%2520%25286%2529%2520-%2520Yu-Wei%2520Liu_oFTStQH.png"
+        },
+        {
+          "name": "何崧宇 LeoHe",
+          "company": "國泰世華銀行",
+          "title": "雲端架構師",
+          "bio": "國泰世華銀行擔任雲端架構師\n曾於補教業擔任講師，經歷橫跨科技業、軟體業、金融業跨國資訊專案\n參與大型網頁軟體架構由單體式到現代化微服務演進架構規劃和設計\n現主責系統上雲評估設計、策略制定和規劃，也從事內部技術講師，是一名方法論實踐者\n具備多項專業證照 (TOGAF 、PMP、GCP-PCA 、AWS-SAA、CKA、CKS)",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-leo_he_UUhCSJt.png"
+        },
+        {
+          "name": "Kevin Chiu",
+          "company": "",
+          "title": "GDG Taipei Organizer / AI GDE",
+          "bio": "GDG Taipei Organizer / AI GDE",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2024-11-20%252011.03.43_QpkDxA4.jpg"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "8:45 AM",
+          "title": "開放排隊入場",
+          "description": "",
+          "dayTitle": "A1 大演講廳 - 負責任的人工智慧（Responsible AI）",
+          "isIntro": false
+        },
+        {
+          "time": "9:00 AM",
+          "title": "開場 - 戴維廷 ANdy",
+          "description": "介紹 GDG 高雄",
+          "dayTitle": "A1 大演講廳 - 負責任的人工智慧（Responsible AI）",
+          "isIntro": false
+        },
+        {
+          "time": "9:10 AM",
+          "title": "智高點介紹",
+          "description": "",
+          "dayTitle": "A1 大演講廳 - 負責任的人工智慧（Responsible AI）",
+          "isIntro": false
+        },
+        {
+          "time": "9:20 AM",
+          "title": "高雄市府介紹",
+          "description": "",
+          "dayTitle": "A1 大演講廳 - 負責任的人工智慧（Responsible AI）",
+          "isIntro": false
+        },
+        {
+          "time": "9:30 AM",
+          "title": "主旨演講（Keynote）與 Google 技術共同創造 - Eric",
+          "description": "我們將深入探討 Google 最新的開發技術與開發者計畫，包含 Generative AI、Google Cloud、以及 GDG 或 GDE 計劃。帶您掌握 Google  生態圈的最新動態，並學習如何運用 Google  的資源與工具，提升開發效率、拓展創新應用！",
+          "dayTitle": "A1 大演講廳 - 負責任的人工智慧（Responsible AI）",
+          "isIntro": false
+        },
+        {
+          "time": "10:00 AM",
+          "title": "AI 驅動的人才測評，未來招聘的智慧選擇 - Annie",
+          "description": "探討如何透過 AI 自動化人才測評系統提高招聘流程的效率與準確性，幫助企業從海量候選人中快速篩選最適合的候選人。",
+          "dayTitle": "A1 大演講廳 - 負責任的人工智慧（Responsible AI）",
+          "isIntro": false
+        },
+        {
+          "time": "11:00 AM",
+          "title": "LLM 負責接龍，我要把 RAG 點滿 - 李瑋航",
+          "description": "Responsible AI 要有硬體、演算法與自有資料，硬體可花錢可租用，演算法等開源，自有資料卻買不到也沒開源，絕對是 Responsible AI 中最重要的一環。\n\n本議程將分享如何使用 Fabric、Notion 與 Social Media 做資料搜集到部署自己的 RAG 到 GCP 進而完成 Responsible AI 的過程。",
+          "dayTitle": "A1 大演講廳 - 負責任的人工智慧（Responsible AI）",
+          "isIntro": false
+        },
+        {
+          "time": "1:00 PM",
+          "title": "使用 Flutter 打造自己的語音助理 - Weizhong Yang a.k.a zonble",
+          "description": "Siri、Google Assistant、Alexa ，以及各種智慧音箱、或是車用的語音助理產品，早就已經深入我們的生活。而一直以來，這些服務或是只整合了自己的服務，或是讓其他第三方的開發者透過開發 plugin 的方式，參與語音助理的生態系。在這兩年各種新的 LLM 出現後，開發者其實也可以透過 Flutter 所提供的套件，搭配 LLM，除了開發聊天機器人之外，開發出可以執行具體工作的語音助理，並開拓出更多深入的應用。",
+          "dayTitle": "A1 大演講廳 - 負責任的人工智慧（Responsible AI）",
+          "isIntro": false
+        },
+        {
+          "time": "2:00 PM",
+          "title": "Vector DB 與 Embedding Model 的進階應用 - hohshen 後端里長伯",
+          "description": "是否知道如何實作圖搜圖呢？\n甚至是圖搜文, 文搜圖, 音搜圖......各式各樣的的型態搜尋方式！\n讓我們一起揭開向量搜索的神秘面紗, 體會向量資料庫的威力吧！\n\n在當今跨越文本、圖像甚至多模態資料的需求下，光靠傳統的資料庫已經無法滿足現代的應用需求。\n在本演講中，我們將深入探討如何運用 vector 資料庫與 embedding 模型來解決複雜的問題，特別是針對圖文搜尋等多模態應用。\n透過 google multimodal 與 PG Vector 作為範例，從基礎理論到實際操作，深入淺出地帶你了解如何建構更強大的資料檢索系統，並有效提升其應用層次。",
+          "dayTitle": "A1 大演講廳 - 負責任的人工智慧（Responsible AI）",
+          "isIntro": false
+        },
+        {
+          "time": "3:00 PM",
+          "title": "Pizza Time",
+          "description": "下午茶，吃吃喝喝",
+          "dayTitle": "A1 大演講廳 - 負責任的人工智慧（Responsible AI）",
+          "isIntro": false
+        },
+        {
+          "time": "3:30 PM",
+          "title": "使用 Keras 深度改造 Gemma 2 - John Lu",
+          "description": "Gemma 2 是 Google 開源的輕量級大型語言模型，基於與 Gemini 相同的先進技術。本次演講將介紹如何使用 Keras 3 改造 Gemma，以建造專屬領域應用。我們將探討 LoRA fine-tuning、使用 Control vectors 進行對話風格微調、平行化訓練，以及套用 Self-extend 修改模型架構以擴充 context length。本次演講將幫助開發者深入理解客製化大型語言模型（LLM）的實作流程，並展示如何簡單有效地使用 Keras 將 Gemma 改造為專業應用，同時實現負責任的人工智慧。",
+          "dayTitle": "A1 大演講廳 - 負責任的人工智慧（Responsible AI）",
+          "isIntro": false
+        },
+        {
+          "time": "4:30 PM",
+          "title": "ShieldGemma in RGAI - Jerry 老師",
+          "description": "Google present ShieldGemma, a comprehensive suite of LLM-based safety content moderation models built upon Gemma2. These models provide robust, state-of-the-art predictions of safety risks across key harm types in both user input and LLM-generated output.",
+          "dayTitle": "A1 大演講廳 - 負責任的人工智慧（Responsible AI）",
+          "isIntro": false
+        },
+        {
+          "time": "5:30 PM",
+          "title": "閉幕 - 戴維廷 ANdy",
+          "description": "",
+          "dayTitle": "A1 大演講廳 - 負責任的人工智慧（Responsible AI）",
+          "isIntro": false
+        },
+        {
+          "time": "6:00 PM",
+          "title": "開發者 Buffet",
+          "description": "需要額外報名，統計到 11/16 星期六，連結：https://lihi.cc/knhKg",
+          "dayTitle": "A1 大演講廳 - 負責任的人工智慧（Responsible AI）",
+          "isIntro": false
+        },
+        {
+          "time": "9:00 PM",
+          "title": "活動結束",
+          "description": "",
+          "dayTitle": "A1 大演講廳 - 負責任的人工智慧（Responsible AI）",
+          "isIntro": false
+        },
+        {
+          "time": "10:00 AM",
+          "title": "Android Studio Tips and Tricks - 劉瑞元（Ray Yuan Liu）",
+          "description": "分享 Android Studio 或是其他 JetBrains IDE 也適用的技巧，增加生產力。也會分享一些鮮少人知的小撇步，是無論在辦公室或是派對都很適合分享的話題。",
+          "dayTitle": "B1 中會議室 - 超越（Beyond）",
+          "isIntro": false
+        },
+        {
+          "time": "11:00 AM",
+          "title": "AI 無礙，超越界限 - 賴志銘",
+          "description": "1. AI 就是愛，真正的有 AI 無礙。\n2. 超越界限，真實案例。\n3. 發揮 AI 的效能，無可限制。",
+          "dayTitle": "B1 中會議室 - 超越（Beyond）",
+          "isIntro": false
+        },
+        {
+          "time": "1:00 PM",
+          "title": "打造無國界金融：利用 Google Cloud 構建安全、合規的全球金融服務生態系統 - 何崧宇（LeoHe）",
+          "description": "金融上雲一直以來備受關注也窒礙難行，如何確保符合各國法規且又安全的讓服務上雲呢?\n\n如何在跨國環境中提供安全、合規且創新的金融服務，成為了行業的焦點問題。本演講將深入探討如何運用 Google Cloud Platform ，構建一個真正的全球化金融服務生態系統。\n\n作為雲端架構師，將帶領聽眾穿越全球金融架構設計的迷霧，揭示如何利用 GCP 的全球網絡和先進技術來應對跨國業務的複雜性。您將了解到如何在滿足各國嚴格的數據合規要求的同時，依然能夠提供流暢的用戶體驗。\n\n本演講不僅會探討理論，還將通過一個實際案例，展示如何將這些概念付諸實踐。了解 GCP 如何賦能金融機構慢慢實現真正的全球化運營。\n\n無論您是金融科技專業人士，還是對未來金融世界感興趣的技術愛好者，這場演講都將為您開啟一扇通往無國界金融服務的大門。加入我們，一同探索 GCP 如何重塑全球金融格局，創造一個更安全、更高效、更具創新性的金融未來。",
+          "dayTitle": "B1 中會議室 - 超越（Beyond）",
+          "isIntro": false
+        },
+        {
+          "time": "2:00 PM",
+          "title": "Angular 前端效能最佳化案例分享 - 楊佳安（Anna Yang）",
+          "description": "定位問題：前端/後端/雲端。\n當ticket不分層次，放大自己的知識。\n資源決定能做多少事。\n實戰案例分享。",
+          "dayTitle": "B1 中會議室 - 超越（Beyond）",
+          "isIntro": false
+        },
+        {
+          "time": "3:00 PM",
+          "title": "Pizza Time",
+          "description": "下午茶，吃吃喝喝",
+          "dayTitle": "B1 中會議室 - 超越（Beyond）",
+          "isIntro": false
+        },
+        {
+          "time": "3:30 PM",
+          "title": "誰掌握你的數位身分？- Denken Chen",
+          "description": "本議程將會從公開金鑰密碼學（Public-key cryptography）的既有應用出發，結合 Google 新近釋出 Android 版 Chrome 支援的 Digital Credentials API，與大家一起瞭解與思考數位身分的未來。",
+          "dayTitle": "B1 中會議室 - 超越（Beyond）",
+          "isIntro": false
+        },
+        {
+          "time": "4:30 PM",
+          "title": "從日韓 Gemma 經驗來看台灣開源 LLM 模型機會 - SimonLiu",
+          "description": "在10月初，我有幸前往東京的 Google 總部參加了Google Gemma Developer Day Tokyo，與來自Google Deepmind、日本、韓國的專家們進行了深入交流。這次活動讓我對 Google 開源 LLM 模型 Gemma 有了更全面的了解，並啟發了我對台灣在這項技術中的潛力進行思考。本次議程，我將探討台灣如何把握 Gemma 所帶來的機會，並探討實際應用的可能性，無論是在產業創新、技術開發，都有許多值得深入挖掘的方向。",
+          "dayTitle": "B1 中會議室 - 超越（Beyond）",
+          "isIntro": false
+        },
+        {
+          "time": "1:00 PM",
+          "title": "Gemini 工作坊 - Kevin Chiu",
+          "description": "用 Gemini 提升生產力，如何使用 Gemini 和 NotebookLM（2 小時，需自備筆電）",
+          "dayTitle": "展示空間 - 工作坊（Workshop）",
+          "isIntro": false
+        }
+      ]
+    },
+    {
+      "id": 56437,
+      "title": "DevFest Kaohsiung 2023",
+      "year": 2023,
+      "startDate": "2023-11-25T08:00:00+08:00",
+      "endDate": "2023-11-25T21:00:00+08:00",
+      "dateLabel": "2023.11.25",
+      "timeRange": "08:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-devfest-kaohsiung-2023/",
+      "venueName": "DAKUO高雄市數位內容創意中心",
+      "venueAddress": "高雄市214號 新樂街",
+      "summary": "今年 DevFest 2023 高雄場的主題是「不限老友」，這意味著我們歡迎各行各業的開發者們一同參與和探索 Google 最新的技術並結交新朋友，趕快報名參加吧",
+      "speakers": [
+        {
+          "name": "Eric ShangKuan",
+          "company": "Google",
+          "title": "Developer Ecosystem Regional Lead - Greater China",
+          "bio": "現任 Google 大中華區開發者生態系計劃主持人，透過 Google 開發技術、GDG 及 GDE 計劃來提供開發人員瞭解學習 Google 開發技術的資源，也協助討論並使用 Google 開發技術的開發人員成功。\n過去 Eric 曾在 Microsoft 擔任資深技術傳教士、GDG Taipei 創辦人、中華電信從事開發的工作，持續與開發社群互動",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/ericsk%2520-%2520Eric%2520ShangKuan.jpeg"
+        },
+        {
+          "name": "亞瀾 Jacob",
+          "company": "",
+          "title": "Polylingual Development",
+          "bio": "簡介：\n\nPolylingual Development, 建構語言工具\n\n連結：\n\n了解 JavaScript 高雄社團\nhttps://www.facebook.com/groups/liaojiejavascript",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/Jacob%2520-%2520J%2520Bowdoin.JPG"
+        },
+        {
+          "name": "Wolke Lin",
+          "company": "",
+          "title": "An Inspirer",
+          "bio": "簡介：\nAn Inspirer\n\nBadge\n• LINE Message API Expert\n• Google Developer Expert\nBooks\n• ChatGPT 來襲，未來人人都需具備的運算思維！應用詠唱工程來釋放程式生產力 — 程式學習/開發篇\n• LINE聊天機器人+AI+雲端+開源+程式：輕鬆入門到完整學習\nBeing\n• 大學講師\n• 社群講者\n• 論壇 Mentor",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/1_I6I2rxjIClEd70sYK8wG9Q.jpg"
+        },
+        {
+          "name": "邱文淇 Ivan",
+          "company": "",
+          "title": "",
+          "bio": "簡介：\n目前為 PAIA 團隊資深技術經理。專注於程式教育、遠端協同、敏捷思維、團隊領導與網站技術的研究。\n自許成為團隊的心靈導師，為年輕的工程師注入希望並指引方向。\n\n連結：\nMedium - Ivan Chiou\nhttps://wyattkidd.medium.com/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E6%2596%25B9%25E9%25A0%25AD%25E5%259C%2596_%25E5%25B7%25A5%25E4%25BD%259C%25E5%258D%2580%25E5%259F%259F%25201_3g5F2D7.png"
+        },
+        {
+          "name": "李育衡 Patrickuuuu",
+          "company": "",
+          "title": "",
+          "bio": "簡介：\n李育衡 (Patrickuuuu)，就讀成大資訊系大二，也同時是成大 GDSC 雲端服務組的成員。\n興趣是寫一些小程式跟機器人，現在學習DevOps以及各種雲服務的運用及搭配。\n\n連結：\nMedium - Patrickuuuu\nhttps://medium.com/@hank93513",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E6%2596%25B9%25E9%25A0%25AD%25E5%259C%2596_%25E5%25B7%25A5%25E4%25BD%259C%25E5%258D%2580%25E5%259F%259F%25201.png"
+        },
+        {
+          "name": "Kevin",
+          "company": "",
+          "title": "GDG Taipei Organizer",
+          "bio": "簡介：\nGDG Taipei Organizer\n\n連結：\nGoogle Developer Groups Taiwan 官網\nhttps://gdg.tw/",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/kevin%2520-%2520KEVIN%2520CHIU.jpeg"
+        },
+        {
+          "name": "Tim Lin",
+          "company": "",
+          "title": "Android GDE",
+          "bio": "簡介：\nAndroid GDE",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/3413874%2520-%2520Tim%2520Lin.png"
+        },
+        {
+          "name": "宋岡諺 (Johnny Sung)",
+          "company": "",
+          "title": "Full stack developer",
+          "bio": "議程主題：#Cloud\n「玩」各種有趣的技術是 Johnny Sung 的興趣，因此，他現職一位技能樹不小心點歪的全端工程師，從 App 原生開發到 DevOps 與容器化皆有一些涉略。\nJohnny Sung enjoys exploring various interesting technologies, leading him to become a full-stack engineer with a diverse skill set. His experience ranges from native app development to DevOps and containerization.",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E8%25AC%259B%25E8%2580%2585%25E5%25A4%25A7%25E9%25A0%25AD%25E7%2585%25A72%2520%25E6%2596%25B9%2520%25281%2529%2520-%2520Johnny%2520Sung.jpg"
+        },
+        {
+          "name": "范聖佑 Shengyou Fan",
+          "company": "JetBrains",
+          "title": "技術傳教士(Developer Advocate)",
+          "bio": "簡介：\nJetBrains 技術傳教士，負責推廣 JetBrains IDE 及 Kotlin 程式語言。\n平時醉心於技術研究，歷任軟體公司設計師、開發者及研究員，致力於將複雜的技術名詞用通俗易懂的方式讓新手也能吸收。\n工作之餘也是多年技術社群志工，積極參與 Kotlin 社群運作。\n自 2020 年以來與 Taiwan Kotlin User Group 合作，陸續舉辦 Kotlin 讀書會、練功場及 Kotlin 中文開發者大會，並每年號召夥伴一起參與 iT 邦幫忙鐵人賽，享受互相推坑填坑的樂趣，還意外寫了《Kotlin Collection 全方位解析攻略》及錄了《Kotlin 爐邊漫談》Podcast。\n連結：\n\n• https://linktr.ee/shengyoufan",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/IMG_7046-crop%2520-%2520Fan%2520Shengyou.jpeg"
+        },
+        {
+          "name": "EvA ChU",
+          "company": "",
+          "title": "",
+          "bio": "簡介：\nExperienced Fintech and technology professional with over a decade of expertise in UX consultancy and leadership. Skilled in team management and solving UX challenges. Also, proficient in backend development and Oracle databases with more than 2 years of experience.\n\n連結：\nFacebook - Women Techmakers Taiwan\nhttps://www.facebook.com/wtmtaiwan",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/EvA%2520ChU%2520wo%2520BG%2520-%2520EvA%2520ChU.jpg"
+        },
+        {
+          "name": "謝亭均",
+          "company": "",
+          "title": "",
+          "bio": "簡介：\n在資訊類打混摸魚多年的小人物",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/220010.jpg"
+        },
+        {
+          "name": "Felix Lin",
+          "company": "淩耀電子 (iCShop)",
+          "title": "經理",
+          "bio": "淩耀電子 (iCShop) 經理，韌體工程師出身，目前主要研究領域為邊緣運算與物聯網。\n閒暇興趣是帶女鵝走訪全台灣親子景點。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/felix%25282%2529%2520-%2520Felix%2520Lin.jpg"
+        },
+        {
+          "name": "姚 佳凱",
+          "company": "GDG on Campus NKUST",
+          "title": "Organizer",
+          "bio": "大家好，我叫Kalvin也以叫我ㄐㄎ，是一名大學生就讀資訊管理系。我喜歡學習新技術和網絡技能。我以後想離開台灣。我想去其他國家工作，與各種各樣的人交談，更多地了解這個世界😸。🏫 | 𝙉𝙆𝙐𝙎𝙏𝙀𝙀𝘾𝙎 𝙏𝙤𝙄 𝙈🧑🏻‍💻| 𝙉𝙆𝙐𝙎𝙏 𝙂𝘿𝙎𝘾 𝙇𝙚𝙖𝙙 23~24",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/IMG_0069_qqpHfHQ.jpeg"
+        },
+        {
+          "name": "林 暐捷",
+          "company": "GDG on Campus NKUST",
+          "title": "Organizer",
+          "bio": "NKUST GDSC Core Team 課程組長",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/S__7020547.jpg"
+        },
+        {
+          "name": "Yi Jyun Pan",
+          "company": "",
+          "title": "",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/S__7020549.jpg"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "8:00 AM",
+          "title": "開始入場",
+          "description": "",
+          "dayTitle": "展覽空間 R1",
+          "isIntro": false
+        },
+        {
+          "time": "9:00 AM",
+          "title": "開場",
+          "description": "",
+          "dayTitle": "展覽空間 R1",
+          "isIntro": false
+        },
+        {
+          "time": "9:30 AM",
+          "title": "［社群］介紹 Google for Developers programs and DevFest - Eric ShangKuan",
+          "description": "Google developer technologies landscape overview",
+          "dayTitle": "展覽空間 R1",
+          "isIntro": false
+        },
+        {
+          "time": "10:30 AM",
+          "title": "［AI］OpenVINO 釋放 CPU 最佳 AI 效能 - Felix Lin",
+          "description": "Intel OpenVINO Toolkit 如何幫助開發者在 AIGC 與 TensorFlow 等應用上提升效率，以及 2023.1 最新版本與案例介紹。",
+          "dayTitle": "展覽空間 R1",
+          "isIntro": false
+        },
+        {
+          "time": "11:30 AM",
+          "title": "［UI/UX］職場角色大亂鬥之經驗分享篇 - EvA ChU",
+          "description": "軟體開發過程中不外乎最重要的 3 個角色，設計師、工程師和 PM。雖然是各司其職，但各自都有各自所面臨的困難，這些困難相互牽扯、環環相扣。\n但一個好的產品，團隊合作與溝通至關重要。\n了解其他角色在工作崗位上遇到的難題是什麼能讓我們有不一樣的思考觀點，運用 UX 技能也能幫助我們的溝通順利，歡迎來現場互相交流和學習。",
+          "dayTitle": "展覽空間 R1",
+          "isIntro": false
+        },
+        {
+          "time": "12:30 PM",
+          "title": "中場時間",
+          "description": "吃飯 || 休息 || 睡覺 || 交流",
+          "dayTitle": "展覽空間 R1",
+          "isIntro": false
+        },
+        {
+          "time": "1:30 PM",
+          "title": "［Android］Advance Bundle - Tim Lin",
+          "description": "Bundle 是 Android 開發的一個非常基礎的元件之一，多年來也一直沒有太大的變動，但在 Kotlin 的加持下，我們可以給他賦予它一個怎樣的全新面貌呢？",
+          "dayTitle": "展覽空間 R1",
+          "isIntro": false
+        },
+        {
+          "time": "2:30 PM",
+          "title": "［K8S］如何透過 Sentry monitor error 自動 gitlab CI/CD 部署至 K8S - 邱文淇 & 李育衡",
+          "description": "使用 Sentry Monitor 監測 API ，並以 Gitlab-Runner 重新佈署。\n- 介紹 Sentry Monitor\n- 如何部署 Sentry\n- 介紹 Gitlab-Runner\n- API監測及Alert\n- Webhook 與 Gitlab-Runner",
+          "dayTitle": "展覽空間 R1",
+          "isIntro": false
+        },
+        {
+          "time": "3:30 PM",
+          "title": "［Kotlin］以 Compose 及 Kotlin Multiplatform 打造多平台應用程式 - 范聖佑",
+          "description": "透過 JetBrains 及 Google 兩邊團隊的努力，Compose 已經成為跨平台 UI 的成熟解決方案。\n現在，在 Android、iOS、Desktop 及 Web 等平台上都可以使用 Compose 實作 UI 介面。\n再加上 Kotlin Multiplatform 跨平台開發的能力，kotlinx 官方跨平台套件庫的加持，在多個平台共享業務邏輯變得更加容易。\n兩者雙箭合一，能最大化共享 UI 及業務邏輯。\n在這場分享中，將從業務邏輯的共用開始，一路從 Server-Side、兩個 Mobile 平台到 Desktop，示範如何透過 Kotlin Multiplatform 和 Compose Multiplatform 的綜合應用，在多個平台上建立統一的前端和後端應用。\n\n聽完這場分享後，將能更深入地了解 Kotlin Multiplatform 生態系，並學習在多平台上共享前後端程式碼的開發流程與技術細節。",
+          "dayTitle": "展覽空間 R1",
+          "isIntro": false
+        },
+        {
+          "time": "4:30 PM",
+          "title": "閉幕",
+          "description": "結束大合照",
+          "dayTitle": "展覽空間 R1",
+          "isIntro": false
+        },
+        {
+          "time": "5:00 PM",
+          "title": "整理場地",
+          "description": "",
+          "dayTitle": "展覽空間 R1",
+          "isIntro": false
+        },
+        {
+          "time": "5:45 PM",
+          "title": "DevFest X 開發者 Buffet",
+          "description": "活動報到",
+          "dayTitle": "展覽空間 R1",
+          "isIntro": false
+        },
+        {
+          "time": "6:00 PM",
+          "title": "DevFest X 開發者 Buffet",
+          "description": "活動開場",
+          "dayTitle": "展覽空間 R1",
+          "isIntro": false
+        },
+        {
+          "time": "6:15 PM",
+          "title": "DevFest X 開發者 Buffet",
+          "description": "會眾取餐 & 開始吃東西聊天",
+          "dayTitle": "展覽空間 R1",
+          "isIntro": false
+        },
+        {
+          "time": "9:00 PM",
+          "title": "DevFest X 開發者 Buffet",
+          "description": "活動結束，明年 DevFest 2024 高雄場見！",
+          "dayTitle": "展覽空間 R1",
+          "isIntro": false
+        },
+        {
+          "time": "10:30 AM",
+          "title": "［AI］使用 AI 學語言！ - 亞瀾 Jacob",
+          "description": "了解如何使用大型語言模型 、Google NLP 語法分析和機器翻譯來快速學習語言。",
+          "dayTitle": "放映室R2",
+          "isIntro": false
+        },
+        {
+          "time": "11:30 AM",
+          "title": "［社群］Google IO Connect - Kevin",
+          "description": "Google IO Connect 有什麼技術",
+          "dayTitle": "放映室R2",
+          "isIntro": false
+        },
+        {
+          "time": "12:30 PM",
+          "title": "中場時間",
+          "description": "吃飯 || 休息 || 睡覺 || 交流",
+          "dayTitle": "放映室R2",
+          "isIntro": false
+        },
+        {
+          "time": "1:30 PM",
+          "title": "［Flutter］Flutter Provider 看似簡單卻又不簡單的狀態管理工具 - 宋岡諺 Johnny Sung",
+          "description": "當 App 開發到一定的規模時，就需要一個狀態管理框架與工具，\n用 Provider 有什麼好處？要解決什麼問題？\n用 Provider 可以大大減少冗餘的程式碼和複雜性？\n用 Bloc 狀態管理還是可以一統 Flutter 的天下嗎？\n在這場演講告訴您",
+          "dayTitle": "放映室R2",
+          "isIntro": false
+        },
+        {
+          "time": "2:30 PM",
+          "title": "［Android］用 Kotlin 寫出定位日記 - 謝亭均",
+          "description": "隨著 Google 許多的技術發展讓我們有許多便利性的工具出現，例如 Google Map、Kotlin 等等之類的技術\n現在讓我們來看看可以實際應用在現實的小小範例吧。\n使用 Kotlin 串接 Google Map 以及手機的 GPS 來撰寫出一款可以隨定位您與朋友或者家人位置的，讓你出門在外家人放心朋友放心安全無慮，家人和朋友隨時可以知道您的位置在哪裡。",
+          "dayTitle": "放映室R2",
+          "isIntro": false
+        },
+        {
+          "time": "3:30 PM",
+          "title": "［AI］如何使用 MakerSuite & PaLM API 搭配 Cloud Function 建置 Generative AI 聊天機器人 (LINE Bot) 和 Bard 協作程式碼，並使用 IDX 開發 - Wolke Lin",
+          "description": "比較 Vertex AI 的 Generation Studio 裡的 Language Model 與 Vertex AI Search & Conversation (前身 App Builder) 連動 Dialogflow CX 及 PaLM API 和 C 牌 API",
+          "dayTitle": "放映室R2",
+          "isIntro": false
+        }
+      ]
+    }
+  ]
+}

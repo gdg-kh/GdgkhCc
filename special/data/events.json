@@ -1,0 +1,269 @@
+{
+  "series": "special",
+  "title": "特殊活動",
+  "subtitle": "跨社群聯名、節慶交換程式碼與主題工作坊等特別企劃場次紀錄。",
+  "generatedAt": "2026-12-07T09:25:16.635Z",
+  "events": [
+    {
+      "id": 137500,
+      "title": "SantaCode 2026 聖誕交換程式碼",
+      "year": 2026,
+      "startDate": "2026-12-25T19:00:00+08:00",
+      "endDate": "2026-12-25T21:00:00+08:00",
+      "dateLabel": "2026.12.25",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-santacode-2026-sheng-dan-jiao-huan-cheng-shi-ma/",
+      "venueName": "Second Space — 24/7 co-working 🧑‍💻",
+      "venueAddress": "新興區12之5號 中山一路",
+      "summary": "一年一度的 SantaCode 又來啦，我們不交換禮物，而是把程式碼當禮物交換出去",
+      "speakers": [],
+      "sessions": []
+    },
+    {
+      "id": 127657,
+      "title": "Renaissance: An Artisanal Coding Meetup",
+      "year": 2026,
+      "startDate": "2026-09-05T13:00:00+08:00",
+      "endDate": "2026-09-05T17:00:00+08:00",
+      "dateLabel": "2026.09.05",
+      "timeRange": "13:00 - 17:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-renaissance-an-artisanal-coding-meetup/",
+      "venueName": "KO-IN智高點",
+      "venueAddress": "高雄市新興區中正三路 25 號 14 樓",
+      "summary": "這是一場沒有 AI 的活動，讓我們回到 2021 年，體驗那個沒有 AI 的時代的社群活動會聊什麼。",
+      "speakers": [
+        {
+          "name": "范聖佑",
+          "company": "",
+          "title": "",
+          "bio": "JetBrains 技術傳教士，負責推廣 Kotlin、JetBrains IDE 及相關技術。平時醉心於技術研究，專注於 Web、後端技術及能提升生產力的技巧，致力於將複雜的技術名詞用通俗易懂的方式讓新手也能吸收。工作之餘也是多年技術社群志工，積極參與開源社群運作。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/1751d9b1-feab-4ad0-989c-768505c4e71b_hAA82ps.jpg"
+        },
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "",
+          "title": "",
+          "bio": "小時候在 Yahoo! 奇摩個人網頁空間架烘培雞，學生時期用 Dropbox 來版本控制。快畢業才注意到 e世代最強的版本控制工具—— git，再也不怕檔案覆蓋錯救不回來！早知道就早點學了，就不用建立這麼多壓縮檔了。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/Jui%2520Yuan%2520Liu%2520-%2520Jui%2520Yuan%2520Liu%2520%2528Ray%2529_EWfiYFL.jpg"
+        },
+        {
+          "name": "Mac",
+          "company": "",
+          "title": "",
+          "bio": "抬槓型 Developer",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/IMG_6199%2520-%2520Mac%2520Taylor_V00t8bF.jpeg"
+        },
+        {
+          "name": "Brook",
+          "company": "",
+          "title": "",
+          "bio": "前端工程師，開發者 Buffet 成員\n喜歡交朋友但不擅長認臉，目前正在研究如何省力地舉辦活動",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/DSCF2602%2520-%2520Wenpei%2520Yu%2520%2528Brook%2529_klmk6Az.JPG"
+        }
+      ],
+      "sessions": []
+    },
+    {
+      "id": 120579,
+      "title": "Good Developer Group X 兔 CON Annual Conf 2026",
+      "year": 2026,
+      "startDate": "2026-04-01T19:00:00+08:00",
+      "endDate": "2026-04-01T21:00:00+08:00",
+      "dateLabel": "2026.04.01",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-good-developer-group-x-tu-con-annual-conf-2026/",
+      "venueName": "Second Space — 24/7 co-working 🧑‍💻",
+      "venueAddress": "新興區12之5號 中山一路",
+      "summary": "今天是一年一度的「好的開發者社群 X 兔 CON 年會 2026」，簡稱 GDGAC 2026，我們致力於推廣最高境界的工程師禪意，無論發生什麼事，先說「好的」，然後繼續工作",
+      "speakers": [],
+      "sessions": []
+    },
+    {
+      "id": 109045,
+      "title": "拆解高薪賽道的原理",
+      "year": 2025,
+      "startDate": "2025-12-15T19:00:00+08:00",
+      "endDate": "2025-12-15T21:00:00+08:00",
+      "dateLabel": "2025.12.15",
+      "timeRange": "19:00 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-chai-jie-gao-xin-sai-dao-de-yuan-li/",
+      "venueName": "Second Space — 24/7 co-working 🧑‍💻",
+      "venueAddress": "新興區12之5號 中山一路",
+      "summary": "GDG 高雄力邀「科技工作講」主持人、美商工程師主管抹布 Moboo 夜間開講！實體聚會於 Second Space 舉行，入場僅 50 元，學生憑證免費。前 15 名報到再送烏弄茶飲。亦開放免費線上收聽，歡迎一起來交流科技職涯點滴！",
+      "speakers": [
+        {
+          "name": "抹布 Moboo",
+          "company": "科技工作講",
+          "title": "",
+          "bio": "科技工作講 Podcast 以及 Facebook 粉絲團主持人，現任美商工程師主管",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/blob_b4fjQ7p"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "7:00 PM",
+          "title": "開場 - 戴維廷 Andy",
+          "description": "",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "7:10 PM",
+          "title": "拆解高薪賽道的原理 - 抹布 Moboo",
+          "description": "",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "8:30 PM",
+          "title": "Q & A",
+          "description": "",
+          "dayTitle": "",
+          "isIntro": false
+        }
+      ]
+    },
+    {
+      "id": 107507,
+      "title": "高雄 CDC 雲端小聚－解鎖工程師的資料宇宙 DATA INSIDE OUT",
+      "year": 2025,
+      "startDate": "2025-11-28T18:30:00+08:00",
+      "endDate": "2025-11-28T20:00:00+08:00",
+      "dateLabel": "2025.11.28",
+      "timeRange": "18:30 - 20:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-gao-xiong-cdc-yun-duan-xiao-ju-jie-suo-gong-cheng-shi-de-zi-liao-yu-zhou-data-inside-out-1/",
+      "venueName": "",
+      "venueAddress": "",
+      "summary": "我們將帶你解鎖工程師的資料宇宙，從「入門玩數據」一路聊到「大型金融業的資料工程」！在這個數據驅動的時代，資料不僅是資產，更是創新的燃料。對於每天打造應用程式、處理系統 Log 的工程師來說，我們離資料很近，但有時又似乎隔著一層紗。無論是想入...",
+      "speakers": [],
+      "sessions": []
+    },
+    {
+      "id": 100503,
+      "title": "高雄 CDC 雲端小聚 Vol.5－ 我所看見的 2025 Google I/O 開發者大會：現場直擊技術亮點",
+      "year": 2025,
+      "startDate": "2025-09-26T18:30:00+08:00",
+      "endDate": "2025-09-26T20:00:00+08:00",
+      "dateLabel": "2025.09.26",
+      "timeRange": "18:30 - 20:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-gao-xiong-cdc-yun-duan-xiao-ju-vol5-wo-suo-kan-jian-de-2025-google-io-kai-fa-zhe-da-hui-xian-chang-zhi-ji-ji-shu-liang-dian/",
+      "venueName": "",
+      "venueAddress": "",
+      "summary": "✨ 2025 Google I/O 開發者大會雙視角直擊 ✨\n今年 8 月於上海登場的 Google I/O，匯聚全球開發者，聚焦 AI、Cloud、Android、Web 等最新趨勢！這場小聚將從「工程師 vs. 非工程師」兩種視角，帶你一次掌握技術亮點與現場觀察。",
+      "speakers": [
+        {
+          "name": "Renata Kao",
+          "company": "國泰金融控股股份有限公司",
+          "title": "專案管理師",
+          "bio": "GDG Kaohsiung 新入群組織者｜ 從行銷人到 PM ｜ENFP 靈魂行動派\n橫跨人才招募與社群活動，致力打造開發者與職涯人才的橋樑\n今年新加入 GDG 高雄團隊，持續點燃高雄技術社群的連結與火花",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/blob_t2v3SED"
+        },
+        {
+          "name": "戴 維廷",
+          "company": "",
+          "title": "",
+          "bio": "安卓工程師、GDG 高雄組織者。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E6%25AD%25A3%25E6%2596%25B9%25E5%25BD%25A2%25E6%25BD%259B%25E6%25B0%25B4%25E8%25A1%25A3.png"
+        }
+      ],
+      "sessions": []
+    },
+    {
+      "id": 98495,
+      "title": "高雄 CDC 雲端小聚－CDC 出道團！職場練習生和愛豆的金融起手式",
+      "year": 2025,
+      "startDate": "2025-08-18T14:30:00+08:00",
+      "endDate": "2025-08-18T16:00:00+08:00",
+      "dateLabel": "2025.08.18",
+      "timeRange": "14:30 - 16:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-gao-xiong-cdc-yun-duan-xiao-ju-cdc-chu-dao-tuan-zhi-chang-lian-xi-sheng-he-ai-dou-de-jin-rong-qi-shou-shi/",
+      "venueName": "",
+      "venueAddress": "",
+      "summary": "﹌📢 CDC 出道團 1st World Tour 高雄站 KKTIX 現正熱賣中📢﹌歐某～～畢業倒數，但 I'm not ready to go SOLO 😭找不到實習，沒體驗過職場，要怎麼知道 What I Wanna Be 🤯要具備什...",
+      "speakers": [],
+      "sessions": []
+    },
+    {
+      "id": 90867,
+      "title": "Build with 鍵帽",
+      "year": 2025,
+      "startDate": "2025-03-19T19:30:00+08:00",
+      "endDate": "2025-03-19T21:00:00+08:00",
+      "dateLabel": "2025.03.19",
+      "timeRange": "19:30 - 21:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-build-with-jian-mao/",
+      "venueName": "毛起來打 Yawn Yarn Tufting",
+      "venueAddress": "苓雅區2之1號 林泉街80巷",
+      "summary": "只給社群組織者和特定會眾參加的場次，現場教學如何製作活動贈送的客製化鍵帽",
+      "speakers": [
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        }
+      ],
+      "sessions": []
+    },
+    {
+      "id": 51136,
+      "title": "Flutter Forward Extended Kaohsiung",
+      "year": 2023,
+      "startDate": "2023-02-11T01:30:00+08:00",
+      "endDate": "2023-02-11T17:00:00+08:00",
+      "dateLabel": "2023.02.11",
+      "timeRange": "01:30 - 17:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-flutter-forward-extended-kaohsiung/",
+      "venueName": "DAKUO 高雄市數位內容創意中心",
+      "venueAddress": "高雄市鹽埕區新樂街214號3樓",
+      "summary": "Flutter Forward 在 1/25 結束了，想了解 Flutter 的現況與生態變化，歡迎來參與這次的 Flutter Forward Extended",
+      "speakers": [
+        {
+          "name": "志剛 房",
+          "company": "GDG Taipei / Kaohsiung",
+          "title": "Organizer",
+          "bio": "",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/118092846_10220398319846365_5216530995991079932_n.jpg"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "1:30 AM",
+          "title": "開場",
+          "description": "",
+          "dayTitle": "開場",
+          "isIntro": false
+        },
+        {
+          "time": "2:00 AM",
+          "title": "Flutter Forward 回顧 - 房志剛",
+          "description": "介紹本次 Flutter 3.7 更新重點與分享近期開發心得",
+          "dayTitle": "開場",
+          "isIntro": false
+        },
+        {
+          "time": "3:00 AM",
+          "title": "休息時間",
+          "description": "",
+          "dayTitle": "開場",
+          "isIntro": false
+        },
+        {
+          "time": "3:30 AM",
+          "title": "我如何使用設計模式來構建更大的程式 - Walt Schlende",
+          "description": "Walt Schlender 是一位來自美國的軟體工程師，曾在多家矽谷新創領導工程團隊。 在他的職業生涯初期，他建構了許多大型的應用程式。但隨著程式碼變得越來越複雜，應用程式變得越來越難以理解，錯誤百出，一起工作的工程團隊進度也慢得像爬行一樣。其實，大型應用程式可以不用很複雜。 工程師可以使用設計模式將大型應用程式分解成可重用、可測試的模組，讓它們變得小巧好整理。 設計良好的應用程式易於理解、易於更改、不易出錯。 Walt 將會分享如何使用設計模式在 Flutter 或任何其他語言中構建大型應用程式。",
+          "dayTitle": "開場",
+          "isIntro": false
+        },
+        {
+          "time": "4:30 AM",
+          "title": "會後交流",
+          "description": "",
+          "dayTitle": "開場",
+          "isIntro": false
+        }
+      ]
+    }
+  ]
+}

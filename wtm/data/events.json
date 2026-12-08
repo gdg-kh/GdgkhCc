@@ -1,0 +1,219 @@
+{
+  "series": "wtm",
+  "title": "WTM IWD 高雄場",
+  "subtitle": "本系列於 2023 至 2024 年舉辦，典藏 Women Techmakers International Women’s Day 高雄場講者與議程紀錄。",
+  "archived": true,
+  "yearRange": "2023–2024",
+  "generatedAt": "2026-12-07T09:25:16.635Z",
+  "events": [
+    {
+      "id": 63444,
+      "title": "WTM IWD Kaohsiung 2024",
+      "year": 2024,
+      "startDate": "2024-04-27T13:00:00+08:00",
+      "endDate": "2024-04-27T17:00:00+08:00",
+      "dateLabel": "2024.04.27",
+      "timeRange": "13:00 - 17:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-wtm-iwd-kaohsiung-2024/",
+      "venueName": "國泰高雄資訊開發中心（高雄軟體園區 B 棟）",
+      "venueAddress": "高雄市前鎮區復興四路2號6樓之1",
+      "summary": "今年 GDG 高雄串起三月婦女節和五月母親節，將在四月舉辦 WTM IWD 2024 高雄場，響應女性在科技領域與專業知識的傑出貢獻與成就，不分男女，歡迎大家參加。",
+      "speakers": [
+        {
+          "name": "Jennie Chang",
+          "company": "國泰世華銀行",
+          "title": "產品經理",
+          "bio": "憑藉著對SOP制定的熱情及控制狂的基因本色，成為非本科出身的專案管理師，經歷電影特效製作、數位轉型軟體科技到數位金融科技等專案管理經驗。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/Photo%2520-%2520Jennie%2520Chang.jpg"
+        },
+        {
+          "name": "Hope Tsai",
+          "company": "國泰世華銀行",
+          "title": "產品經理",
+          "bio": "Hope Tsai / 國泰世華銀行產品經理，北漂年資 6 年，從科技業轉戰金融業\nhttps://linktr.ee/cdckh",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/S__80576519%2520-%2520Frances%2520Chen.jpg"
+        },
+        {
+          "name": "Frances Chen",
+          "company": "國泰金控",
+          "title": "專案管理師",
+          "bio": "國泰金控專案管理師，18 歲就北漂，付給房東的房租超過 100 萬\nhttps://linktr.ee/cdckh",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/S__134242327.jpg"
+        },
+        {
+          "name": "莊凱卉",
+          "company": "",
+          "title": "高師大 GDSC",
+          "bio": "一位文組生，同時也是華語老師，在偶然的機會踏入了軟體圈，開啟了奇妙的旅程\nLinkedIn: https://www.linkedin.com/in/kai-hui-chuang",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/PXL_20210528_120314508%2520-%2520Kai-Hui%2520Chuang.jpg"
+        },
+        {
+          "name": "楊佳安 Anna Yang",
+          "company": "Seidor APA Ltd 賽鐸臺灣",
+          "title": "資深前端工程師",
+          "bio": "致力縮短使用者與前端的距離，理想與現實總是存在那道鴻溝！",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/IMG_2905%2520-%2520Chia-An%2520Y_l0Z1aXV.jpeg"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "1:00 PM",
+          "title": "開始報名",
+          "description": "",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "12:50 PM",
+          "title": "開場",
+          "description": "",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "1:00 PM",
+          "title": "PM的心裡小劇場 - Jennie Chang",
+          "description": "跨足不同產業並透過各階段習得管理方法協助溝通與管理不同團隊之過去心路歷程與未來期望。",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "2:00 PM",
+          "title": "在北漂與阿飄之間選擇了南漂 - Hope Tsai & Frances Chen",
+          "description": "兩位來自高雄的女子，過去都曾北漂多年。在台北，她們經歷了職場的競爭、生活的壓力，也逐漸迷失了方向。後來，她們選擇逆風飛翔，回到家鄉高雄，重新找回自己的生活步調。  在這次的演講中，兩位講師將分享她們的北漂與南漂經驗，談談為什麼她們選擇離開台北，以及回到高雄後的收穫。她們也將提供建議給正在北漂的你，幫助你找到適合自己的道路。",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "3:00 PM",
+          "title": "當勇氣成為轉捩點 - 莊凱卉",
+          "description": "以講者個人經驗為出發點，引導大家思考在自己的人生旅途中，有多少時刻是因為當時的勇氣，塑造了現在的自己。講者希望能夠激發大家內心勇氣的種子，讓勇氣影響未來。",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "4:00 PM",
+          "title": "推動女性友善工作團隊 - 楊佳安",
+          "description": "從自己歷經不同團隊、不同角色的位置出發，聊聊什麼樣子的工作環境對女性更友善。我們也可以用柔性的方式，打造讓女性放鬆的工作團隊！",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "5:00 PM",
+          "title": "結束",
+          "description": "",
+          "dayTitle": "",
+          "isIntro": false
+        }
+      ]
+    },
+    {
+      "id": 53953,
+      "title": "WTM IWD Kaohsiung 2023",
+      "year": 2023,
+      "startDate": "2023-04-23T11:30:00+08:00",
+      "endDate": "2023-04-23T17:30:00+08:00",
+      "dateLabel": "2023.04.23",
+      "timeRange": "11:30 - 17:30",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-wtm-iwd-kaohsiung-2023/",
+      "venueName": "DAKUO高雄市數位內容創意中心",
+      "venueAddress": "高雄市214號 新樂街",
+      "summary": "今年 GDG 高雄串起三月婦女節和五月母親節，將在四月舉辦 WTM IWD 2023 高雄場，響應女性在科技領域與專業知識的傑出貢獻與成就。",
+      "speakers": [
+        {
+          "name": "Ora Chang",
+          "company": "",
+          "title": "",
+          "bio": "UI/UX designer, with a passion for mental health, leadership and personal development. I have over five years of experience in UI/UX design, and enjoy exploring new design trends to stay up-to-date with the latest advancements in UI/UX design.",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/Ora%2520Chang.jpeg"
+        },
+        {
+          "name": "Akane Lee",
+          "company": "",
+          "title": "",
+          "bio": "HI！我是 Akane Lee，「嫁給 RD 的 UI Designer」 Blog 作者。\n如果設計師能和工程師順利合作，那麼老公也就能準時下班了吧。因此努力推廣 UI/UX 設計方面的知識、技術，並分享自己在專案開發上踩過的各種坑與心得。\n目前專注於 UI/UX 設計的教育訓練，已幫助超過 1000 位設計師精進工作所需的技術，包含撰寫各種文件、繪製 Wireframe、實作 Prototype、使用者訪談、使用者測試等等，也協助公司制定專案開發流程，減少來回修改的耗損，增加工作效率。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/Akane%2520Lee.jpg"
+        },
+        {
+          "name": "江佳佳",
+          "company": "台中敏捷社群 Agile.Taichung",
+          "title": "現任組織者",
+          "bio": "台中敏捷社群 - 現任組織者\n職業生涯從在工程師開始，也擔任過專案負責人 / Scrum Master，現職為開發團隊主管，從 2018 開始接觸敏捷到現在，敏捷圈外走到圈內，從台下走到台上，認為對的事情就應該要努力去做，具有『前面沒路就自己開出一條路』的意志，致力於打造能夠自組織運作的團隊。\n在社群學到許多東西，所以覺得社群真的是個好東西，所以成為台中敏捷志工，然後接著成為了現任的組織者，希望可以讓社群活動持續帶給更多人互相交流學習的機會。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E6%25B1%259F%25E4%25BD%25B3%25E4%25BD%25B3.jpeg"
+        },
+        {
+          "name": "陳怡君 Gobby Chen",
+          "company": "",
+          "title": "",
+          "bio": "HR 背景不務正業，卻被社群的天命呼喚，靠寫社群、人才和企業之間的交互影響才拿到畢業證書，多次受益於社群而成功轉職，也透過社群人的影響，發展出新的職涯成長模式。\n4 年軟體公司 BD/PM 經驗\n7 ﻿年技術社群 / 年會志工經驗（因 7 年之癢而想當社群傳教士）",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/Gobby%2520Chen.jpg"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "11:30 AM",
+          "title": "報到開始",
+          "description": "歡迎帶午餐來吃",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "12:30 PM",
+          "title": "活動開場和介紹 GDG 高雄 - Andy",
+          "description": "介紹近期活動，Google IO、TOOCON",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "12:45 PM",
+          "title": "介紹 WTM 組織",
+          "description": "",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "1:00 PM",
+          "title": "遠距工作中的團隊溝通與時間管理 - Ora Chang",
+          "description": "在遠距工作中如何有效地進行團隊溝通，並探討高效的時間管理，讓工作和生活之間取得平衡，以提高遠程團隊的生產力與合作效率。",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "2:10 PM",
+          "title": "夫妻檔的專業協作秘訣：設計思考在家庭與職場的應用 - Akane Lee",
+          "description": "當設計師嫁給工程師，從職場合作專案到日常生活的爭執。 「創意」和「合理」如何取得平衡？ 設計師該怎麼「講道理」來說服工程師？ 從「我」的需求出發，為各種議題尋求創新解決方案，並創造更多的可能性-對！這就是設計思考！",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "3:20 PM",
+          "title": "介紹高雄軟體社群",
+          "description": "",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "4:00 PM",
+          "title": "關於社群變成我生活一部份的那件事 - 江佳佳 & 陳怡君 Gobby Chen",
+          "description": "兩個入坑社群志工多年的女子，用自身的經驗告訴你，關於不小心讓社群變成我生活一部份的那件事，經歷各種心酸血淚，活成現在的樣子。 如果你剛好也是社群中人，歡迎來抱團取暖。",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "5:00 PM",
+          "title": "大合照",
+          "description": "",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "5:10 PM",
+          "title": "場佈收東西",
+          "description": "下次活動再見",
+          "dayTitle": "",
+          "isIntro": false
+        }
+      ]
+    }
+  ]
+}

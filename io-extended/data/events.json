@@ -1,0 +1,289 @@
+{
+  "series": "io-extended",
+  "title": "Google I/O Extended 高雄場",
+  "subtitle": "本系列於 2023 至 2026 年舉辦，典藏 Google I/O 年度技術延伸場與開發者交流紀錄。",
+  "archived": true,
+  "yearRange": "2023–2026",
+  "generatedAt": "2026-12-07T09:25:16.635Z",
+  "events": [
+    {
+      "id": 126649,
+      "title": "Build with AI Kaohsiung 2026：I/O Extended",
+      "year": 2026,
+      "startDate": "2026-07-19T13:00:00+08:00",
+      "endDate": "2026-07-19T17:00:00+08:00",
+      "dateLabel": "2026.07.19",
+      "timeRange": "13:00 - 17:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-build-with-ai-kaohsiung-2026io-extended/",
+      "venueName": "Second Space RED — 24/7 co-working",
+      "venueAddress": "新興區294號 七賢一路",
+      "summary": "來看今年的 Google I/O 懶人包，還有簡單的 Antigravity CLI 入門工作坊教學",
+      "speakers": [
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        }
+      ],
+      "sessions": []
+    },
+    {
+      "id": 95611,
+      "title": "Google I/O Extended Kaohsiung 2025",
+      "year": 2025,
+      "startDate": "2025-07-20T13:00:00+08:00",
+      "endDate": "2025-07-20T16:00:00+08:00",
+      "dateLabel": "2025.07.20",
+      "timeRange": "13:00 - 16:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-google-io-extended-kaohsiung-2025/",
+      "venueName": "KO-IN智高點（信義國小站 3 號出口過馬路）",
+      "venueAddress": "高雄市新興區中正三路25號14樓",
+      "summary": "一年一度的 Google I/O 大會再度登場，今年又有哪些令人矚目的新技術亮相呢？",
+      "speakers": [
+        {
+          "name": "Renata Kao",
+          "company": "國泰金融控股股份有限公司",
+          "title": "專案管理師",
+          "bio": "GDG Kaohsiung 新入群組織者｜ 從行銷人到 PM ｜ENFP 靈魂行動派\n橫跨人才招募與社群活動，致力打造開發者與職涯人才的橋樑\n今年新加入 GDG 高雄團隊，持續點燃高雄技術社群的連結與火花",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/blob_t2v3SED"
+        },
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "劉瑞元 Ray Yuan Liu",
+          "company": "Yahoo!",
+          "title": "Sr. Engineer",
+          "bio": "從 Android 2.3 時代開發到現在，Android 開發者。喜歡分享所學及技術，也喜歡摸索酷東西。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "1:00 PM",
+          "title": "開場",
+          "description": "",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "1:15 PM",
+          "title": "Google Keynote 懶人包 - Renata",
+          "description": "13:15 ~ 14:00",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "2:00 PM",
+          "title": "Pizza Time & 交流時間",
+          "description": "14:00 ~ 14:30",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "2:30 PM",
+          "title": "The future is now, with Compose and AI on Android XR 懶人包 - Ray Yuan Liu (劉瑞元)",
+          "description": "14:30 ~ 14:50",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "3:00 PM",
+          "title": "第一屆 Vertex AI Imagen 生圖大賽 - 戴維廷 Andy",
+          "description": "15:00 ~ 16:00",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "4:00 PM",
+          "title": "活動結束",
+          "description": "",
+          "dayTitle": "",
+          "isIntro": false
+        }
+      ]
+    },
+    {
+      "id": 95492,
+      "title": "I/O Watching Party Kaohsiung 2025",
+      "year": 2025,
+      "startDate": "2025-05-21T00:25:00+08:00",
+      "endDate": "2025-05-21T03:00:00+08:00",
+      "dateLabel": "2025.05.21",
+      "timeRange": "00:25 - 03:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-io-watching-party-kaohsiung-2025/",
+      "venueName": "Second Space",
+      "venueAddress": "高雄市新興區中山一路12之5號",
+      "summary": "這是我們 GDG Kaohsiung 第一次舉辦實體 I/O Watching Party，歡迎一起來熱血（熬夜）觀看 Google I/O 英文直播",
+      "speakers": [],
+      "sessions": [
+        {
+          "time": "12:25 AM",
+          "title": "報到",
+          "description": "",
+          "dayTitle": "二樓",
+          "isIntro": false
+        },
+        {
+          "time": "12:30 AM",
+          "title": "全台 GDG 線上聊天",
+          "description": "線上會議，連線在現場的兩位 GDE，劉育維和 Jimmy Liao",
+          "dayTitle": "二樓",
+          "isIntro": false
+        },
+        {
+          "time": "1:00 AM",
+          "title": "Google I/O Keynote 直播開始",
+          "description": "大約兩小時，想回家睡覺可以先離開。\nhttps://io.google/2025/",
+          "dayTitle": "二樓",
+          "isIntro": false
+        },
+        {
+          "time": "3:00 AM",
+          "title": "活動結束",
+          "description": "回家時路上小心",
+          "dayTitle": "二樓",
+          "isIntro": false
+        }
+      ]
+    },
+    {
+      "id": 62398,
+      "title": "Google I/O Extended Kaohsiung 2024",
+      "year": 2024,
+      "startDate": "2024-05-18T13:00:00+08:00",
+      "endDate": "2024-05-18T16:00:00+08:00",
+      "dateLabel": "2024.05.18",
+      "timeRange": "13:00 - 16:00",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-google-io-extended-kaohsiung-2024/",
+      "venueName": "KO-IN 智高點  14樓（信義國小捷運站3號出口步行1分鐘可達）",
+      "venueAddress": "高雄市新興區中正三路25號14樓",
+      "summary": "一年一度的 Google I/O 又到來了，今年又帶來了什麼新的技術呢",
+      "speakers": [
+        {
+          "name": "蔡秀吉 Tsai, Hsiu-Chi",
+          "company": "",
+          "title": "",
+          "bio": "清大電資院學士班（拜訪研究）, GDSC NYCU Lead",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/me%2520-%2520Alex%2520Tsai.png"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "1:00 PM",
+          "title": "報到",
+          "description": "",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "1:20 PM",
+          "title": "開場",
+          "description": "",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "1:30 PM",
+          "title": "以Google生態系建構＜診所通APP＞打造智慧就醫新體驗 - 高谷科技-劉信政執行長、陳維菁技術長",
+          "description": "",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "1:50 PM",
+          "title": "Google I/O 2024 精華 - 77",
+          "description": "",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "2:20 PM",
+          "title": "休息",
+          "description": "",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "2:30 PM",
+          "title": "Discovering AI Innovations on Google Distributed Cloud - 蔡秀吉",
+          "description": "近年來，各產業積極導入AI技術，期望藉由AI來賦能實現數位轉型。那麼，在實際部署AI應用時，需要注意什麼樣的限制和需求呢？\n為了解決這些挑戰，Google 推出了一套稱為 Google Distributed Cloud（GDC）的解決方案組合。本次演講將深入剖析 Google Distributed Cloud 的核心組件以及新增的軟/硬體設備，探索其如何協助企業，讓AI應用發揮最大功能。\n此外，我們也會聚焦於 Google Cloud Next '24 及 Google I/O 2024 大會上介紹的最新進展，看看Google Distributed Cloud 整合了大會中的哪些新技術來實現 AI/ML 創新用例，本議程最後將提及 GDC 的未來展望。",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "2:50 PM",
+          "title": "交流",
+          "description": "",
+          "dayTitle": "",
+          "isIntro": false
+        }
+      ]
+    },
+    {
+      "id": 55999,
+      "title": "Google I/O Extended Kaohsiung 2023",
+      "year": 2023,
+      "startDate": "2023-07-01T12:30:00+08:00",
+      "endDate": "2023-07-01T15:30:00+08:00",
+      "dateLabel": "2023.07.01",
+      "timeRange": "12:30 - 15:30",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-google-io-extended-kaohsiung-2023/",
+      "venueName": "KO-IN 智高點  14樓（信義國小捷運站3號出口步行1分鐘可達）",
+      "venueAddress": "高雄市新興區中正三路25號14樓",
+      "summary": "2023 年 Google I/O 大會圓滿結束，又有什麼新技術要追呢？讓我們用輕鬆愉快的下午一起聊聊吧！",
+      "speakers": [
+        {
+          "name": "戴維廷 AndyAWD",
+          "company": "國泰人壽",
+          "title": "襄理",
+          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
+        },
+        {
+          "name": "江佳佳",
+          "company": "台中敏捷社群 Agile.Taichung",
+          "title": "現任組織者",
+          "bio": "台中敏捷社群 - 現任組織者\n職業生涯從在工程師開始，也擔任過專案負責人 / Scrum Master，現職為開發團隊主管，從 2018 開始接觸敏捷到現在，敏捷圈外走到圈內，從台下走到台上，認為對的事情就應該要努力去做，具有『前面沒路就自己開出一條路』的意志，致力於打造能夠自組織運作的團隊。\n在社群學到許多東西，所以覺得社群真的是個好東西，所以成為台中敏捷志工，然後接著成為了現任的組織者，希望可以讓社群活動持續帶給更多人互相交流學習的機會。",
+          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E6%25B1%259F%25E4%25BD%25B3%25E4%25BD%25B3.jpeg"
+        }
+      ],
+      "sessions": [
+        {
+          "time": "12:30 PM",
+          "title": "開場",
+          "description": "",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "1:00 PM",
+          "title": "第一場 - Andy",
+          "description": "Google Keynote 懶人包",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "2:00 PM",
+          "title": "第二場 - 江佳佳",
+          "description": "Developer Keynote 懶人包",
+          "dayTitle": "",
+          "isIntro": false
+        },
+        {
+          "time": "3:00 PM",
+          "title": "會後交流",
+          "description": "",
+          "dayTitle": "",
+          "isIntro": false
+        }
+      ]
+    }
+  ]
+}
