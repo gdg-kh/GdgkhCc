@@ -1,0 +1,57 @@
+{
+  "gasEndpointUrl": "",
+  "defaultVenue": {
+    "name": "大港創艦 MEGABAY - 飛行甲板",
+    "address": "高雄市苓雅區自強三路 3 號（高雄 85 大樓 19 樓）"
+  },
+  "slots": [
+    {
+      "id": "toocon-49-s1",
+      "issue": "TOOCON #49",
+      "date": "2027.01.12",
+      "weekday": "星期二",
+      "formOptionLabel": "TOOCON #49（2027.01.12 星期二）",
+      "timeSlot": "19:10 - 19:50",
+      "formTimeLabel": "我想要講 19:10~19:50 的場",
+      "venueName": "大港創艦 MEGABAY - 飛行甲板",
+      "venueAddress": "高雄市苓雅區自強三路 3 號（高雄 85 大樓 19 樓）",
+      "open": true
+    },
+    {
+      "id": "toocon-49-s2",
+      "issue": "TOOCON #49",
+      "date": "2027.01.12",
+      "weekday": "星期二",
+      "formOptionLabel": "TOOCON #49（2027.01.12 星期二）",
+      "timeSlot": "20:10 - 20:50",
+      "formTimeLabel": "我想要講 20:10~20:50 的場",
+      "venueName": "大港創艦 MEGABAY - 飛行甲板",
+      "venueAddress": "高雄市苓雅區自強三路 3 號（高雄 85 大樓 19 樓）",
+      "open": true
+    },
+    {
+      "id": "toocon-50-s1",
+      "issue": "TOOCON #50",
+      "date": "2027.02.02",
+      "weekday": "星期二",
+      "formOptionLabel": "TOOCON #50（2027.02.02 星期二）",
+      "timeSlot": "19:10 - 19:50",
+      "formTimeLabel": "我想要講 19:10~19:50 的場",
+      "venueName": "大港創艦 MEGABAY - 飛行甲板",
+      "venueAddress": "高雄市苓雅區自強三路 3 號（高雄 85 大樓 19 樓）",
+      "open": true
+    },
+    {
+      "id": "toocon-50-s2",
+      "issue": "TOOCON #50",
+      "date": "2027.02.02",
+      "weekday": "星期二",
+      "formOptionLabel": "TOOCON #50（2027.02.02 星期二）",
+      "timeSlot": "20:10 - 20:50",
+      "formTimeLabel": "我想要講 20:10~20:50 的場",
+      "venueName": "大港創艦 MEGABAY - 飛行甲板",
+      "venueAddress": "高雄市苓雅區自強三路 3 號（高雄 85 大樓 19 樓）",
+      "open": true
+    }
+  ]
+}
