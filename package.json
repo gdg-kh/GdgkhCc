@@ -8,6 +8,7 @@
     "format": "prettier --write \"**/*.{html,css,js,json,md}\"",
     "format:check": "prettier --check \"**/*.{html,css,js,json,md}\"",
     "serve": "npx serve .",
+    "sync:bevy": "node scripts/sync-bevy.mjs",
     "generate:speakers": "node 2025/generate-speaker-pages.js",
     "generate:speaker-og-images": "node 2025/generate-og-images.js",
     "generate:thanks": "node 2025/generate-thanks-pages.js",

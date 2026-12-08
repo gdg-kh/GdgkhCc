@@ -1,0 +1,152 @@
+{
+  "generatedAt": "2026-12-07T09:25:16.635Z",
+  "communityLinks": [
+    {
+      "label": "GDG Community",
+      "url": "https://gdg.community.dev/gdg-kaohsiung/"
+    },
+    {
+      "label": "Facebook 社團",
+      "url": "https://www.facebook.com/groups/GDGKaohsiung"
+    },
+    {
+      "label": "Facebook 粉專",
+      "url": "https://www.facebook.com/GDGKaohsiung"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/company/gdg-kaohsiung/"
+    },
+    {
+      "label": "YouTube",
+      "url": "https://www.youtube.com/@gdg-tw"
+    }
+  ],
+  "series": [
+    {
+      "id": "toocon",
+      "name": "TOOCON 天黑黑月會",
+      "path": "toocon/",
+      "applyPath": "toocon/apply/",
+      "yearSpan": "2023 – 未來",
+      "count": 48,
+      "accent": "blue",
+      "description": "大順路以南的每月夜間技術交流，開放講者投稿並即時產出宣傳圖。"
+    },
+    {
+      "id": "build-with-ai",
+      "name": "Build with AI 高雄場",
+      "path": "build-with-ai/",
+      "yearSpan": "2024 – 2026",
+      "count": 16,
+      "accent": "green",
+      "description": "年度人工智慧開發實戰工作坊與系列講座，收錄各場講者與議程。"
+    },
+    {
+      "id": "devfest",
+      "name": "DevFest 高雄場",
+      "path": "devfest/",
+      "yearSpan": "2023 – 2026",
+      "count": 4,
+      "accent": "red",
+      "description": "年度旗艦開發者大會，收錄 2023 至 2024 議程並直達 2025 與 2026 年會專站。"
+    },
+    {
+      "id": "wtm",
+      "name": "WTM IWD 高雄場",
+      "path": "wtm/",
+      "yearSpan": "2023 – 2024",
+      "count": 2,
+      "accent": "yellow",
+      "archived": true,
+      "description": "2023 至 2024 年國際婦女節技術年會典藏紀錄。"
+    },
+    {
+      "id": "io-extended",
+      "name": "I/O Extended 高雄場",
+      "path": "io-extended/",
+      "yearSpan": "2023 – 2026",
+      "count": 5,
+      "accent": "blue",
+      "archived": true,
+      "description": "2023 至 2026 年 Google I/O 高雄延伸場與觀影聚會典藏。"
+    },
+    {
+      "id": "special",
+      "name": "特殊活動",
+      "path": "special/",
+      "yearSpan": "2023 – 2026",
+      "count": 9,
+      "accent": "green",
+      "description": "跨社群聯辦、雲端小聚、鍵帽工作坊與聖誕交換程式碼紀錄。"
+    }
+  ],
+  "recentEvents": [
+    {
+      "id": 137500,
+      "title": "SantaCode 2026 聖誕交換程式碼",
+      "dateLabel": "2026.12.25",
+      "timeRange": "19:00 - 21:00",
+      "startDate": "2026-12-25T19:00:00+08:00",
+      "venueName": "Second Space — 24/7 co-working 🧑‍💻",
+      "seriesName": "特殊活動",
+      "seriesPath": "special/",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-santacode-2026-sheng-dan-jiao-huan-cheng-shi-ma/"
+    },
+    {
+      "id": 129102,
+      "title": "TOOCON #48",
+      "dateLabel": "2026.12.08",
+      "timeRange": "19:00 - 21:00",
+      "startDate": "2026-12-08T19:00:00+08:00",
+      "venueName": "Second Space RED — 24/7 co-working",
+      "seriesName": "TOOCON",
+      "seriesPath": "toocon/",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-48/"
+    },
+    {
+      "id": 129908,
+      "title": "DevFest Kaohsiung 2026",
+      "dateLabel": "2026.11.14",
+      "timeRange": "09:00 - 18:00",
+      "startDate": "2026-11-14T09:00:54+08:00",
+      "venueName": "KO-IN智高點 ｜ 數位孿生實驗基地",
+      "seriesName": "DevFest 高雄場",
+      "seriesPath": "2026/",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-devfest-kaohsiung-2026/"
+    },
+    {
+      "id": 129101,
+      "title": "TOOCON #47",
+      "dateLabel": "2026.11.10",
+      "timeRange": "19:00 - 21:00",
+      "startDate": "2026-11-10T19:00:00+08:00",
+      "venueName": "Second Space RED — 24/7 co-working",
+      "seriesName": "TOOCON",
+      "seriesPath": "toocon/",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-47/"
+    },
+    {
+      "id": 129100,
+      "title": "TOOCON #46",
+      "dateLabel": "2026.10.06",
+      "timeRange": "19:00 - 21:00",
+      "startDate": "2026-10-06T19:00:00+08:00",
+      "venueName": "Second Space RED — 24/7 co-working",
+      "seriesName": "TOOCON",
+      "seriesPath": "toocon/",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-46/"
+    },
+    {
+      "id": 128564,
+      "title": "TOOCON #45",
+      "dateLabel": "2026.09.08",
+      "timeRange": "19:00 - 21:00",
+      "startDate": "2026-09-08T19:00:00+08:00",
+      "venueName": "Second Space RED — 24/7 co-working",
+      "seriesName": "TOOCON",
+      "seriesPath": "toocon/",
+      "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-45/"
+    }
+  ]
+}
