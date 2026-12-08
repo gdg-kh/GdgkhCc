@@ -2,6 +2,7 @@
 
 > [!IMPORTANT]
 > **給實作模型（Gemini 3.8 Flash）的執行守則**：
+>
 > 1. 本文件為零歧義規格書，請依序從 **步驟 1** 執行至 **步驟 7**，不得跳過任何檔案或自行省略欄位轉換邏輯。
 > 2. **禁止呼叫外部付費模型**：本系統採用「Node.js 確定性工具腳本 + Antigravity 專案技能（`SKILL.md`）」混合架構。名牌卡圖片的視覺判讀由使用者在 Antigravity 命令列介面（Command Line Interface）對話中，透過內建 `read_file` 工具讀取轉檔後的圖片完成（使用 Google AI Pro 訂閱額度，額外應用程式介面（Application Programming Interface）費用為 0 元）。
 > 3. **專案隔離與跨電腦路徑原則**：本專案預設建立於 `~/Project/gdg_free_ticket_verifier`（或當前工作目錄），不得依賴、引用或連線至 `gdg-platfrom-tool` 專案之任何程式碼或資料庫。所有路徑皆使用相對路徑或 `os.homedir()`，不寫死特定電腦的使用者名稱。
@@ -72,6 +73,7 @@ gdg_free_ticket_verifier/
 1. 建立專案資料夾並寫入 `package.json`、`tsconfig.json`、`.gitignore` 與 `.env.example`。
 
 #### `package.json`
+
 ```json
 {
   "name": "gdg-free-ticket-verifier",
@@ -103,6 +105,7 @@ gdg_free_ticket_verifier/
 ```
 
 #### `tsconfig.json`
+
 ```json
 {
   "compilerOptions": {
@@ -122,6 +125,7 @@ gdg_free_ticket_verifier/
 ```
 
 #### `.gitignore`
+
 ```text
 node_modules/
 dist/
@@ -132,6 +136,7 @@ tmp/
 ```
 
 #### `.env.example`
+
 ```dotenv
 # Google Cloud 與 Cloud Storage 設定（固定使用 agy-gcp-control 的 us-central1 免費區域）
 GCP_PROJECT_ID=agy-gcp-control
@@ -159,16 +164,17 @@ BEVY_CSRF_TOKEN=
 ### 步驟 2：實作型別定義與環境設定（`src/types.ts` 與 `src/config.ts`）
 
 #### `src/types.ts`
+
 ```typescript
 export type IdentityCategory = 'BADGE' | 'SPEAKER' | 'VOLUNTEER' | 'UNKNOWN';
 
 export type VerificationStatus =
-  | 'SEEDED_PASS'       // 從試算表歷史紀錄匯入（已寄信且已開票）
-  | 'SEEDED_FAIL'       // 從試算表歷史紀錄匯入（已處理為不通過或略過）
-  | 'APPROVED'          // 審核通過（已開 Bevy 隱藏票並寄出通過信）
-  | 'REJECTED_BADGE'    // 名牌卡審核不通過（不開票，已寄出重新申請信）
-  | 'REJECTED_MANUAL'   // 講者或志工審核不通過（不開票、不寄信）
-  | 'SKIPPED_DUPLICATE';// 同一信箱重複申請或同批舊件（不開票、不寄信）
+  | 'SEEDED_PASS' // 從試算表歷史紀錄匯入（已寄信且已開票）
+  | 'SEEDED_FAIL' // 從試算表歷史紀錄匯入（已處理為不通過或略過）
+  | 'APPROVED' // 審核通過（已開 Bevy 隱藏票並寄出通過信）
+  | 'REJECTED_BADGE' // 名牌卡審核不通過（不開票，已寄出重新申請信）
+  | 'REJECTED_MANUAL' // 講者或志工審核不通過（不開票、不寄信）
+  | 'SKIPPED_DUPLICATE'; // 同一信箱重複申請或同批舊件（不開票、不寄信）
 
 export interface EventTemplateConfig {
   eventId: number;
@@ -183,13 +189,13 @@ export interface EventTemplateConfig {
   speakerVolunteerTicketTitle: string;
   approvalEmailSubject: string;
   rejectionEmailSubject: string;
-  rsvpDeadlineText: string;     // 例如 "11 月 10 日 18:00 前"
+  rsvpDeadlineText: string; // 例如 "11 月 10 日 18:00 前"
   applicationFormTitle: string; // 例如 "DevFest 2026 高雄場免費入場申請"
-  eventInfoBlock: string;       // 活動資訊區塊文字
+  eventInfoBlock: string; // 活動資訊區塊文字
 }
 
 export interface ProcessedSubmissionRecord {
-  recordKey: string;            // 格式: `${timestamp}|${email.toLowerCase()}`
+  recordKey: string; // 格式: `${timestamp}|${email.toLowerCase()}`
   rowNumber: number;
   timestamp: string;
   email: string;
@@ -237,6 +243,7 @@ export interface BevyCredentials {
 ```
 
 #### `src/config.ts`
+
 ```typescript
 import * as path from 'path';
 import * as fs from 'fs';
@@ -304,7 +311,8 @@ export const DEVFEST_2026_DEFAULT_CONFIG: EventTemplateConfig = {
 ### 步驟 3：實作 Google 與 Bevy 認證模組（`src/auth-google.ts` 與 `src/auth-bevy.ts`）
 
 #### `src/auth-google.ts`
-* 支援兩種認證來源：
+
+- 支援兩種認證來源：
   1. **讀取試算表與下載 Google 雲端硬碟圖片**：優先使用 Google OAuth 2.0 憑證；若本機存在唯讀服務帳戶憑證（`GOOGLE_SERVICE_ACCOUNT_PATH`），亦可直接用於唯讀讀取試算表與雲端硬碟圖片。
   2. **Gmail 寄信（`gdgkaohsiung@gmail.com`）**：必須使用 Google OAuth 2.0 憑證（含 `https://www.googleapis.com/auth/gmail.send` 權限範圍）。
 
@@ -332,7 +340,7 @@ export function createOAuth2Client() {
   if (!fs.existsSync(GOOGLE_OAUTH_CLIENT_PATH)) {
     throw new Error(
       `找不到 Google OAuth 2.0 用戶端憑證檔：${GOOGLE_OAUTH_CLIENT_PATH}\n` +
-      `請在 Google Cloud Console (agy-gcp-control) 建立「桌面應用程式 (Desktop App)」OAuth 2.0 用戶端 ID，並下載 JSON 存至此路徑。`
+        `請在 Google Cloud Console (agy-gcp-control) 建立「桌面應用程式 (Desktop App)」OAuth 2.0 用戶端 ID，並下載 JSON 存至此路徑。`
     );
   }
   const raw = JSON.parse(fs.readFileSync(GOOGLE_OAUTH_CLIENT_PATH, 'utf8'));
@@ -340,19 +348,13 @@ export function createOAuth2Client() {
   if (!creds) {
     throw new Error(`無效的 OAuth 憑證格式：${GOOGLE_OAUTH_CLIENT_PATH}`);
   }
-  return new google.auth.OAuth2(
-    creds.client_id,
-    creds.client_secret,
-    'http://localhost:45678/oauth2callback'
-  );
+  return new google.auth.OAuth2(creds.client_id, creds.client_secret, 'http://localhost:45678/oauth2callback');
 }
 
 export function getAuthorizedGoogleOAuthClient() {
   const oAuth2Client = createOAuth2Client();
   if (!fs.existsSync(GOOGLE_OAUTH_TOKEN_PATH)) {
-    throw new Error(
-      `尚未完成 Google OAuth 登入，找不到 ${GOOGLE_OAUTH_TOKEN_PATH}。請先執行 npm run auth:google`
-    );
+    throw new Error(`尚未完成 Google OAuth 登入，找不到 ${GOOGLE_OAUTH_TOKEN_PATH}。請先執行 npm run auth:google`);
   }
   const tokens = JSON.parse(fs.readFileSync(GOOGLE_OAUTH_TOKEN_PATH, 'utf8'));
   oAuth2Client.setCredentials(tokens);
@@ -425,8 +427,9 @@ export async function runInteractiveGoogleLogin(): Promise<void> {
 ```
 
 #### `src/auth-bevy.ts`
-* 實作雙軌機制：優先讀取 `.env` 中的 `BEVY_SESSION_ID` 與 `BEVY_CSRF_TOKEN`；若未設定，則讀取 `.credentials/bevy_session.json`。
-* 提供 `runInteractiveBevyLogin()`：使用 Playwright 開啟實體瀏覽器導向 `https://gdg.community.dev/accounts/dashboard/#/`，待管理員完成 Google 單一登入後，自動擷取 HttpOnly 的 `sessionid` 與跨站請求偽造（Cross-Site Request Forgery）防護所需的 `csrftoken`。
+
+- 實作雙軌機制：優先讀取 `.env` 中的 `BEVY_SESSION_ID` 與 `BEVY_CSRF_TOKEN`；若未設定，則讀取 `.credentials/bevy_session.json`。
+- 提供 `runInteractiveBevyLogin()`：使用 Playwright 開啟實體瀏覽器導向 `https://gdg.community.dev/accounts/dashboard/#/`，待管理員完成 Google 單一登入後，自動擷取 HttpOnly 的 `sessionid` 與跨站請求偽造（Cross-Site Request Forgery）防護所需的 `csrftoken`。
 
 ```typescript
 import * as fs from 'fs';
@@ -505,8 +508,8 @@ export async function runInteractiveBevyLogin(): Promise<BevyCredentials> {
 
 ### 步驟 4：實作 Cloud Storage 多活動狀態管理（`src/gcs-state.ts`）
 
-* 儲存桶固定建立於 `us-central1`（符合 Google Cloud Storage 每月 5 GB、5,000 次 Class A 寫入、50,000 次 Class B 讀取之免費方案資格）。
-* 每個活動以 `events/${eventId}.json` 獨立存放，支援同時管理多場不同活動。
+- 儲存桶固定建立於 `us-central1`（符合 Google Cloud Storage 每月 5 GB、5,000 次 Class A 寫入、50,000 次 Class B 讀取之免費方案資格）。
+- 每個活動以 `events/${eventId}.json` 獨立存放，支援同時管理多場不同活動。
 
 ```typescript
 import * as fs from 'fs';
@@ -624,12 +627,7 @@ import { execFileSync } from 'child_process';
 import { google } from 'googleapis';
 import { TMP_IMAGE_DIR, ensureDirectories } from './config';
 import { getReadOnlyDriveAndSheetsAuth } from './auth-google';
-import {
-  EventStateFile,
-  IdentityCategory,
-  PendingApplicationItem,
-  ProcessedSubmissionRecord,
-} from './types';
+import { EventStateFile, IdentityCategory, PendingApplicationItem, ProcessedSubmissionRecord } from './types';
 import { saveEventState } from './gcs-state';
 
 export function extractEmailPrefix(email: string): string {
@@ -653,10 +651,7 @@ export function classifyIdentity(raw: string): IdentityCategory {
   return 'UNKNOWN';
 }
 
-export async function downloadAndConvertDriveImage(
-  fileId: string,
-  rowNumber: number
-): Promise<string> {
+export async function downloadAndConvertDriveImage(fileId: string, rowNumber: number): Promise<string> {
   ensureDirectories();
   const auth = getReadOnlyDriveAndSheetsAuth();
   const drive = google.drive({ version: 'v3', auth: auth as any });
@@ -668,10 +663,7 @@ export async function downloadAndConvertDriveImage(
     return jpgPath;
   }
 
-  const res = await drive.files.get(
-    { fileId, alt: 'media' },
-    { responseType: 'stream' }
-  );
+  const res = await drive.files.get({ fileId, alt: 'media' }, { responseType: 'stream' });
 
   await new Promise<void>((resolve, reject) => {
     const dest = fs.createWriteStream(rawPath);
@@ -688,9 +680,7 @@ export async function downloadAndConvertDriveImage(
   return jpgPath;
 }
 
-export async function syncAndFetchPendingApplications(
-  state: EventStateFile
-): Promise<{
+export async function syncAndFetchPendingApplications(state: EventStateFile): Promise<{
   seededCount: number;
   autoSkippedDuplicates: number;
   pendingItems: PendingApplicationItem[];
@@ -710,8 +700,7 @@ export async function syncAndFetchPendingApplications(
 
   // 依第 1 列標題名稱動態尋找欄位索引（不寫死欄位位置，支援未來不同表單）
   const headers = rows[0].map((h: string) => String(h || '').trim());
-  const findCol = (keywords: string[]): number =>
-    headers.findIndex((h) => keywords.some((kw) => h.includes(kw)));
+  const findCol = (keywords: string[]): number => headers.findIndex((h) => keywords.some((kw) => h.includes(kw)));
 
   const colTimestamp = findCol(['時間戳記', 'Timestamp']);
   const colEmail = findCol(['電子郵件', 'Email']);
@@ -746,7 +735,12 @@ export async function syncAndFetchPendingApplications(
     const recordKey = `${timestamp}|${email.toLowerCase()}`;
     if (state.records[recordKey]) continue;
 
-    const legacySent = colLegacySent !== -1 ? String(row[colLegacySent] || '').trim().toLowerCase() : '';
+    const legacySent =
+      colLegacySent !== -1
+        ? String(row[colLegacySent] || '')
+            .trim()
+            .toLowerCase()
+        : '';
     if (legacySent === 'v' || legacySent === 'x') {
       const legacyTicket = colLegacyTicket !== -1 ? String(row[colLegacyTicket] || '').trim() : '';
       const legacyName = colLegacyName !== -1 ? String(row[colLegacyName] || '').trim() : '';
@@ -869,6 +863,7 @@ export async function syncAndFetchPendingApplications(
 > [!IMPORTANT]
 > **Bevy `PUT /api/event/{eventId}/` 欄位序列化規範**：
 > 經逆向工程解析 Bevy 官方前端包（`55446.chunk.js` 中之 `ng` 與 `Hy` 轉換函式），呼叫 `PUT https://gdg.community.dev/api/event/{eventId}/` 儲存票種並發布時，若直接將 `GET` 回傳的原始物件原封不動送回會觸發 400 Bad Request。**必須**執行下方 `buildBevyEventPutPayload` 中的欄位正規化：
+>
 > 1. `start_date` 與 `end_date` 必須取自 `start_date_naive` 與 `end_date_naive`，並將 `"T"` 替換為空格（格式 `"YYYY-MM-DD HH:mm:ss"`）。
 > 2. `tickets` 必須經過 `JSON.stringify(...)` 轉為字串，且每個票種物件需補上 `sale_start_date_derived_from_event_publish` 與 `sale_end_date_derived_from_event_end` 並移除 `sale_start_date_naive` / `sale_end_date_naive`。
 > 3. 角色陣列（`speakers`, `hosts`, `mentors`, `judges`, `panelists`, `facilitators`, `moderators`, `companies`, `partners_list` 及所有 `sponsors_*` 屬性）必須將物件陣列映射為純數字 ID 陣列（`item => typeof item === 'object' ? item.id : item`）。
@@ -926,12 +921,8 @@ export function buildBevyEventPutPayload(
       ...t,
       sale_start_date_derived_from_event_publish: startDerived,
       sale_end_date_derived_from_event_end: endDerived,
-      sale_start_date: startDerived
-        ? null
-        : normalizeNaiveDateTime(t.sale_start_date_naive || t.sale_start_date),
-      sale_end_date: endDerived
-        ? null
-        : normalizeNaiveDateTime(t.sale_end_date_naive || t.sale_end_date),
+      sale_start_date: startDerived ? null : normalizeNaiveDateTime(t.sale_start_date_naive || t.sale_start_date),
+      sale_end_date: endDerived ? null : normalizeNaiveDateTime(t.sale_end_date_naive || t.sale_end_date),
     };
     delete clone.sale_start_date_naive;
     delete clone.sale_end_date_naive;
@@ -941,8 +932,7 @@ export function buildBevyEventPutPayload(
   const payload: Record<string, any> = {
     ...rawEvent,
     chapter: chapterId,
-    event_type:
-      typeof rawEvent.event_type === 'object' ? rawEvent.event_type.id : rawEvent.event_type,
+    event_type: typeof rawEvent.event_type === 'object' ? rawEvent.event_type.id : rawEvent.event_type,
     start_date: normalizeNaiveDateTime(rawEvent.start_date_naive || rawEvent.start_date),
     end_date: normalizeNaiveDateTime(rawEvent.end_date_naive || rawEvent.end_date),
     recurring_event:
@@ -958,17 +948,13 @@ export function buildBevyEventPutPayload(
     moderators: mapObjectsToIds(rawEvent.moderators),
     hosts: mapObjectsToIds(rawEvent.hosts),
     partners_list: mapObjectsToIds(rawEvent.partners_list),
-    picture:
-      typeof rawEvent.picture === 'object' ? rawEvent.picture?.path || '' : rawEvent.picture || '',
-    banner:
-      typeof rawEvent.banner === 'object' ? rawEvent.banner?.path || '' : rawEvent.banner || '',
+    picture: typeof rawEvent.picture === 'object' ? rawEvent.picture?.path || '' : rawEvent.picture || '',
+    banner: typeof rawEvent.banner === 'object' ? rawEvent.banner?.path || '' : rawEvent.banner || '',
     banner_crop_vertical: rawEvent.banner_crop_vertical || 0,
     video_url: rawEvent.video_url || '',
     lobby: {
       banner:
-        typeof rawEvent.lobby?.banner === 'object'
-          ? rawEvent.lobby?.banner?.path
-          : rawEvent.lobby?.banner || undefined,
+        typeof rawEvent.lobby?.banner === 'object' ? rawEvent.lobby?.banner?.path : rawEvent.lobby?.banner || undefined,
       message: rawEvent.lobby?.message || undefined,
       external_video_url: rawEvent.lobby?.external_video_url || '',
     },
@@ -1081,8 +1067,9 @@ export async function createHiddenTicketAndPublish(params: {
 ### 步驟 7：實作 Gmail 信件寄送模組與 CLI 入口（`src/gmail-sender.ts` 與 `src/cli.ts`）
 
 #### `src/gmail-sender.ts`
-* 實作通過信（已修正「符合本次活動的免費資格」）與名牌卡退件信模板。
-* 透過 Gmail API `users.messages.send` 寄出，主旨採用 RFC 2047 UTF-8 Base64 編碼避免中文亂碼。
+
+- 實作通過信（已修正「符合本次活動的免費資格」）與名牌卡退件信模板。
+- 透過 Gmail API `users.messages.send` 寄出，主旨採用 RFC 2047 UTF-8 Base64 編碼避免中文亂碼。
 
 ```typescript
 import { google } from 'googleapis';
@@ -1093,12 +1080,7 @@ function encodeMimeHeaderUtf8(text: string): string {
   return `=?UTF-8?B?${Buffer.from(text, 'utf8').toString('base64')}?=`;
 }
 
-function buildRawMimeEmail(params: {
-  from: string;
-  to: string;
-  subject: string;
-  bodyText: string;
-}): string {
+function buildRawMimeEmail(params: { from: string; to: string; subject: string; bodyText: string }): string {
   const mimeLines = [
     `From: "GDG Kaohsiung" <${params.from}>`,
     `To: ${params.to}`,
@@ -1112,11 +1094,7 @@ function buildRawMimeEmail(params: {
   return Buffer.from(mimeLines.join('\r\n'), 'utf8').toString('base64url');
 }
 
-export function renderApprovalEmailBody(
-  config: EventTemplateConfig,
-  ticketTitle: string,
-  ticketUrl: string
-): string {
+export function renderApprovalEmailBody(config: EventTemplateConfig, ticketTitle: string, ticketUrl: string): string {
   return [
     'Hi 您好,',
     '',
@@ -1197,7 +1175,8 @@ export async function sendBadgeRejectionEmail(params: {
 ```
 
 #### `src/cli.ts`
-* 提供結構化命令列子指令供人類或 Antigravity 技能呼叫：
+
+- 提供結構化命令列子指令供人類或 Antigravity 技能呼叫：
   1. `auth-google`：啟動瀏覽器完成 `gdgkaohsiung@gmail.com` OAuth 2.0 授權。
   2. `auth-bevy`：啟動 Playwright 瀏覽器登入 Bevy 並擷取 `sessionid` 與 `csrftoken`。
   3. `init-event`：初始化或更新 Cloud Storage 上的 `events/{eventId}.json` 活動設定。
@@ -1266,9 +1245,7 @@ async function main() {
     }
 
     const ticketTitle =
-      item.identityCategory === 'BADGE'
-        ? state.config.badgeTicketTitle
-        : state.config.speakerVolunteerTicketTitle;
+      item.identityCategory === 'BADGE' ? state.config.badgeTicketTitle : state.config.speakerVolunteerTicketTitle;
 
     const { ticketUrl, alreadyExisted } = await createHiddenTicketAndPublish({
       eventId: state.config.eventId,
@@ -1336,9 +1313,7 @@ async function main() {
 
     // 預設規則：僅「名牌卡 (BADGE)」審核失敗才寄出退件信；講者或志工不通過不寄退件信
     const shouldSendRejectionEmail =
-      sendEmailFlag !== undefined
-        ? sendEmailFlag === 'true'
-        : item.identityCategory === 'BADGE';
+      sendEmailFlag !== undefined ? sendEmailFlag === 'true' : item.identityCategory === 'BADGE';
 
     if (shouldSendRejectionEmail) {
       await sendBadgeRejectionEmail({
@@ -1406,10 +1381,13 @@ description: 自動審核 GDG 免費入場表單（讀取試算表、視覺判�
 # GDG 免費入場資格審核技能（Verify Free Tickets）
 
 ## 1. 取得待審核名單
+
 在專案根目錄執行：
+
 ```bash
 npm run fetch:pending
 ```
+
 - 若發生 Google 認證錯誤，請先執行 `npm run auth:google`。
 - 若發生 Bevy Cookie 過期或未登入錯誤，請先執行 `npm run auth:bevy`。
 - 注意：若同一申請信箱在本次 `pendingItems` 批次中出現多筆（例如先傳錯照片、幾分鐘後重傳正確照片），請先檢視該信箱的**最新一筆**；若最新一筆通過，前面舊的那筆請呼叫 `npm run reject -- --record-key "<舊筆key>" --reason "同批重複送出" --send-email false` 略過且不寄退件信。
@@ -1417,6 +1395,7 @@ npm run fetch:pending
 ## 2. 依身份類別執行審核
 
 ### A. 當 `identityCategory === "BADGE"`（我有 GDG 高雄社群名牌卡）
+
 1. 使用 `read_file` 工具直接讀取該筆項目的 `localImagePath`（已由 `sips` 轉為標準 `.jpg`）。
 2. **視覺判讀通過條件（必須同時滿足以下 2 點）**：
    - **條件 1（正確卡別且為實體照片）**：必須是印有 `<> Google Developer Groups` 標誌與 `GDG 高雄場`（不限年份，如 `2025` 或 `2026` 皆可）的白色實體名牌卡照片。
@@ -1435,6 +1414,7 @@ npm run fetch:pending
      ```
 
 ### B. 當 `identityCategory === "SPEAKER"` 或 `"VOLUNTEER"`（講者或志工）
+
 1. **禁止自行比對名單或自動放行**。
 2. 使用 `ask_question` 工具（或在對話中）向使用者列出：
    - 申請人信箱（`email`）
@@ -1459,16 +1439,20 @@ npm run fetch:pending
 Gemini 3.8 Flash 完成上述所有檔案實作後，必須依序執行以下 3 個驗證步驟：
 
 1. **相依套件安裝與 TypeScript 編譯檢查**：
+
    ```bash
    npm install
    npm run build
    ```
+
    - **通過基準**：`npm run build` 結束狀態碼為 `0`，且 `dist/` 目錄成功產出對應之 `.js` 檔案，無任何 TypeScript 型別錯誤。
 
 2. **Cloud Storage 狀態初始化與歷史試算表匯入測試**：
+
    ```bash
    npm run fetch:pending
    ```
+
    - **通過基準**：自動於 `agy-gcp-control` 的 `us-central1` 區域建立 `gs://agy-gcp-control-free-ticket-verifier/events/129908.json`，並將試算表前 43 筆已有 `v` / `x` 的歷史紀錄自動標記為 `SEEDED_PASS` 或 `SEEDED_FAIL`（`seededCount: 43`），不會出現在 `pendingItems` 中重複開票。
 
 3. **Bevy 轉換函式單元驗證**：
