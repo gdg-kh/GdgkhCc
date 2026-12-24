@@ -227,18 +227,11 @@ function startCountdown() {
 function renderCountdownTick(node, target) {
   const diff = target - Date.now();
   clear(node);
-  if (diff <= 0) {
-    const text = uiLabel('eventStartedText');
-    if (text) {
-      mount(node, el('span', { class: 'gk-countdown-started', text }));
-    }
-    if (countdownTimer) {
-      clearInterval(countdownTimer);
-      countdownTimer = 0;
-    }
-    return;
+  if (diff <= 0 && countdownTimer) {
+    clearInterval(countdownTimer);
+    countdownTimer = 0;
   }
-  const totalSeconds = Math.floor(diff / 1000);
+  const totalSeconds = diff > 0 ? Math.floor(diff / 1000) : 0;
   const days = Math.floor(totalSeconds / 86400);
   const hours = Math.floor((totalSeconds % 86400) / 3600);
   const minutes = Math.floor((totalSeconds % 3600) / 60);
@@ -251,7 +244,7 @@ function renderCountdownTick(node, target) {
   ];
   for (const part of parts) {
     const wrapper = el('span', { class: 'gk-countdown-unit' });
-    mount(wrapper, el('span', { class: 'gk-countdown-value', text: String(part.value) }));
+    mount(wrapper, el('span', { class: 'gk-countdown-value', text: String(part.value).padStart(2, '0') }));
     const label = uiLabel(part.key);
     if (label) {
       mount(wrapper, el('span', { class: 'gk-countdown-label', text: label }));
