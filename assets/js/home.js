@@ -1,4 +1,5 @@
 import { initSiteShell, resolveSitePath } from './site-shell.js';
+import { initCommunityCalendar } from './community-calendar.js';
 
 initSiteShell();
 
@@ -11,6 +12,22 @@ function escapeHtml(str) {
     .replaceAll("'", '&#39;');
 }
 
+function sanitizeLinkHref(raw) {
+  const value = String(raw || '').trim();
+  if (!value) {
+    return 'toocon/';
+  }
+  if (/^[a-z][a-z0-9+.-]*:/i.test(value)) {
+    return /^https?:\/\//i.test(value) ? value : 'toocon/';
+  }
+  return value;
+}
+
+function isUpcomingEvent(ev, nowMs) {
+  const target = Date.parse(ev.endDate || ev.startDate || '');
+  return Number.isFinite(target) && target >= nowMs;
+}
+
 async function loadPortalSummary() {
   const spotlightGrid = document.getElementById('gdg-spotlight-grid');
   const spotlightTitle = document.getElementById('gdg-spotlight-title');
@@ -20,8 +37,8 @@ async function loadPortalSummary() {
 
   try {
     const [portalRes, slotsRes] = await Promise.all([
-      fetch(resolveSitePath('data/portal.json')),
-      fetch(resolveSitePath('toocon/data/open-slots.json')),
+      fetch(resolveSitePath('data/portal.json'), { cache: 'no-cache' }),
+      fetch(resolveSitePath('toocon/data/open-slots.json'), { cache: 'no-cache' }),
     ]);
     if (!portalRes.ok) {
       throw new Error(`HTTP ${portalRes.status}`);
@@ -29,9 +46,9 @@ async function loadPortalSummary() {
     const portal = await portalRes.json();
     const openSlotsData = slotsRes.ok ? await slotsRes.json() : { slots: [] };
 
-    const nowIso = new Date().toISOString();
+    const nowMs = Date.now();
     const recentEvents = Array.isArray(portal.recentEvents) ? portal.recentEvents : [];
-    const upcomingBevy = recentEvents.filter((ev) => String(ev.startDate || '') >= nowIso);
+    const upcomingBevy = recentEvents.filter((ev) => isUpcomingEvent(ev, nowMs));
 
     const openSlots = Array.isArray(openSlotsData.slots) ? openSlotsData.slots.filter((s) => s.open) : [];
     const openCards = openSlots.slice(0, 1).map((slot) => ({
@@ -62,7 +79,7 @@ async function loadPortalSummary() {
 
     spotlightGrid.innerHTML = displayItems
       .map((item) => {
-        const href = resolveSitePath(item.seriesPath || item.url || 'toocon/');
+        const href = resolveSitePath(sanitizeLinkHref(item.seriesPath || item.url || 'toocon/'));
         const venue = item.venueName || '高雄市';
         return `
           <a class="gdg-spotlight-item" href="${escapeHtml(href)}">
@@ -74,12 +91,14 @@ async function loadPortalSummary() {
       })
       .join('');
 
-    // 同步更新各系列真實場次數
+    // 同步更新各系列真實場次數（保留典藏標記）
     const seriesList = Array.isArray(portal.series) ? portal.series : [];
     for (const s of seriesList) {
       const el = document.querySelector(`[data-series-meta="${s.id}"]`);
       if (el) {
-        el.textContent = `${s.yearSpan} · 已收錄 ${s.count} 場活動`;
+        el.textContent = s.archived
+          ? `${s.yearSpan} · 已收錄 ${s.count} 場（已典藏）`
+          : `${s.yearSpan} · 已收錄 ${s.count} 場活動`;
       }
     }
   } catch (err) {
@@ -90,3 +109,4 @@ async function loadPortalSummary() {
 }
 
 loadPortalSummary();
+initCommunityCalendar();

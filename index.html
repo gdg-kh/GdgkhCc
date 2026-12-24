@@ -9,11 +9,11 @@
     <title>GDG Kaohsiung 高雄開發者社群入口網站</title>
     <meta
       name="description"
-      content="GDG Kaohsiung（Google Developer Group 高雄開發者社群）官方入口網站，彙整 TOOCON 天黑黑月會、Build with AI 高雄場、DevFest 高雄場，以及 WTM IWD、Google I/O Extended 與特殊活動歷年紀錄。"
+      content="GDG Kaohsiung（Google Developer Group 高雄開發者社群）官方入口網站，彙整 TOOCON 天黑黑月會、Build with AI 高雄場、DevFest 高雄場、WTM IWD、Google I/O Extended、特殊活動紀錄與社群行為準則（Code of Conduct）。"
     />
     <meta
       name="keywords"
-      content="GDG Kaohsiung, 高雄開發者社群, TOOCON, Build with AI, DevFest 高雄場, WTM IWD, I/O Extended, 軟體技術社群"
+      content="GDG Kaohsiung, 高雄開發者社群, TOOCON, Build with AI, DevFest 高雄場, WTM IWD, I/O Extended, 行為準則, Code of Conduct, 軟體技術社群"
     />
     <meta name="author" content="GDG Kaohsiung" />
     <link rel="canonical" href="https://gdgkh.cc/" />
@@ -65,9 +65,7 @@
           <div class="gdg-spotlight">
             <div class="gdg-spotlight-head">
               <h2 id="gdg-spotlight-title">近期與最新場次動態</h2>
-              <a class="gdg-text-link" style="color: #f0f0f0; border-color: #f0f0f0" href="toocon/">
-                查看全部月會場次
-              </a>
+              <a class="gdg-text-link gdg-text-link-light" href="toocon/"> 查看全部月會場次 </a>
             </div>
             <div class="gdg-spotlight-grid" id="gdg-spotlight-grid">
               <div class="gdg-spotlight-item">
@@ -136,7 +134,54 @@
         </div>
       </section>
 
-      <section class="gdg-section gdg-section-last" id="archives">
+      <section class="gdg-section" id="community-calendar">
+        <div class="gdg-container">
+          <div class="gdg-section-header">
+            <div>
+              <h2>高雄社群月曆近期活動</h2>
+              <p class="gdg-prose">
+                即時整合高雄社群月曆（CommunityCardOrg）資料，掌握 GDG Kaohsiung
+                與高雄在地技術社群的即將登場與本月聚會。
+              </p>
+            </div>
+            <a
+              class="gdg-cta"
+              href="https://community-card.org/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              前往完整高雄社群月曆
+            </a>
+          </div>
+
+          <div class="gdg-cal-controls">
+            <div
+              class="gdg-segmented"
+              role="tablist"
+              aria-label="時間範圍"
+              id="gdg-cal-scope"
+            ></div>
+            <span class="gdg-series-meta gdg-mono" id="gdg-cal-summary">載入高雄社群活動中...</span>
+          </div>
+
+          <div
+            class="gdg-cal-filters"
+            role="group"
+            aria-label="依社群篩選"
+            id="gdg-cal-communities"
+          ></div>
+
+          <div class="gdg-cal-list" id="gdg-cal-list">
+            <div class="gdg-cal-empty">
+              <p class="gdg-prose">正在從高雄社群月曆讀取近期活動...</p>
+            </div>
+          </div>
+
+          <div class="gdg-cal-more-wrap" id="gdg-cal-more"></div>
+        </div>
+      </section>
+
+      <section class="gdg-section" id="archives">
         <div class="gdg-container">
           <div class="gdg-section-header">
             <h2>歷年典藏與特殊企劃</h2>
@@ -183,6 +228,31 @@
               <a class="gdg-text-link" href="special/">瀏覽特殊活動</a>
             </article>
           </div>
+        </div>
+      </section>
+
+      <section class="gdg-section gdg-section-last" id="code-of-conduct">
+        <div class="gdg-container">
+          <div class="gdg-section-header">
+            <h2>社群行為準則</h2>
+            <p class="gdg-prose">
+              適用於所有 GDG Kaohsiung 實體與線上活動、社群空間、合作夥伴與志工的共同準則。
+            </p>
+          </div>
+
+          <article class="gdg-series-stage gdg-series-stage-red">
+            <h3>GDG Kaohsiung 行為準則（Code of Conduct）</h3>
+            <p class="gdg-series-meta gdg-mono">繁體中文 · English · 日本語</p>
+            <p class="gdg-prose">
+              本準則涵蓋 DevFest 高雄場、TOOCON 天黑黑月會、Build with AI、工作坊及所有 GDG
+              Kaohsiung 舉辦之活動。我們致力於為所有參與者提供友善、包容且免於騷擾的交流環境。
+            </p>
+            <div class="gdg-series-links">
+              <a class="gdg-cta gdg-cta-red" href="code_of_conduct/">
+                閱讀 GDG Kaohsiung 行為準則
+              </a>
+            </div>
+          </article>
         </div>
       </section>
     </main>

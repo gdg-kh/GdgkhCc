@@ -1,20 +1,4 @@
 @font-face {
-  font-family: 'GenKiGothic2TW';
-  src: url('../fonts/GenKiGothic2TW-R.otf') format('opentype');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'GenKiGothic2TW';
-  src: url('../fonts/GenKiGothic2TW-B.otf') format('opentype');
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
   font-family: 'JetBrains Mono';
   src: url('../fonts/JetBrainsMono-Medium.ttf') format('truetype');
   font-weight: 500;
@@ -39,7 +23,7 @@
   --gdg-yellow-pastel: #ffe7a5;
   --gdg-red-pastel: #f8d8d8;
 
-  --gdg-font-sans: 'GenKiGothic2TW', system-ui, -apple-system, 'PingFang TC', sans-serif;
+  --gdg-font-sans: system-ui, -apple-system, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif;
   --gdg-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
 
   /* 內文嚴格鎖定 3 段階層（Hero h1 與品牌字標不在此限） */
@@ -215,7 +199,7 @@ a {
 .gdg-nav-link {
   display: inline-flex;
   align-items: center;
-  padding: 8px 12px;
+  padding: 8px 10px;
   border-radius: 6px;
   border: 2px solid transparent;
   font-size: var(--gdg-fs-sm);
@@ -277,12 +261,19 @@ a {
   background: var(--gdg-yellow);
 }
 
-@media (max-width: 960px) {
+@media (max-width: 1020px) {
   .gdg-nav-links {
     display: none;
   }
   .gdg-nav-toggle {
     display: inline-flex;
+  }
+}
+
+@media (min-width: 1021px) {
+  .gdg-mobile-drawer,
+  .gdg-mobile-drawer.is-open {
+    display: none;
   }
 }
 
@@ -352,6 +343,26 @@ a {
 .gdg-text-link:hover {
   color: var(--gdg-blue);
   border-color: var(--gdg-blue);
+}
+
+.gdg-text-link:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.gdg-text-link:disabled:hover {
+  color: var(--gdg-ink);
+  border-color: var(--gdg-ink);
+}
+
+.gdg-text-link-light {
+  color: var(--gdg-paper);
+  border-color: var(--gdg-paper);
+}
+
+.gdg-text-link-light:hover {
+  color: var(--gdg-yellow);
+  border-color: var(--gdg-yellow);
 }
 
 /* 首頁 Hero 舞台（y=0 起算全寬構圖） */
@@ -889,6 +900,386 @@ a {
   .gdg-open-slot-row {
     grid-template-columns: 1fr;
     gap: 8px;
+  }
+}
+
+/* 頁首快捷動作群組 */
+.gdg-page-head-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* 首頁高雄社群月曆區塊 */
+.gdg-cal-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.gdg-cal-filters {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.gdg-filter-chip {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border: 2px solid var(--gdg-ink);
+  border-radius: 999px;
+  background: var(--gdg-surface);
+  color: var(--gdg-ink);
+  font-family: var(--gdg-font-sans);
+  font-size: var(--gdg-fs-sm);
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background-color var(--gdg-ease),
+    color var(--gdg-ease),
+    transform var(--gdg-ease);
+}
+
+.gdg-filter-chip:hover {
+  background: var(--gdg-yellow-pastel);
+  transform: translateY(-1px);
+}
+
+.gdg-filter-chip[aria-pressed='true'] {
+  background: var(--gdg-ink);
+  color: var(--gdg-paper);
+}
+
+.gdg-filter-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1.5px solid var(--gdg-ink);
+  flex-shrink: 0;
+}
+
+.gdg-filter-chip[aria-pressed='true'] .gdg-filter-dot {
+  border-color: var(--gdg-paper);
+}
+
+.gdg-cal-list {
+  background: var(--gdg-surface);
+  border: 2px solid var(--gdg-ink);
+  border-radius: 12px;
+  box-shadow: var(--gdg-shadow);
+  overflow: hidden;
+}
+
+.gdg-cal-row {
+  display: grid;
+  grid-template-columns: 185px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 24px;
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--gdg-line);
+  border-left: 8px solid var(--gdg-cal-accent, var(--gdg-blue));
+  transition: background-color var(--gdg-ease);
+}
+
+.gdg-cal-row:last-child {
+  border-bottom: none;
+}
+
+.gdg-cal-row:hover {
+  background-color: #fafafa;
+}
+
+.gdg-cal-date-col {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.gdg-cal-date {
+  font-size: var(--gdg-fs-body);
+  font-weight: 700;
+}
+
+.gdg-cal-badges {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.gdg-cal-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border: 1.5px solid var(--gdg-ink);
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.gdg-cal-badge.is-upcoming {
+  background: var(--gdg-green-pastel);
+}
+
+.gdg-cal-badge.is-past {
+  background: var(--gdg-paper);
+  color: var(--gdg-muted);
+}
+
+.gdg-cal-badge.is-mode {
+  background: var(--gdg-blue-pastel);
+}
+
+.gdg-cal-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.gdg-cal-community {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--gdg-fs-sm);
+  font-weight: 700;
+  color: var(--gdg-muted);
+}
+
+.gdg-cal-title {
+  font-size: var(--gdg-fs-body);
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.gdg-cal-desc {
+  font-size: var(--gdg-fs-sm);
+  color: var(--gdg-muted);
+  max-width: 65ch;
+}
+
+.gdg-cal-action-col {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.gdg-cal-no-link {
+  font-size: var(--gdg-fs-sm);
+  color: var(--gdg-muted);
+  white-space: nowrap;
+}
+
+.gdg-cal-empty {
+  padding: 32px 24px;
+}
+
+.gdg-cal-more-wrap {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 820px) {
+  .gdg-cal-row {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 18px 20px;
+  }
+  .gdg-cal-action-col {
+    justify-content: flex-start;
+  }
+}
+
+/* TOOCON Google 相簿按鈕與議程講者標記 */
+.gdg-album-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border: 2px solid var(--gdg-ink);
+  border-radius: 8px;
+  background-color: var(--gdg-yellow);
+  color: var(--gdg-ink);
+  font-family: var(--gdg-font-sans);
+  font-size: var(--gdg-fs-sm);
+  font-weight: 700;
+  box-shadow: var(--gdg-shadow-sm);
+  transition:
+    transform var(--gdg-ease),
+    box-shadow var(--gdg-ease),
+    background-color var(--gdg-ease);
+}
+
+.gdg-album-btn:hover {
+  background-color: var(--gdg-yellow-pastel);
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 var(--gdg-ink);
+}
+
+.gdg-session-speaker {
+  font-size: var(--gdg-fs-sm);
+  font-weight: 700;
+  color: var(--gdg-blue);
+  margin-top: 4px;
+}
+
+/* TOOCON 歷屆講者清單工作列與卡片格 */
+.gdg-speakers-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.gdg-search-input {
+  flex: 1 1 280px;
+  min-width: 220px;
+  padding: 10px 14px;
+  border: 2px solid var(--gdg-ink);
+  border-radius: 8px;
+  background: var(--gdg-surface);
+  color: var(--gdg-ink);
+  font-family: var(--gdg-font-sans);
+  font-size: var(--gdg-fs-body);
+  box-shadow: var(--gdg-shadow-sm);
+}
+
+.gdg-search-input:focus {
+  border-color: var(--gdg-blue);
+  outline: none;
+}
+
+.gdg-speakers-directory-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.gdg-speaker-dir-card {
+  background: var(--gdg-surface);
+  border: 2px solid var(--gdg-ink);
+  border-radius: 12px;
+  box-shadow: var(--gdg-shadow);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+.gdg-speaker-dir-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.gdg-speaker-dir-meta {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.gdg-speaker-dir-name-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.gdg-speaker-dir-name {
+  font-size: var(--gdg-fs-body);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.gdg-speaker-count-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border: 1.5px solid var(--gdg-ink);
+  border-radius: 999px;
+  background: var(--gdg-blue-pastel);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.gdg-speaker-dir-bio {
+  font-size: var(--gdg-fs-sm);
+  color: var(--gdg-muted);
+  white-space: pre-line;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.gdg-speaker-talk-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.gdg-speaker-talk-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--gdg-line);
+}
+
+.gdg-speaker-talk-item:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.gdg-speaker-talk-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: var(--gdg-fs-sm);
+  color: var(--gdg-muted);
+}
+
+.gdg-speaker-album-link {
+  font-size: var(--gdg-fs-sm);
+}
+
+.gdg-speaker-jump-btn {
+  appearance: none;
+  background: transparent;
+  border: none;
+  padding: 0;
+  text-align: left;
+  font-family: var(--gdg-font-sans);
+  font-size: var(--gdg-fs-body);
+  font-weight: 700;
+  color: var(--gdg-ink);
+  cursor: pointer;
+  line-height: 1.4;
+  transition: color var(--gdg-ease);
+}
+
+.gdg-speaker-jump-btn:hover {
+  color: var(--gdg-blue);
+  text-decoration: underline;
+}
+
+@media (max-width: 820px) {
+  .gdg-speakers-directory-grid {
+    grid-template-columns: 1fr;
   }
 }
 
