@@ -88,8 +88,21 @@ function drawSpacedText(ctx, text, x, y, letterSpacing) {
   }
 }
 
+function appendOversizedToken(lines, token, ctx, maxWidth, letterSpacing) {
+  let buf = '';
+  for (const ch of Array.from(token)) {
+    if (buf && measureSpacedText(ctx, buf + ch, letterSpacing) > maxWidth) {
+      lines.push(buf);
+      buf = ch;
+    } else {
+      buf += ch;
+    }
+  }
+  return buf;
+}
+
 /**
- * 依據字元寬度與手動換行符號斷行，保留英文單字完整性（若單詞超長則硬切）。
+ * 依據字元寬度與手動換行符號斷行，保留英文單字完整性（若單詞超長則逐字切分）。
  * @param {CanvasRenderingContext2D} ctx
  * @param {string} rawText
  * @param {number} maxWidth
@@ -117,24 +130,19 @@ export function wrapTextLines(ctx, rawText, maxWidth, letterSpacing = 0) {
       const candidate = current + token;
       const w = measureSpacedText(ctx, candidate, letterSpacing);
       if (w <= maxWidth || current === '') {
-        // 若單一長 token 本身就超過 maxWidth，逐字切分
         if (current === '' && w > maxWidth) {
-          let buf = '';
-          for (const ch of Array.from(token)) {
-            if (buf && measureSpacedText(ctx, buf + ch, letterSpacing) > maxWidth) {
-              lines.push(buf);
-              buf = ch;
-            } else {
-              buf += ch;
-            }
-          }
-          current = buf;
+          current = appendOversizedToken(lines, token, ctx, maxWidth, letterSpacing);
         } else {
           current = candidate;
         }
       } else {
         lines.push(current.trimEnd());
-        current = token.trimStart();
+        const nextToken = token.trimStart();
+        if (measureSpacedText(ctx, nextToken, letterSpacing) > maxWidth) {
+          current = appendOversizedToken(lines, nextToken, ctx, maxWidth, letterSpacing);
+        } else {
+          current = nextToken;
+        }
       }
     }
     if (current !== '') {
@@ -175,14 +183,7 @@ function drawTooconLogo(ctx) {
 }
 
 function drawLocationPin(ctx) {
-  // 對照原稿 SVG g#地點（含圓形頭部與斜角菱形針尖）
-  ctx.save();
-  ctx.translate(420, 548.95);
-  ctx.rotate((-45 * Math.PI) / 180);
-  ctx.fillStyle = LIGHT_COLOR;
-  ctx.fillRect(-7.5, -7.5, 15, 15);
-  ctx.restore();
-
+  // 對照原稿 SVG g#地點（白色圓頭、中心灰孔、深灰分隔菱形與白色針尖菱形）
   ctx.fillStyle = LIGHT_COLOR;
   ctx.beginPath();
   ctx.arc(420, 531.05, 17.5, 0, Math.PI * 2);
@@ -192,6 +193,46 @@ function drawLocationPin(ctx) {
   ctx.beginPath();
   ctx.arc(420, 531.05, 5, 0, Math.PI * 2);
   ctx.fill();
+
+  ctx.save();
+  ctx.translate(420, 542.31);
+  ctx.rotate((-45 * Math.PI) / 180);
+  ctx.fillStyle = BG_COLOR;
+  ctx.fillRect(-10, -10, 20, 20);
+  ctx.restore();
+
+  ctx.save();
+  ctx.translate(420, 545.84);
+  ctx.rotate((-45 * Math.PI) / 180);
+  ctx.fillStyle = LIGHT_COLOR;
+  ctx.fillRect(-7.5, -7.5, 15, 15);
+  ctx.restore();
+}
+
+/**
+ * 夾限頭像平移量，確保圖片在縮放後始終完整覆蓋圓框。
+ * @param {{ naturalWidth: number, naturalHeight: number } | null} image
+ * @param {number} zoom
+ * @param {number} panX
+ * @param {number} panY
+ * @returns {{ panX: number, panY: number }}
+ */
+export function clampPhotoPan(image, zoom = 1, panX = 0, panY = 0) {
+  if (!image || !image.naturalWidth || !image.naturalHeight) {
+    return { panX: 0, panY: 0 };
+  }
+  const safeZoom = Math.max(1, Number(zoom) || 1);
+  const diameter = PHOTO_R * 2;
+  const baseScale = Math.max(diameter / image.naturalWidth, diameter / image.naturalHeight);
+  const effectiveScale = baseScale * safeZoom;
+  const drawW = image.naturalWidth * effectiveScale;
+  const drawH = image.naturalHeight * effectiveScale;
+  const maxPanX = Math.max(0, (drawW - diameter) / 2);
+  const maxPanY = Math.max(0, (drawH - diameter) / 2);
+  return {
+    panX: Math.min(maxPanX, Math.max(-maxPanX, Number(panX) || 0)) || 0,
+    panY: Math.min(maxPanY, Math.max(-maxPanY, Number(panY) || 0)) || 0,
+  };
 }
 
 function drawSpeakerPhoto(ctx, state) {
@@ -206,13 +247,15 @@ function drawSpeakerPhoto(ctx, state) {
   ctx.fillRect(PHOTO_CX - PHOTO_R, PHOTO_CY - PHOTO_R, PHOTO_R * 2, PHOTO_R * 2);
 
   if (image && image.naturalWidth > 0 && image.naturalHeight > 0) {
+    const safeZoom = Math.max(1, Number(zoom) || 1);
+    const clamped = clampPhotoPan(image, safeZoom, panX, panY);
     const diameter = PHOTO_R * 2;
     const baseScale = Math.max(diameter / image.naturalWidth, diameter / image.naturalHeight);
-    const effectiveScale = baseScale * zoom;
+    const effectiveScale = baseScale * safeZoom;
     const drawW = image.naturalWidth * effectiveScale;
     const drawH = image.naturalHeight * effectiveScale;
-    const drawX = PHOTO_CX - drawW / 2 + panX;
-    const drawY = PHOTO_CY - drawH / 2 + panY;
+    const drawX = PHOTO_CX - drawW / 2 + clamped.panX;
+    const drawY = PHOTO_CY - drawH / 2 + clamped.panY;
     ctx.drawImage(image, drawX, drawY, drawW, drawH);
   } else {
     ctx.fillStyle = '#9E9E9E';
@@ -281,29 +324,40 @@ export function renderTooconPromo(canvas, state, options = {}) {
   ctx.fillText(state.venueAddress || '高雄市苓雅區自強三路 3 號（高雄 85 大樓 19 樓）', 450.52, 554.73);
 
   // 5. 講者名稱（1 行，寬度上限 750）
-  const speakerNameText = String(state.speakerName || '徵求講者一位');
+  const speakerNameRaw = String(state.speakerName || '');
+  const speakerNameEmpty = speakerNameRaw.trim().length === 0;
+  const speakerNameDisplay = speakerNameEmpty ? '徵求講者一位' : speakerNameRaw;
   ctx.font = '700 40px "GenKiGothic2TW", sans-serif';
-  const nameLinesRaw = speakerNameText.replace(/\r\n/g, '\n').split('\n');
-  const nameWidth = measureSpacedText(ctx, nameLinesRaw[0] || '', 3);
-  const nameOverflow = nameLinesRaw.length > 1 || nameWidth > RIGHT_MAX_W;
+  const nameLinesRaw = speakerNameDisplay.replace(/\r\n/g, '\n').split('\n');
+  const nameWidth = speakerNameEmpty
+    ? 0
+    : measureSpacedText(ctx, speakerNameRaw.replace(/\r\n/g, '\n').split('\n')[0] || '', 3);
+  const nameOverflow =
+    !speakerNameEmpty && (speakerNameRaw.replace(/\r\n/g, '\n').split('\n').length > 1 || nameWidth > RIGHT_MAX_W);
   ctx.fillStyle = LIGHT_COLOR;
   drawSpacedText(ctx, nameLinesRaw[0] || '', RIGHT_X, 95.2, 3);
 
   // 6. 講者介紹（上限 3 行，行距 26px）
-  const speakerBioText = String(state.speakerBio || '徵求講者介紹，就差你一個');
+  const speakerBioRaw = String(state.speakerBio || '');
+  const speakerBioEmpty = speakerBioRaw.trim().length === 0;
+  const speakerBioDisplay = speakerBioEmpty ? '徵求講者介紹，就差你一個' : speakerBioRaw;
   ctx.font = '400 20px "GenKiGothic2TW", sans-serif';
-  const bioLines = wrapTextLines(ctx, speakerBioText, RIGHT_MAX_W, 0);
-  const bioOverflow = bioLines.length > 3;
+  const bioLines = wrapTextLines(ctx, speakerBioDisplay, RIGHT_MAX_W, 0);
+  const bioActualLines = speakerBioEmpty ? 0 : bioLines.length;
+  const bioOverflow = !speakerBioEmpty && bioActualLines > 3;
   ctx.fillStyle = BODY_COLOR;
   bioLines.slice(0, 3).forEach((line, idx) => {
     ctx.fillText(line, RIGHT_X, 137.6 + idx * 26);
   });
 
   // 7. 議程標題（自動切換單行／雙行模式，上限 2 行）
-  const talkTitleText = String(state.talkTitle || '徵求議程');
+  const talkTitleRaw = String(state.talkTitle || '');
+  const talkTitleEmpty = talkTitleRaw.trim().length === 0;
+  const talkTitleDisplay = talkTitleEmpty ? '徵求議程' : talkTitleRaw;
   ctx.font = '700 40px "GenKiGothic2TW", sans-serif';
-  const titleLines = wrapTextLines(ctx, talkTitleText, RIGHT_MAX_W, 3);
-  const titleOverflow = titleLines.length > 2;
+  const titleLines = wrapTextLines(ctx, talkTitleDisplay, RIGHT_MAX_W, 3);
+  const titleActualLines = talkTitleEmpty ? 0 : titleLines.length;
+  const titleOverflow = !talkTitleEmpty && titleActualLines > 2;
   const titleMode = titleLines.length >= 2 ? 'double' : 'single';
 
   ctx.fillStyle = LIGHT_COLOR;
@@ -312,15 +366,17 @@ export function renderTooconPromo(canvas, state, options = {}) {
   });
 
   // 8. 議程簡介（依標題行數動態調整起始 Y 與行數上限）
-  const talkDescText = String(
-    state.talkDesc ||
-      '徵求議程，不管是介紹你的 Side Project、文章、職場心得、程式、UI/UX 心得、程式社群介紹等，只要跟軟體工程師相關議題都歡迎上台分享。'
-  );
+  const talkDescRaw = String(state.talkDesc || '');
+  const talkDescEmpty = talkDescRaw.trim().length === 0;
+  const talkDescDisplay = talkDescEmpty
+    ? '徵求議程，不管是介紹你的 Side Project、文章、職場心得、程式、UI/UX 心得、程式社群介紹等，只要跟軟體工程師相關議題都歡迎上台分享。'
+    : talkDescRaw;
   ctx.font = '400 20px "GenKiGothic2TW", sans-serif';
-  const descLines = wrapTextLines(ctx, talkDescText, RIGHT_MAX_W, 0);
+  const descLines = wrapTextLines(ctx, talkDescDisplay, RIGHT_MAX_W, 0);
+  const descActualLines = talkDescEmpty ? 0 : descLines.length;
   const descMaxLines = titleMode === 'double' ? 5 : 6;
   const descStartY = titleMode === 'double' ? 356.6 : 312.6;
-  const descOverflow = descLines.length > descMaxLines;
+  const descOverflow = !talkDescEmpty && descActualLines > descMaxLines;
 
   ctx.fillStyle = BODY_COLOR;
   descLines.slice(0, descMaxLines).forEach((line, idx) => {
@@ -350,37 +406,51 @@ export function renderTooconPromo(canvas, state, options = {}) {
 
   ctx.restore();
 
+  const isValid =
+    !speakerNameEmpty &&
+    !speakerBioEmpty &&
+    !talkTitleEmpty &&
+    !talkDescEmpty &&
+    !nameOverflow &&
+    !bioOverflow &&
+    !titleOverflow &&
+    !descOverflow;
+
   return {
-    isValid: !nameOverflow && !bioOverflow && !titleOverflow && !descOverflow,
+    isValid,
     titleMode,
     fields: {
       speakerName: {
-        lines: nameLinesRaw.length,
+        lines: speakerNameEmpty ? 0 : speakerNameRaw.replace(/\r\n/g, '\n').split('\n').length,
         max: 1,
-        widthRatio: Math.min(999, Math.round((nameWidth / RIGHT_MAX_W) * 100)),
+        widthRatio: speakerNameEmpty ? 0 : Math.min(999, Math.round((nameWidth / RIGHT_MAX_W) * 100)),
         overflow: nameOverflow,
+        empty: speakerNameEmpty,
       },
       speakerBio: {
-        lines: bioLines.length,
+        lines: bioActualLines,
         max: 3,
         overflow: bioOverflow,
+        empty: speakerBioEmpty,
       },
       talkTitle: {
-        lines: titleLines.length,
+        lines: titleActualLines,
         max: 2,
         overflow: titleOverflow,
+        empty: talkTitleEmpty,
       },
       talkDesc: {
-        lines: descLines.length,
+        lines: descActualLines,
         max: descMaxLines,
         overflow: descOverflow,
+        empty: talkDescEmpty,
       },
     },
   };
 }
 
 /**
- * 匯出獨立的 900 x 900 講者圓形裁切方正頭像 PNG Data URL。
+ * 匯出獨立的 900 x 900 講者圓形裁切 PNG Data URL（圓外區域為透明）。
  * @param {object} state
  * @returns {string}
  */
@@ -392,18 +462,23 @@ export function exportCroppedAvatarPng(state) {
   const ctx = offscreen.getContext('2d');
   ctx.scale(SCALE_FACTOR, SCALE_FACTOR);
 
-  ctx.fillStyle = LIGHT_COLOR;
-  ctx.fillRect(0, 0, PHOTO_R * 2, PHOTO_R * 2);
+  ctx.save();
+  ctx.beginPath();
+  ctx.arc(PHOTO_R, PHOTO_R, PHOTO_R, 0, Math.PI * 2);
+  ctx.clip();
 
-  if (state.image && state.image.naturalWidth > 0) {
+  if (state.image && state.image.naturalWidth > 0 && state.image.naturalHeight > 0) {
+    const safeZoom = Math.max(1, Number(state.zoom) || 1);
+    const clamped = clampPhotoPan(state.image, safeZoom, state.panX, state.panY);
     const diameter = PHOTO_R * 2;
     const baseScale = Math.max(diameter / state.image.naturalWidth, diameter / state.image.naturalHeight);
-    const effectiveScale = baseScale * (state.zoom || 1);
+    const effectiveScale = baseScale * safeZoom;
     const drawW = state.image.naturalWidth * effectiveScale;
     const drawH = state.image.naturalHeight * effectiveScale;
-    const drawX = PHOTO_R - drawW / 2 + (state.panX || 0);
-    const drawY = PHOTO_R - drawH / 2 + (state.panY || 0);
+    const drawX = PHOTO_R - drawW / 2 + clamped.panX;
+    const drawY = PHOTO_R - drawH / 2 + clamped.panY;
     ctx.drawImage(state.image, drawX, drawY, drawW, drawH);
   }
+  ctx.restore();
   return offscreen.toDataURL('image/png');
 }

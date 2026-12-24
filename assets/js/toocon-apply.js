@@ -1,7 +1,18 @@
 import { initSiteShell, resolveSitePath } from './site-shell.js';
-import { exportCroppedAvatarPng, OUTPUT_HEIGHT, OUTPUT_WIDTH, renderTooconPromo } from './toocon-canvas.js';
+import {
+  clampPhotoPan,
+  exportCroppedAvatarPng,
+  OUTPUT_HEIGHT,
+  OUTPUT_WIDTH,
+  renderTooconPromo,
+} from './toocon-canvas.js';
 
 initSiteShell();
+
+const DEFAULT_SUBMIT_LABEL = '送出講者報名並儲存 3600 x 1800 宣傳圖';
+const ALLOWED_IMAGE_TYPES = new Set(['image/png', 'image/jpeg', 'image/webp']);
+const MAX_IMAGE_BYTES = 15 * 1024 * 1024;
+const SUBMIT_TIMEOUT_MS = 45000;
 
 const canvas = document.getElementById('gdg-promo-canvas');
 const canvasFrame = document.getElementById('gdg-canvas-frame');
@@ -37,6 +48,8 @@ let zoom = 1;
 let panX = 0;
 let panY = 0;
 let fontsReady = false;
+let isSubmitting = false;
+let hasSubmitted = false;
 
 function getCheckedValue(name) {
   const checked = form.querySelector(`input[name="${name}"]:checked`);
@@ -69,9 +82,13 @@ function updateValidationUi(result) {
 
   const { speakerName, speakerBio, talkTitle, talkDesc } = result.fields;
 
-  counters.speakerName.textContent = speakerName.overflow
-    ? `超出單行寬度（目前 ${speakerName.widthRatio}%）`
-    : `1 / 1 行 · 寬度 ${speakerName.widthRatio}%`;
+  if (speakerName.empty) {
+    counters.speakerName.textContent = '尚未填寫（上限 1 行）';
+  } else {
+    counters.speakerName.textContent = speakerName.overflow
+      ? `超出單行寬度（目前 ${speakerName.widthRatio}%）`
+      : `1 / 1 行 · 寬度 ${speakerName.widthRatio}%`;
+  }
   counters.speakerName.classList.toggle('is-overflow', speakerName.overflow);
   inputs.speakerName.classList.toggle('is-overflow', speakerName.overflow);
 
@@ -96,7 +113,7 @@ function updateValidationUi(result) {
   const hasOpenSlot = Boolean(activeSlot);
   const canSubmit = result.isValid && hasOpenSlot && Boolean(loadedImage);
   if (submitBtn) {
-    submitBtn.disabled = !canSubmit;
+    submitBtn.disabled = isSubmitting || hasSubmitted || !canSubmit;
   }
 }
 
@@ -143,20 +160,27 @@ async function initFontsAndSlots() {
   }
 
   try {
-    const res = await fetch(resolveSitePath('toocon/data/open-slots.json'));
+    const res = await fetch(resolveSitePath('toocon/data/open-slots.json'), { cache: 'no-cache' });
     if (!res.ok) {
       throw new Error(`HTTP ${res.status}`);
     }
     slotsConfig = await res.json();
     const openSlots = Array.isArray(slotsConfig.slots) ? slotsConfig.slots.filter((s) => s.open) : [];
 
+    slotSelect.textContent = '';
     if (openSlots.length === 0) {
-      slotSelect.innerHTML = '<option value="">目前暫無開放報名的未來場次</option>';
+      const emptyOpt = document.createElement('option');
+      emptyOpt.value = '';
+      emptyOpt.textContent = '目前暫無開放報名的未來場次';
+      slotSelect.appendChild(emptyOpt);
       activeSlot = null;
     } else {
-      slotSelect.innerHTML = openSlots
-        .map((slot) => `<option value="${slot.id}">${slot.formOptionLabel} · ${slot.timeSlot}</option>`)
-        .join('');
+      for (const slot of openSlots) {
+        const opt = document.createElement('option');
+        opt.value = String(slot.id || '');
+        opt.textContent = `${slot.formOptionLabel || slot.issue || ''} · ${slot.timeSlot || ''}`;
+        slotSelect.appendChild(opt);
+      }
 
       const urlSlot = new URLSearchParams(window.location.search).get('slot');
       const matched = openSlots.find((s) => s.id === urlSlot) || openSlots[0];
@@ -177,31 +201,69 @@ async function initFontsAndSlots() {
   redraw(true);
 }
 
-// 監聽表單輸入即時重繪
-for (const el of Object.values(inputs)) {
-  if (el) {
-    el.addEventListener('input', () => redraw(true));
+function resetSubmittedStateIfNeeded() {
+  if (hasSubmitted && !isSubmitting) {
+    hasSubmitted = false;
+    if (submitBtn) {
+      submitBtn.textContent = DEFAULT_SUBMIT_LABEL;
+    }
   }
+}
+
+// 監聽表單輸入即時重繪
+if (form) {
+  form.addEventListener('input', () => {
+    resetSubmittedStateIfNeeded();
+    redraw(true);
+  });
+  form.addEventListener('change', () => {
+    resetSubmittedStateIfNeeded();
+    redraw(true);
+  });
 }
 
 if (slotSelect) {
   slotSelect.addEventListener('change', () => {
     const openSlots = Array.isArray(slotsConfig.slots) ? slotsConfig.slots : [];
     activeSlot = openSlots.find((s) => s.id === slotSelect.value) || null;
+    resetSubmittedStateIfNeeded();
     redraw(true);
   });
 }
 
-// 圖片上傳與尺寸檢核
+function showPhotoError(message) {
+  if (photoHint) {
+    photoHint.textContent = message;
+    photoHint.classList.add('is-error');
+  }
+}
+
+// 圖片上傳與尺寸、格式檢核
 if (photoInput) {
   photoInput.addEventListener('change', () => {
     const file = photoInput.files && photoInput.files[0];
     if (!file) {
       return;
     }
+    if (!ALLOWED_IMAGE_TYPES.has(file.type)) {
+      photoInput.value = '';
+      showPhotoError('僅支援 PNG、JPEG 或 WebP 格式的圖片檔案。');
+      return;
+    }
+    if (file.size > MAX_IMAGE_BYTES) {
+      photoInput.value = '';
+      showPhotoError('圖片檔案超過 15 MB 上限，請壓縮或裁切後再上傳。');
+      return;
+    }
     const reader = new FileReader();
+    reader.onerror = () => {
+      showPhotoError('讀取圖片檔案失敗，請重新選擇檔案。');
+    };
     reader.onload = () => {
       const img = new Image();
+      img.onerror = () => {
+        showPhotoError('圖片格式異常或檔案損毀，無法載入預覽。');
+      };
       img.onload = () => {
         loadedImage = img;
         zoom = 1;
@@ -224,6 +286,7 @@ if (photoInput) {
             : `已載入（${img.naturalWidth} x ${img.naturalHeight} px），可在右側預覽圓圈內拖曳並縮放調整位置。`;
           photoHint.classList.toggle('is-error', small);
         }
+        resetSubmittedStateIfNeeded();
         redraw(true);
       };
       img.src = String(reader.result || '');
@@ -234,7 +297,10 @@ if (photoInput) {
 
 if (zoomRange) {
   zoomRange.addEventListener('input', () => {
-    zoom = Number(zoomRange.value) || 1;
+    zoom = Math.max(1, Number(zoomRange.value) || 1);
+    const clamped = clampPhotoPan(loadedImage, zoom, panX, panY);
+    panX = clamped.panX;
+    panY = clamped.panY;
     redraw(true);
   });
 }
@@ -269,6 +335,7 @@ if (canvasFrame && canvas) {
       dragging = true;
       lastX = evt.clientX;
       lastY = evt.clientY;
+      canvasFrame.classList.add('is-dragging');
       canvasFrame.setPointerCapture(evt.pointerId);
     }
   });
@@ -282,13 +349,27 @@ if (canvasFrame && canvas) {
     const dy = ((evt.clientY - lastY) / rect.height) * 600;
     lastX = evt.clientX;
     lastY = evt.clientY;
-    panX += dx;
-    panY += dy;
+    const clamped = clampPhotoPan(loadedImage, zoom, panX + dx, panY + dy);
+    panX = clamped.panX;
+    panY = clamped.panY;
     redraw(true);
   });
 
-  const endDrag = () => {
+  const endDrag = (evt) => {
+    if (!dragging) {
+      return;
+    }
     dragging = false;
+    canvasFrame.classList.remove('is-dragging');
+    if (evt && typeof canvasFrame.releasePointerCapture === 'function') {
+      try {
+        if (canvasFrame.hasPointerCapture(evt.pointerId)) {
+          canvasFrame.releasePointerCapture(evt.pointerId);
+        }
+      } catch {
+        // ignore
+      }
+    }
   };
   canvasFrame.addEventListener('pointerup', endDrag);
   canvasFrame.addEventListener('pointercancel', endDrag);
@@ -313,13 +394,16 @@ if (downloadBtn) {
 if (form) {
   form.addEventListener('submit', async (evt) => {
     evt.preventDefault();
+    if (isSubmitting || hasSubmitted) {
+      return;
+    }
     if (!fontsReady) {
       await document.fonts.ready;
     }
     const check = redraw(false);
     if (!check || !check.isValid) {
       redraw(true);
-      showBanner('is-error', '仍有文字超出宣傳圖框線上限，請依紅色提示修正後再送出。');
+      showBanner('is-error', '宣傳圖四項必填文字不得為空白且不可超出框線上限，請依紅色提示修正後再送出。');
       return;
     }
     if (!loadedImage) {
@@ -333,14 +417,21 @@ if (form) {
       return;
     }
 
+    const emailVal = document.getElementById('field-email').value.trim();
+    const contactVal = document.getElementById('field-contact').value.trim();
+    if (!emailVal || !contactVal) {
+      redraw(true);
+      showBanner('is-error', '請填寫電子郵件地址與聯絡方式。');
+      return;
+    }
+
     const promoPngBase64 = canvas.toDataURL('image/png');
     const avatarPngBase64 = exportCroppedAvatarPng(getPreviewState());
     redraw(true);
 
     const payload = {
-      submittedAt: new Date().toLocaleString('zh-TW', { hour12: false }),
-      email: document.getElementById('field-email').value.trim(),
-      contact: document.getElementById('field-contact').value.trim(),
+      email: emailVal,
+      contact: contactVal,
       speakerName: inputs.speakerName.value.trim(),
       speakerBio: inputs.speakerBio.value.trim(),
       talkTitle: inputs.talkTitle.value.trim(),
@@ -377,8 +468,12 @@ if (form) {
       return;
     }
 
+    isSubmitting = true;
     submitBtn.disabled = true;
     submitBtn.textContent = '正在上傳宣傳圖與報名資料...';
+
+    const controller = typeof AbortController === 'function' ? new AbortController() : null;
+    const timeoutId = controller ? setTimeout(() => controller.abort(), SUBMIT_TIMEOUT_MS) : null;
 
     try {
       const response = await fetch(slotsConfig.gasEndpointUrl, {
@@ -387,24 +482,38 @@ if (form) {
           'Content-Type': 'text/plain;charset=utf-8',
         },
         body: JSON.stringify(payload),
+        signal: controller ? controller.signal : undefined,
       });
-      const resJson = await response.json();
+      const rawBody = await response.text();
+      let resJson;
+      try {
+        resJson = JSON.parse(rawBody);
+      } catch {
+        throw new Error(`後端未回傳有效 JSON（HTTP ${response.status}）`);
+      }
       if (!response.ok || !resJson.ok) {
         throw new Error(resJson.error || `HTTP ${response.status}`);
       }
+      hasSubmitted = true;
       showBanner(
         'is-success',
-        `報名已送出！系統已將您的 3600 x 1800 宣傳圖與報名資料寫入 TOOCON 試算表。歡迎下載留存宣傳圖。`
+        '報名已送出！系統已將您的 3600 x 1800 宣傳圖與報名資料寫入 TOOCON 試算表。歡迎下載留存宣傳圖。'
       );
       submitBtn.textContent = '已送出報名';
     } catch (err) {
       console.error('送出失敗：', err);
+      const reason = err && err.name === 'AbortError' ? '連線逾時，請稍後再試' : err.message;
       showBanner(
         'is-error',
-        `送出失敗（${err.message}）。請先下載 3600 x 1800 宣傳圖備份，並聯絡主辦人確認 Apps Script 部署權限。`
+        `送出失敗（${reason}）。請先下載 3600 x 1800 宣傳圖備份，並聯絡主辦人確認 Apps Script 部署權限。`
       );
-      submitBtn.disabled = false;
       submitBtn.textContent = '重新送出講者報名';
+    } finally {
+      if (timeoutId) {
+        clearTimeout(timeoutId);
+      }
+      isSubmitting = false;
+      redraw(true);
     }
   });
 }
