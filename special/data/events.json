@@ -2,7 +2,7 @@
   "series": "special",
   "title": "特殊活動",
   "subtitle": "跨社群聯名、節慶交換程式碼與主題工作坊等特別企劃場次紀錄。",
-  "generatedAt": "2026-12-07T09:25:16.635Z",
+  "generatedAt": "2026-12-24T02:45:47.980Z",
   "events": [
     {
       "id": 137500,
@@ -17,7 +17,8 @@
       "venueAddress": "新興區12之5號 中山一路",
       "summary": "一年一度的 SantaCode 又來啦，我們不交換禮物，而是把程式碼當禮物交換出去",
       "speakers": [],
-      "sessions": []
+      "sessions": [],
+      "photoAlbumUrl": ""
     },
     {
       "id": 127657,
@@ -33,6 +34,7 @@
       "summary": "這是一場沒有 AI 的活動，讓我們回到 2021 年，體驗那個沒有 AI 的時代的社群活動會聊什麼。",
       "speakers": [
         {
+          "id": 37526,
           "name": "范聖佑",
           "company": "",
           "title": "",
@@ -40,6 +42,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/1751d9b1-feab-4ad0-989c-768505c4e71b_hAA82ps.jpg"
         },
         {
+          "id": 37525,
           "name": "劉瑞元 Ray Yuan Liu",
           "company": "",
           "title": "",
@@ -47,6 +50,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/Jui%2520Yuan%2520Liu%2520-%2520Jui%2520Yuan%2520Liu%2520%2528Ray%2529_EWfiYFL.jpg"
         },
         {
+          "id": 37523,
           "name": "Mac",
           "company": "",
           "title": "",
@@ -54,6 +58,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/IMG_6199%2520-%2520Mac%2520Taylor_V00t8bF.jpeg"
         },
         {
+          "id": 37524,
           "name": "Brook",
           "company": "",
           "title": "",
@@ -61,7 +66,8 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/DSCF2602%2520-%2520Wenpei%2520Yu%2520%2528Brook%2529_klmk6Az.JPG"
         }
       ],
-      "sessions": []
+      "sessions": [],
+      "photoAlbumUrl": ""
     },
     {
       "id": 120579,
@@ -76,7 +82,8 @@
       "venueAddress": "新興區12之5號 中山一路",
       "summary": "今天是一年一度的「好的開發者社群 X 兔 CON 年會 2026」，簡稱 GDGAC 2026，我們致力於推廣最高境界的工程師禪意，無論發生什麼事，先說「好的」，然後繼續工作",
       "speakers": [],
-      "sessions": []
+      "sessions": [],
+      "photoAlbumUrl": ""
     },
     {
       "id": 109045,
@@ -92,6 +99,7 @@
       "summary": "GDG 高雄力邀「科技工作講」主持人、美商工程師主管抹布 Moboo 夜間開講！實體聚會於 Second Space 舉行，入場僅 50 元，學生憑證免費。前 15 名報到再送烏弄茶飲。亦開放免費線上收聽，歡迎一起來交流科技職涯點滴！",
       "speakers": [
         {
+          "id": 33003,
           "name": "抹布 Moboo",
           "company": "科技工作講",
           "title": "",
@@ -101,27 +109,28 @@
       ],
       "sessions": [
         {
-          "time": "7:00 PM",
+          "time": "07:00 PM",
           "title": "開場 - 戴維廷 Andy",
           "description": "",
           "dayTitle": "",
           "isIntro": false
         },
         {
-          "time": "7:10 PM",
+          "time": "07:10 PM",
           "title": "拆解高薪賽道的原理 - 抹布 Moboo",
           "description": "",
           "dayTitle": "",
           "isIntro": false
         },
         {
-          "time": "8:30 PM",
+          "time": "08:30 PM",
           "title": "Q & A",
           "description": "",
           "dayTitle": "",
           "isIntro": false
         }
-      ]
+      ],
+      "photoAlbumUrl": ""
     },
     {
       "id": 107507,
@@ -136,7 +145,8 @@
       "venueAddress": "",
       "summary": "我們將帶你解鎖工程師的資料宇宙，從「入門玩數據」一路聊到「大型金融業的資料工程」！在這個數據驅動的時代，資料不僅是資產，更是創新的燃料。對於每天打造應用程式、處理系統 Log 的工程師來說，我們離資料很近，但有時又似乎隔著一層紗。無論是想入...",
       "speakers": [],
-      "sessions": []
+      "sessions": [],
+      "photoAlbumUrl": ""
     },
     {
       "id": 100503,
@@ -152,6 +162,7 @@
       "summary": "✨ 2025 Google I/O 開發者大會雙視角直擊 ✨\n今年 8 月於上海登場的 Google I/O，匯聚全球開發者，聚焦 AI、Cloud、Android、Web 等最新趨勢！這場小聚將從「工程師 vs. 非工程師」兩種視角，帶你一次掌握技術亮點與現場觀察。",
       "speakers": [
         {
+          "id": 29401,
           "name": "Renata Kao",
           "company": "國泰金融控股股份有限公司",
           "title": "專案管理師",
@@ -159,6 +170,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/blob_t2v3SED"
         },
         {
+          "id": 10971,
           "name": "戴 維廷",
           "company": "",
           "title": "",
@@ -166,7 +178,8 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E6%25AD%25A3%25E6%2596%25B9%25E5%25BD%25A2%25E6%25BD%259B%25E6%25B0%25B4%25E8%25A1%25A3.png"
         }
       ],
-      "sessions": []
+      "sessions": [],
+      "photoAlbumUrl": ""
     },
     {
       "id": 98495,
@@ -181,7 +194,8 @@
       "venueAddress": "",
       "summary": "﹌📢 CDC 出道團 1st World Tour 高雄站 KKTIX 現正熱賣中📢﹌歐某～～畢業倒數，但 I'm not ready to go SOLO 😭找不到實習，沒體驗過職場，要怎麼知道 What I Wanna Be 🤯要具備什...",
       "speakers": [],
-      "sessions": []
+      "sessions": [],
+      "photoAlbumUrl": ""
     },
     {
       "id": 90867,
@@ -197,6 +211,7 @@
       "summary": "只給社群組織者和特定會眾參加的場次，現場教學如何製作活動贈送的客製化鍵帽",
       "speakers": [
         {
+          "id": 11029,
           "name": "戴維廷 AndyAWD",
           "company": "國泰人壽",
           "title": "襄理",
@@ -204,7 +219,8 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
         }
       ],
-      "sessions": []
+      "sessions": [],
+      "photoAlbumUrl": ""
     },
     {
       "id": 51136,
@@ -220,6 +236,7 @@
       "summary": "Flutter Forward 在 1/25 結束了，想了解 Flutter 的現況與生態變化，歡迎來參與這次的 Flutter Forward Extended",
       "speakers": [
         {
+          "id": 8515,
           "name": "志剛 房",
           "company": "GDG Taipei / Kaohsiung",
           "title": "Organizer",
@@ -229,41 +246,42 @@
       ],
       "sessions": [
         {
-          "time": "1:30 AM",
+          "time": "01:30 AM",
           "title": "開場",
           "description": "",
           "dayTitle": "開場",
           "isIntro": false
         },
         {
-          "time": "2:00 AM",
+          "time": "02:00 AM",
           "title": "Flutter Forward 回顧 - 房志剛",
           "description": "介紹本次 Flutter 3.7 更新重點與分享近期開發心得",
           "dayTitle": "開場",
           "isIntro": false
         },
         {
-          "time": "3:00 AM",
+          "time": "03:00 AM",
           "title": "休息時間",
           "description": "",
           "dayTitle": "開場",
           "isIntro": false
         },
         {
-          "time": "3:30 AM",
+          "time": "03:30 AM",
           "title": "我如何使用設計模式來構建更大的程式 - Walt Schlende",
           "description": "Walt Schlender 是一位來自美國的軟體工程師，曾在多家矽谷新創領導工程團隊。 在他的職業生涯初期，他建構了許多大型的應用程式。但隨著程式碼變得越來越複雜，應用程式變得越來越難以理解，錯誤百出，一起工作的工程團隊進度也慢得像爬行一樣。其實，大型應用程式可以不用很複雜。 工程師可以使用設計模式將大型應用程式分解成可重用、可測試的模組，讓它們變得小巧好整理。 設計良好的應用程式易於理解、易於更改、不易出錯。 Walt 將會分享如何使用設計模式在 Flutter 或任何其他語言中構建大型應用程式。",
           "dayTitle": "開場",
           "isIntro": false
         },
         {
-          "time": "4:30 AM",
+          "time": "04:30 AM",
           "title": "會後交流",
           "description": "",
           "dayTitle": "開場",
           "isIntro": false
         }
-      ]
+      ],
+      "photoAlbumUrl": ""
     }
   ]
 }

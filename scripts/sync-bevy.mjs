@@ -19,7 +19,6 @@ const DEVFEST_SIDE_EVENTS = new Set([107631, 131962]);
 
 const HTML_ENTITIES = {
   '&nbsp;': ' ',
-  '&amp;': '&',
   '&lt;': '<',
   '&gt;': '>',
   '&quot;': '"',
@@ -29,6 +28,13 @@ const HTML_ENTITIES = {
   '&mdash;': '—',
   '&hellip;': '…',
 };
+
+function safeFromCodePoint(num) {
+  if (!Number.isInteger(num) || num < 0 || num > 0x10ffff) {
+    return '';
+  }
+  return String.fromCodePoint(num);
+}
 
 /**
  * 將 HTML 片段清理為保留段落換行的純文字。
@@ -45,11 +51,13 @@ function stripHtml(raw) {
     .replace(/<li[^>]*>/gi, '• ')
     .replace(/<[^>]+>/g, '');
 
-  text = text.replace(/&#(\d+);/g, (_, dec) => String.fromCodePoint(Number(dec)));
-  text = text.replace(/&#x([0-9a-f]+);/gi, (_, hex) => String.fromCodePoint(parseInt(hex, 16)));
+  text = text.replace(/&#(\d+);/g, (_, dec) => safeFromCodePoint(Number(dec)));
+  text = text.replace(/&#x([0-9a-f]+);/gi, (_, hex) => safeFromCodePoint(parseInt(hex, 16)));
   for (const [entity, ch] of Object.entries(HTML_ENTITIES)) {
     text = text.split(entity).join(ch);
   }
+  // &amp; 放在最後解碼，避免造成二次解碼
+  text = text.split('&amp;').join('&');
 
   return text
     .replace(/\r\n/g, '\n')
@@ -93,15 +101,28 @@ function buildVenueAddress(detail) {
 
 /**
  * 從 Bevy 活動詳情萃取講者清單。
+ * TOOCON 系列只取真實講者（speakers），避免將主辦團隊（panelists / facilitators）混入；
+ * 若 speakers 為空（例如 TOOCON #4），才回退取 facilitators 第一位。
  * @param {Record<string, unknown>} detail
- * @returns {Array<Record<string, string>>}
+ * @param {boolean} isToocon
+ * @returns {Array<Record<string, string | number | null>>}
  */
-function extractSpeakers(detail) {
+function extractSpeakers(detail, isToocon) {
   const rawPeople = [];
-  for (const key of ['speakers', 'panelists', 'facilitators', 'mentors']) {
-    if (Array.isArray(detail[key]) && detail[key].length > 0) {
-      for (const person of detail[key]) {
-        rawPeople.push(person);
+  const primarySpeakers = Array.isArray(detail.speakers) ? detail.speakers : [];
+
+  if (isToocon) {
+    if (primarySpeakers.length > 0) {
+      rawPeople.push(...primarySpeakers);
+    } else if (Array.isArray(detail.facilitators) && detail.facilitators.length > 0) {
+      rawPeople.push(detail.facilitators[0]);
+    }
+  } else if (primarySpeakers.length > 0) {
+    rawPeople.push(...primarySpeakers);
+  } else {
+    for (const key of ['panelists', 'facilitators', 'mentors']) {
+      if (Array.isArray(detail[key]) && detail[key].length > 0) {
+        rawPeople.push(...detail[key]);
       }
     }
   }
@@ -122,6 +143,7 @@ function extractSpeakers(detail) {
     seen.add(dedupKey);
     const pic = person.picture && typeof person.picture === 'object' ? person.picture : {};
     result.push({
+      id: person.id !== undefined && person.id !== null ? person.id : null,
       name: fullName,
       company: String(person.company || '').trim(),
       title: String(person.title || '').trim(),
@@ -133,40 +155,131 @@ function extractSpeakers(detail) {
 }
 
 /**
- * 從 Bevy agenda 萃取議程清單。
+ * 從 Bevy 活動 description 的「講者介紹」區段解析 TOOCON 議程（補齊 #33–#48）。
+ * @param {Record<string, unknown>} detail
+ * @returns {Array<Record<string, unknown>>}
+ */
+function extractSessionsFromDescription(detail) {
+  const desc = String(detail.description || '');
+  const sectionMatch = desc.match(/<h[234][^>]*>[\s\S]*?講者介紹[\s\S]*?<\/h[234]>([\s\S]*?)(?=<h[234]\b|$)/i);
+  if (!sectionMatch) {
+    return [];
+  }
+  const uls = sectionMatch[1].match(/<ul[\s\S]*?<\/ul>/gi) || [];
+  const sessions = [];
+
+  for (const ulHtml of uls) {
+    const cleanText = stripHtml(ulHtml);
+    const lines = cleanText
+      .split('\n')
+      .map((l) => l.replace(/^[•\s]+/, '').trim())
+      .filter(Boolean);
+
+    let time = '';
+    let speakerName = '';
+    let title = '';
+    const descLines = [];
+    let mode = '';
+
+    for (const line of lines) {
+      const timeMatch = line.match(/^時間\s*[：:]\s*(.*)$/);
+      if (timeMatch) {
+        time = timeMatch[1].trim();
+        mode = '';
+        continue;
+      }
+      const speakerMatch = line.match(/^講者\s*[：:]\s*(.*)$/);
+      if (speakerMatch) {
+        speakerName = speakerMatch[1].trim();
+        mode = '';
+        continue;
+      }
+      if (/^簡介\s*[：:]/.test(line)) {
+        mode = 'bio';
+        continue;
+      }
+      const titleMatch = line.match(/^議程\s*[：:]\s*(.*)$/);
+      if (titleMatch) {
+        title = titleMatch[1].trim();
+        mode = 'title';
+        continue;
+      }
+      const descMatch = line.match(/^議程簡介\s*[：:]\s*(.*)$/);
+      if (descMatch) {
+        if (descMatch[1].trim()) {
+          descLines.push(descMatch[1].trim());
+        }
+        mode = 'desc';
+        continue;
+      }
+      if (/^(?:拍照|錄影)\s*[：:]/.test(line)) {
+        mode = '';
+        continue;
+      }
+      if (mode === 'desc') {
+        descLines.push(line);
+      } else if (mode === 'title' && !title) {
+        title = line;
+      }
+    }
+
+    if (!title && (speakerName || time)) {
+      title = speakerName ? `${speakerName} 技術分享` : '技術分享';
+    }
+    if (!title) {
+      continue;
+    }
+
+    sessions.push({
+      time,
+      title,
+      description: descLines.join('\n').trim(),
+      speakerName,
+      dayTitle: '',
+      isIntro: false,
+    });
+  }
+
+  return sessions;
+}
+
+/**
+ * 從 Bevy agenda（或 TOOCON 簡介段落備援）萃取議程清單。
  * @param {Record<string, unknown>} detail
  * @param {boolean} isToocon
  * @returns {Array<Record<string, unknown>>}
  */
 function extractSessions(detail, isToocon) {
   const agenda = detail.agenda;
-  if (!agenda || typeof agenda !== 'object' || !Array.isArray(agenda.days)) {
-    return [];
-  }
   const sessions = [];
-  for (const day of agenda.days) {
-    if (!day || !Array.isArray(day.agenda)) {
-      continue;
-    }
-    for (const item of day.agenda) {
-      if (!item || typeof item !== 'object') {
+  if (agenda && typeof agenda === 'object' && Array.isArray(agenda.days)) {
+    for (const day of agenda.days) {
+      if (!day || !Array.isArray(day.agenda)) {
         continue;
       }
-      const title = String(item.activity || '').trim();
-      if (!title) {
-        continue;
+      for (const item of day.agenda) {
+        if (!item || typeof item !== 'object') {
+          continue;
+        }
+        const title = String(item.activity || '').trim();
+        if (!title) {
+          continue;
+        }
+        const description = stripHtml(String(item.description || ''));
+        const time = String(item.time || '').trim();
+        const isIntro = isToocon && /^開場(?:\s*[-－—]|$)/.test(title);
+        sessions.push({
+          time,
+          title,
+          description,
+          dayTitle: String(day.title || '').trim(),
+          isIntro,
+        });
       }
-      const description = stripHtml(String(item.description || ''));
-      const time = String(item.time || '').trim();
-      const isIntro = isToocon && /^開場\s*-/.test(title);
-      sessions.push({
-        time,
-        title,
-        description,
-        dayTitle: String(day.title || '').trim(),
-        isIntro,
-      });
     }
+  }
+  if (isToocon && sessions.length === 0) {
+    return extractSessionsFromDescription(detail);
   }
   return sessions;
 }
@@ -197,7 +310,7 @@ function normalizeEvent(detail) {
     venueName: String(detail.venue_name || '').trim(),
     venueAddress: buildVenueAddress(detail),
     summary,
-    speakers: extractSpeakers(detail),
+    speakers: extractSpeakers(detail, isToocon),
     sessions: extractSessions(detail, isToocon),
   };
 
@@ -242,7 +355,7 @@ function classifyEvent(event) {
 }
 
 /**
- * 發出 JSON GET 請求，含簡單重試機制。
+ * 發出 JSON GET 請求，含逾時與重試機制（4xx 除 429 外不重試）。
  * @param {string} url
  * @returns {Promise<unknown>}
  */
@@ -255,17 +368,67 @@ async function fetchJson(url) {
           Accept: 'application/json',
           'User-Agent': 'gdgkh-portal-sync/1.0',
         },
+        signal: AbortSignal.timeout(15000),
       });
       if (!res.ok) {
-        throw new Error(`HTTP ${res.status} for ${url}`);
+        const httpErr = new Error(`HTTP ${res.status} for ${url}`);
+        if (res.status >= 400 && res.status < 500 && res.status !== 429) {
+          httpErr.noRetry = true;
+        }
+        throw httpErr;
       }
       return await res.json();
     } catch (err) {
       lastErr = err;
-      await new Promise((r) => setTimeout(r, 400 * attempt));
+      if (err && err.noRetry) {
+        throw err;
+      }
+      if (attempt < 3) {
+        await new Promise((r) => setTimeout(r, 400 * attempt));
+      }
     }
   }
   throw lastErr;
+}
+
+/**
+ * 依據活動陣列動態計算年份範圍標籤。
+ * @param {Array<Record<string, unknown>>} list
+ * @param {boolean} isOngoingToFuture
+ * @param {string} fallback
+ * @returns {string}
+ */
+function computeYearSpan(list, isOngoingToFuture = false, fallback = '') {
+  const years = list.map((ev) => Number(ev.year)).filter((y) => Number.isFinite(y) && y > 0);
+  if (years.length === 0) {
+    return fallback;
+  }
+  const minYear = Math.min(...years);
+  const maxYear = Math.max(...years);
+  if (isOngoingToFuture) {
+    return `${minYear} – 未來`;
+  }
+  return minYear === maxYear ? `${minYear}` : `${minYear} – ${maxYear}`;
+}
+
+async function fetchAllEventSummaries() {
+  const allResults = [];
+  let nextUrl = LIST_URL;
+  const MAX_PAGES = 50;
+  for (let page = 1; nextUrl && page <= MAX_PAGES; page += 1) {
+    const listData = await fetchJson(nextUrl);
+    const results = Array.isArray(listData && listData.results) ? listData.results : [];
+    for (const item of results) {
+      allResults.push(item);
+    }
+    const rawNext = (listData && listData.links && listData.links.next) || (listData && listData.next) || '';
+    if (rawNext && rawNext !== nextUrl) {
+      nextUrl = new URL(rawNext, LIST_URL).toString();
+    } else {
+      nextUrl = '';
+    }
+  }
+  return allResults;
 }
 
 /**
@@ -279,10 +442,32 @@ async function writeJson(relPath, data) {
   await fs.writeFile(fullPath, `${JSON.stringify(data, null, 2)}\n`, 'utf8');
 }
 
+function extractAlbumUrl(entry) {
+  if (typeof entry === 'string') {
+    return entry.trim();
+  }
+  if (entry && typeof entry === 'object' && typeof entry.url === 'string') {
+    return entry.url.trim();
+  }
+  return '';
+}
+
+async function loadSeriesAlbums(seriesKey) {
+  try {
+    const rawAlbums = await fs.readFile(path.join(ROOT, `${seriesKey}/data/albums.json`), 'utf8');
+    const parsedAlbums = JSON.parse(rawAlbums);
+    if (parsedAlbums && typeof parsedAlbums.albums === 'object' && parsedAlbums.albums !== null) {
+      return parsedAlbums.albums;
+    }
+  } catch {
+    console.warn(`未偵測到 ${seriesKey}/data/albums.json，建立空對應表。`);
+  }
+  return {};
+}
+
 async function main() {
   console.log('正在讀取 GDG Kaohsiung Bevy 活動清單...');
-  const listData = await fetchJson(LIST_URL);
-  const results = Array.isArray(listData.results) ? listData.results : [];
+  const results = await fetchAllEventSummaries();
 
   const targetSummaries = results.filter((item) => {
     const sd = String(item.start_date || '').slice(0, 10);
@@ -350,6 +535,35 @@ async function main() {
   // 依 startDate 由新到舊排序
   for (const list of Object.values(buckets)) {
     list.sort((a, b) => String(b.startDate).localeCompare(String(a.startDate)));
+  }
+
+  // 讀取並合併全六大系列 Google 相簿設定檔（保留既有連結，非 TOOCON 系列自動補齊新場次空白欄位）
+  const allSeriesKeys = ['toocon', 'build-with-ai', 'devfest', 'wtm', 'io-extended', 'special'];
+  for (const seriesKey of allSeriesKeys) {
+    const albumsMap = await loadSeriesAlbums(seriesKey);
+    let albumsUpdated = false;
+
+    for (const ev of buckets[seriesKey]) {
+      const idKey = String(ev.id);
+      let resolvedUrl = extractAlbumUrl(albumsMap[idKey]);
+      if (!resolvedUrl && seriesKey === 'toocon' && ev.issueNumber !== undefined && ev.issueNumber !== null) {
+        resolvedUrl = extractAlbumUrl(albumsMap[String(ev.issueNumber)]);
+      }
+      ev.photoAlbumUrl = resolvedUrl || '';
+
+      if (seriesKey !== 'toocon' && !Object.prototype.hasOwnProperty.call(albumsMap, idKey)) {
+        albumsMap[idKey] = {
+          dateLabel: ev.dateLabel || '',
+          title: ev.title || '',
+          url: '',
+        };
+        albumsUpdated = true;
+      }
+    }
+
+    if (seriesKey !== 'toocon' && albumsUpdated) {
+      await writeJson(`${seriesKey}/data/albums.json`, { albums: albumsMap });
+    }
   }
 
   const generatedAt = new Date().toISOString();
@@ -528,7 +742,7 @@ async function main() {
         name: 'TOOCON 天黑黑月會',
         path: 'toocon/',
         applyPath: 'toocon/apply/',
-        yearSpan: '2023 – 未來',
+        yearSpan: computeYearSpan(buckets.toocon, true, '2023 – 未來'),
         count: buckets.toocon.length,
         accent: 'blue',
         description: '大順路以南的每月夜間技術交流，開放講者投稿並即時產出宣傳圖。',
@@ -537,7 +751,7 @@ async function main() {
         id: 'build-with-ai',
         name: 'Build with AI 高雄場',
         path: 'build-with-ai/',
-        yearSpan: '2024 – 2026',
+        yearSpan: computeYearSpan(buckets['build-with-ai'], false, '2024 – 2026'),
         count: buckets['build-with-ai'].length,
         accent: 'green',
         description: '年度人工智慧開發實戰工作坊與系列講座，收錄各場講者與議程。',
@@ -546,7 +760,7 @@ async function main() {
         id: 'devfest',
         name: 'DevFest 高雄場',
         path: 'devfest/',
-        yearSpan: '2023 – 2026',
+        yearSpan: computeYearSpan(buckets.devfest, false, '2023 – 2026'),
         count: buckets.devfest.length,
         accent: 'red',
         description: '年度旗艦開發者大會，收錄 2023 至 2024 議程並直達 2025 與 2026 年會專站。',
@@ -555,7 +769,7 @@ async function main() {
         id: 'wtm',
         name: 'WTM IWD 高雄場',
         path: 'wtm/',
-        yearSpan: '2023 – 2024',
+        yearSpan: computeYearSpan(buckets.wtm, false, '2023 – 2024'),
         count: buckets.wtm.length,
         accent: 'yellow',
         archived: true,
@@ -565,7 +779,7 @@ async function main() {
         id: 'io-extended',
         name: 'I/O Extended 高雄場',
         path: 'io-extended/',
-        yearSpan: '2023 – 2026',
+        yearSpan: computeYearSpan(buckets['io-extended'], false, '2023 – 2026'),
         count: buckets['io-extended'].length,
         accent: 'blue',
         archived: true,
@@ -575,7 +789,7 @@ async function main() {
         id: 'special',
         name: '特殊活動',
         path: 'special/',
-        yearSpan: '2023 – 2026',
+        yearSpan: computeYearSpan(buckets.special, false, '2023 – 2026'),
         count: buckets.special.length,
         accent: 'green',
         description: '跨社群聯辦、雲端小聚、鍵帽工作坊與聖誕交換程式碼紀錄。',

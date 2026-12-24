@@ -1,0 +1,24 @@
+{
+  "albums": {
+    "56437": {
+      "dateLabel": "2023.11.25",
+      "title": "DevFest Kaohsiung 2023",
+      "url": ""
+    },
+    "69121": {
+      "dateLabel": "2024.11.23",
+      "title": "DevFest Kaohsiung 2024",
+      "url": ""
+    },
+    "100790": {
+      "dateLabel": "2025.11.22",
+      "title": "DevFest Kaohsiung X S. TW Communities Gathering 2025",
+      "url": ""
+    },
+    "129908": {
+      "dateLabel": "2026.11.14",
+      "title": "DevFest Kaohsiung 2026",
+      "url": ""
+    }
+  }
+}

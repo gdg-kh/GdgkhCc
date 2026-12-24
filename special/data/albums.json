@@ -1,0 +1,49 @@
+{
+  "albums": {
+    "51136": {
+      "dateLabel": "2023.02.11",
+      "title": "Flutter Forward Extended Kaohsiung",
+      "url": ""
+    },
+    "90867": {
+      "dateLabel": "2025.03.19",
+      "title": "Build with 鍵帽",
+      "url": ""
+    },
+    "98495": {
+      "dateLabel": "2025.08.18",
+      "title": "高雄 CDC 雲端小聚－CDC 出道團！職場練習生和愛豆的金融起手式",
+      "url": ""
+    },
+    "100503": {
+      "dateLabel": "2025.09.26",
+      "title": "高雄 CDC 雲端小聚 Vol.5－ 我所看見的 2025 Google I/O 開發者大會：現場直擊技術亮點",
+      "url": ""
+    },
+    "107507": {
+      "dateLabel": "2025.11.28",
+      "title": "高雄 CDC 雲端小聚－解鎖工程師的資料宇宙 DATA INSIDE OUT",
+      "url": ""
+    },
+    "109045": {
+      "dateLabel": "2025.12.15",
+      "title": "拆解高薪賽道的原理",
+      "url": ""
+    },
+    "120579": {
+      "dateLabel": "2026.04.01",
+      "title": "Good Developer Group X 兔 CON Annual Conf 2026",
+      "url": ""
+    },
+    "127657": {
+      "dateLabel": "2026.09.05",
+      "title": "Renaissance: An Artisanal Coding Meetup",
+      "url": ""
+    },
+    "137500": {
+      "dateLabel": "2026.12.25",
+      "title": "SantaCode 2026 聖誕交換程式碼",
+      "url": ""
+    }
+  }
+}

@@ -2,7 +2,7 @@
   "series": "devfest",
   "title": "DevFest 高雄場",
   "subtitle": "GDG Kaohsiung 年度旗艦技術年會，彙整 2023 至 2026 歷屆議程與專屬網站入口。",
-  "generatedAt": "2026-12-07T09:25:16.635Z",
+  "generatedAt": "2026-12-24T02:45:47.980Z",
   "events": [
     {
       "id": 129908,
@@ -18,6 +18,7 @@
       "summary": "DevFest 2026 高雄場是 GDG Kaohsiung 舉辦的軟體技術年會。我們致力邀請外地的技術大神，讓高雄的開發者不用舟車勞頓就能與頂尖講者交流；我們更希望能打造一個專屬「高雄」的技術年會，讓高雄的講者、社群、和社群友善企業有更多交流的機會！",
       "speakers": [
         {
+          "id": 39189,
           "name": "Eric ShangKuan",
           "company": "Google",
           "title": "Google 大中華區開發者生態系負責人",
@@ -25,6 +26,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/eric_shangkuan_dQLaDz5.jpg"
         },
         {
+          "id": 9919,
           "name": "Kevin Chiu",
           "company": "",
           "title": "GDG Taipei Organizer / AI GDE",
@@ -32,6 +34,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2024-11-20%252011.03.43_QpkDxA4.jpg"
         },
         {
+          "id": 27558,
           "name": "Simon Liu",
           "company": "",
           "title": "Google Cloud AI GDE",
@@ -39,6 +42,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-simon_liu_VKoC40f.png"
         },
         {
+          "id": 21218,
           "name": "Weizhong Yang (a.k.a zonble)",
           "company": "",
           "title": "Google Flutter GDE",
@@ -46,6 +50,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/53011%2520-%2520Weizhong%2520Yang_0OmUYCv.jpeg"
         },
         {
+          "id": 39187,
           "name": "史蒂夫•葉",
           "company": "精誠集團",
           "title": "技術處長",
@@ -53,6 +58,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/steve_yeh_OvLbVxQ.jpg"
         },
         {
+          "id": 39198,
           "name": "設計師勞哥",
           "company": "SOTA Design",
           "title": "Founder and Design Engineer",
@@ -60,6 +66,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/maylogger_aXuXhBv.jpg"
         },
         {
+          "id": 39199,
           "name": "王晟譯 / 饅頭",
           "company": "",
           "title": "",
@@ -67,6 +74,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/mantou_m19Wv0Y.jpg"
         },
         {
+          "id": 39203,
           "name": "曾建霖",
           "company": "高雄市立中醫醫院",
           "title": "主治醫師",
@@ -74,6 +82,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/jianlin_cnNcHmk.jpg"
         },
         {
+          "id": 39202,
           "name": "李坤峰",
           "company": "",
           "title": "",
@@ -81,6 +90,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/kunfeng_li_2eCG2Hi.jpg"
         },
         {
+          "id": 39192,
           "name": "黃士峯",
           "company": "高雄榮總",
           "title": "主治醫師",
@@ -88,6 +98,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/fredric_huang_P1Ozkvr.jpg"
         },
         {
+          "id": 39194,
           "name": "韋亞圖 Arturs Vancans",
           "company": "Second Space",
           "title": "Founder / 創辦人",
@@ -95,6 +106,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/arturs_vancans_ggFc0JR.jpg"
         },
         {
+          "id": 39200,
           "name": "劉瑞元",
           "company": "",
           "title": "",
@@ -102,6 +114,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/ray_yuan_liu_Tg1KH9q.jpg"
         },
         {
+          "id": 39195,
           "name": "吳楷鈞",
           "company": "GDGoC NSYSU",
           "title": "GDGoC NSYSU ex Organizer",
@@ -109,6 +122,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/kai_wu_KVHmkFN.jpg"
         },
         {
+          "id": 39201,
           "name": "賴志銘",
           "company": "社團法人無礙玩家生活關懷協會",
           "title": "理事長",
@@ -116,6 +130,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/chih_ming_NA7GHSK.jpg"
         },
         {
+          "id": 39191,
           "name": "徐方繹（Fngi）",
           "company": "GDG Taipei",
           "title": "AIDefendLabs Fngi",
@@ -123,6 +138,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/fngi_shiu_KcIJ8Uu.jpg"
         },
         {
+          "id": 39188,
           "name": "李冠緯",
           "company": "WordPress Taiwan Community",
           "title": "Full-stack Developer & Community Organizer",
@@ -130,6 +146,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/bruce_lee_tMZQ99F.jpg"
         },
         {
+          "id": 39196,
           "name": "Johnny Sung (宋岡諺)",
           "company": "GDG Taipei",
           "title": "DevOps/SRE",
@@ -137,137 +154,12 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/johnny_sung_dPGtAc4.jpg"
         },
         {
+          "id": 39197,
           "name": "John Lu",
           "company": "",
           "title": "Senior Machine Learning Engineer",
           "bio": "John 是一線大廠的 Senior Machine Learning Engineer，實務經驗涵蓋大型語言模型 (LLM) 與視覺語言模型 (VLM) 的訓練，以及 RAG 與 AI Agent 的建構。他喜歡拆解事物的底層邏輯，再重組成可執行的程式，應用到真實問題上。曾在 PyCon APAC 與 COSCUP 擔任講者，分享機器學習應用與 On-Device ML，講題包括「TasteGram：以 TensorFlow 與 Python 進行影像美學評分」與「Kimoji：以 On-Device LLM 打造心情日記的智慧撰稿系統」。\nhttps://gdgkh.cc/2026/share/speakers/john_lu/",
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/john_lu_OrRyNWP.jpg"
-        },
-        {
-          "name": "戴維廷 AndyAWD",
-          "company": "國泰人壽",
-          "title": "襄理",
-          "bio": "GDG 高雄組織者之一\n白天寫安卓，晚上辦活動的活動仔\n過著每個月都在找講者的生活",
-          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
-        },
-        {
-          "name": "森麟 Leigh",
-          "company": "",
-          "title": "",
-          "bio": "報到桌解說\n閱讀與編織狂熱者。\n\nhttps://gdgkh.cc/2026/share/staff/leigh/",
-          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/leigh_jcB8BcV.jpg"
-        },
-        {
-          "name": "布魯克 Brook",
-          "company": "開發者 Buffet",
-          "title": "",
-          "bio": "報到桌解說\n前端工程師，開發者 Buffet 成員，喜歡交朋友但不擅長認臉\n\nhttps://gdgkh.cc/2026/share/staff/brook/",
-          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/brook_IXRkgX1.jpg"
-        },
-        {
-          "name": "Mac",
-          "company": "開發者 Buffet",
-          "title": "",
-          "bio": "報到桌解說\nRWD - Response Wow Developer\n\nhttps://gdgkh.cc/2026/share/staff/mac/",
-          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/mac_JSAYoQg.jpg"
-        },
-        {
-          "name": "阿朱 A Ju",
-          "company": "",
-          "title": "",
-          "bio": "報到桌解說\n你好你好👋\n\nhttps://gdgkh.cc/2026/share/staff/a_ju/",
-          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/a_ju_dN8bnvJ.jpg"
-        },
-        {
-          "name": "種子 Corey",
-          "company": "",
-          "title": "System Analyst",
-          "bio": "影像紀錄者\nHello 大家安安，我是 Corey，也可以叫我種子，目前住高雄，主要做 System Analyst。以前在新創產業當了八年一條龍網站工程師，從 MIS + Programmer 一路摸到 MVC、前後端分離架構，最後變成 SA、Team Leader。現在則持續在系統分析、跨團隊協作、雲端與 GenAI 之間到處亂跑。興趣是動漫、遊戲、旅行、3C，歡迎認識聊聊～\n\nhttps://gdgkh.cc/2026/share/staff/corey/",
-          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/corey_9saEqph.jpg"
-        },
-        {
-          "name": "張哲嘉 Zhe-Jia Zhang",
-          "company": "",
-          "title": "Senior Full-Stack Engineer",
-          "bio": "影片紀錄者\n嗨，我是哲嘉，資深全端工程師。\n目前在高雄活躍於各類技術社群活動。\n經營 YouTube「ZJ 科技誌」，分享規格驅動開發、實用 AI 工具落地與技術深度訪談。\nLinkedIn: https://www.linkedin.com/in/zhejiazhang\nYouTube: https://youtube.com/@zjtech-cl6wk\n\nhttps://gdgkh.cc/2026/share/staff/zhejia_zhang/",
-          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/zhejia_zhang_wSO56z1.jpg"
-        },
-        {
-          "name": "胤瑄 Bella",
-          "company": "",
-          "title": "管線管理工程師",
-          "bio": "影片紀錄者\n軟體有 pipeline，我是管實體的 pipeline\n\nhttps://gdgkh.cc/2026/share/staff/bella/",
-          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/bella_rRZ4x5E.jpg"
-        },
-        {
-          "name": "黃立仁 Aaron Ng",
-          "company": "",
-          "title": "",
-          "bio": "專業掃描手\n從 AI 演算法開發到致力於將 AI 技術落地到真實場域問題\n\nhttps://gdgkh.cc/2026/share/staff/aaron_ng/",
-          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/aaron_ng_Iui86nF.jpg"
-        },
-        {
-          "name": "鄭詠鴻 Rix",
-          "company": "GDG on Campus NSYSU",
-          "title": "Project Team Leader",
-          "bio": "專業掃描手\n嗨~我是Rix，我是GDGoC NSYSU的成員！\n\nhttps://gdgkh.cc/2026/share/staff/rix/",
-          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/rix_KJABNft.jpg"
-        },
-        {
-          "name": "饅頭 Mant0u",
-          "company": "",
-          "title": "",
-          "bio": "視覺設計師\n曾經做了一個開源字體，也做了一個神奇的抽獎網站，現在是一個打雜的介面設計師\n\nhttps://gdgkh.cc/2026/share/staff/mantou/",
-          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/mantou_Z1OEt1H.jpg"
-        },
-        {
-          "name": "小吳 Ka-iu",
-          "company": "",
-          "title": "Backend Engineer",
-          "bio": "餐飲小天使\n低調和善的後端工程師。\n不管是寫程式還是看劇情，都會忍不住想追究背後的邏輯與假設。\n#WFH #Linux-gamer #ACG\n\nhttps://gdgkh.cc/2026/share/staff/ka_iu/",
-          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/ka_iu_63KSzIC.jpg"
-        },
-        {
-          "name": "淇翔 Aaron",
-          "company": "中華電信",
-          "title": "電信後端工程師",
-          "bio": "餐飲小天使\n假日無聊出來走走\n\nhttps://gdgkh.cc/2026/share/staff/chixiang/",
-          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/chixiang_Bp7RR18.jpg"
-        },
-        {
-          "name": "高挺哲 Ko Theng Tiat",
-          "company": "",
-          "title": "硬體工程師 PM",
-          "bio": "議程廳助手\n智慧產品的工程師 PM です！\n\nhttps://gdgkh.cc/2026/share/staff/ting_zhe/",
-          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/ting_zhe_46NpEEu.jpg"
-        },
-        {
-          "name": "文博 Ace",
-          "company": "",
-          "title": "",
-          "bio": "議程廳助手\n大家好，我是 文博！\n熱愛交流與團隊協作，平時喜歡接觸新事物。\n很高興能以志工身分參與，期待在活動現場為大家提供最好的協助！\n\nhttps://gdgkh.cc/2026/share/staff/ace/",
-          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/ace_RDGsjew.jpg"
-        },
-        {
-          "name": "莊承恩 Taick",
-          "company": "GDGoc NSYSU",
-          "title": "GDGoc NSYSU 教學",
-          "bio": "議程廳助手\n我是 Taick，是 GDGoc NSYSU 的教學\n\nhttps://gdgkh.cc/2026/share/staff/taick/",
-          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/taick_ZvikFqh.jpg"
-        },
-        {
-          "name": "陳展皝 David",
-          "company": "GDGoC NSYSU",
-          "title": "",
-          "bio": "議程廳助手\n離不開GDG的人\n\nhttps://gdgkh.cc/2026/share/staff/david_chen/",
-          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/david_chen_4nvZEyX.jpg"
-        },
-        {
-          "name": "皮蛋 Pidan",
-          "company": "超達網路科技有限公司",
-          "title": "Chief Customer Support",
-          "bio": "議程廳助手\n嗨，這裡是皮蛋。\n目前中山資工大二，同時也是 GDGoC NSYSU 的 Organizer。\n主要寫 Discord Bot，歡迎大家互相交流！\n也歡迎來我的 Blog 逛逛：https://bruh0422.xyz/\n\nhttps://gdgkh.cc/2026/share/staff/pidan/",
-          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/pidan_BwgIq3i.jpg"
         }
       ],
       "sessions": [
@@ -420,7 +312,8 @@
         "timeRange": "19:00 - 21:00",
         "venueName": "都會美饌餐廳",
         "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-devfest-kaohsiung-2026-after-buffet/"
-      }
+      },
+      "photoAlbumUrl": ""
     },
     {
       "id": 100790,
@@ -436,6 +329,7 @@
       "summary": "今年 GDG Kaohsiung 和開發者 Buffet 一起在高雄舉辦軟體社群年會，英文名稱為「DevFest Kaohsiung X S. TW Communities Gathering 2025」，中文名稱為「DevFest 高雄場 X 南臺灣技術社群大聚 2025」。",
       "speakers": [
         {
+          "id": 9919,
           "name": "Kevin Chiu",
           "company": "",
           "title": "GDG Taipei Organizer / AI GDE",
@@ -443,6 +337,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2024-11-20%252011.03.43_QpkDxA4.jpg"
         },
         {
+          "id": 27558,
           "name": "Simon Liu",
           "company": "",
           "title": "Google Cloud AI GDE",
@@ -450,6 +345,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-simon_liu_VKoC40f.png"
         },
         {
+          "id": 13019,
           "name": "劉瑞元 Ray Yuan Liu",
           "company": "Yahoo!",
           "title": "Sr. Engineer",
@@ -457,6 +353,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
         },
         {
+          "id": 22056,
           "name": "何崧宇 LeoHe",
           "company": "國泰世華銀行",
           "title": "雲端架構師",
@@ -464,6 +361,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-leo_he_UUhCSJt.png"
         },
         {
+          "id": 16043,
           "name": "Matthias Geisler",
           "company": "Thermondo",
           "title": "Senior Software Engineer",
@@ -471,6 +369,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/matthias-geisler.jpg"
         },
         {
+          "id": 22058,
           "name": "Denken Chen",
           "company": "",
           "title": "",
@@ -478,6 +377,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/IMG_1850%2520-%2520Denken%2520Chen_Am8fHgk.jpeg"
         },
         {
+          "id": 31940,
           "name": "瓦特老師 CHENG, YUNG-CHUN",
           "company": "",
           "title": "",
@@ -485,6 +385,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-yung_chun_vJJjq2J.png"
         },
         {
+          "id": 31941,
           "name": "韋亞圖 Arturs Vancans",
           "company": "Second Space",
           "title": "Founder",
@@ -492,6 +393,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-arturs_vancans_Gaodnj3.png"
         },
         {
+          "id": 31942,
           "name": "史蒂夫•葉 Steve Yeh",
           "company": "精誠集團",
           "title": "技術處長",
@@ -499,6 +401,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-steve_yeh_Bd4GxcV.png"
         },
         {
+          "id": 29582,
           "name": "黃立仁 Aaron Ng",
           "company": "",
           "title": "",
@@ -508,14 +411,14 @@
       ],
       "sessions": [
         {
-          "time": "8:30 AM",
+          "time": "08:30 AM",
           "title": "開放報到",
           "description": "",
           "dayTitle": "11/22 - 會場 1",
           "isIntro": false
         },
         {
-          "time": "9:00 AM",
+          "time": "09:00 AM",
           "title": "開幕",
           "description": "1. GDG 高雄介紹。\n2. 誠研創新介紹。\n3. 高雄市府介紹。",
           "dayTitle": "11/22 - 會場 1",
@@ -543,42 +446,42 @@
           "isIntro": false
         },
         {
-          "time": "1:30 PM",
+          "time": "01:30 PM",
           "title": "生成式 AI 賦能日常辦公與決策：案例經驗談 - 何崧宇 / LeoHe",
           "description": "「中文議程」：「生成式 AI 賦能日常辦公與決策：案例經驗談」，將深入剖析生成式 AI 在企業日常辦公、協作與決策流程中的真實應用場景。\n\n透過在金融產業實務案例，分享 AI 工具如何提升工作效率、優化團隊溝通，帶領聽眾了解從 AI 技術使用、流程整合到責任式 AI 的挑戰與解方，協助把握生成式 AI 驅動數位轉型的關鍵契機。",
           "dayTitle": "11/22 - 會場 1",
           "isIntro": false
         },
         {
-          "time": "2:30 PM",
+          "time": "02:30 PM",
           "title": "老師，我覺得 AI 生圖不是我的作品。 - 瓦特老師 / CHENG, YUNG-CHUN",
           "description": "「中文議程」：1. 一個在電腦教室教藝術的老師；了解當小智說：「皮卡丘，就是你了！」皮卡丘的心情。\n2. 對一切好奇的小學生：求學歷程中，學生從動物變植物最後變成礦物的台灣教育。\n3. 老師我覺得 AI 生出來的圖，不是我的作品。\n4. 最好的有感方式就是 - 創作。\n5. 創作來自於生活中的點滴。\n6. Gemini AI輔助生成式藝術（Generative Art）創作。\n7. PBL是AI時代教育的好方法。",
           "dayTitle": "11/22 - 會場 1",
           "isIntro": false
         },
         {
-          "time": "3:10 PM",
+          "time": "03:10 PM",
           "title": "Pizza Time & 交流時間",
           "description": "",
           "dayTitle": "11/22 - 會場 1",
           "isIntro": false
         },
         {
-          "time": "4:30 PM",
+          "time": "04:30 PM",
           "title": "當設計遇到現實世界 — 荔枝到了，但她沒笑 - 史蒂夫•葉 / Steve Yeh",
           "description": "「中文議程」：設計的理想，美得如詩句般優雅：「千里送荔枝，只為博君一笑。」\n但在真實的專案裡，荔枝送到了，卻沒人笑，甚至沒人發現它來過。\n煞費苦心打造的無障礙設計、自助服務平台、國際等級的體驗，最終的成果往往是「平順無聲」，就像氧氣一樣重要卻不被察覺。\n\n本場分享延續 WebConf 2024《人月鬼話》的觀察視角，談設計落地時的各種現實困境與心理落差，從 UI/UX 實作、無障礙體驗到科技向善的內功修煉，邀請大家一起思考：\n• 設計被看不見，是做對了，還是做錯了？\n• 當「沒抱怨」成為唯一的回饋，我們還剩下什麼驕傲？\n• 如何讓科技真正落實「善」，而非淪為漂亮的標籤？\n\n這不是一場談夢想的演講，而是一場關於「把理想送出去後，它能否真的被接受」的真實練習。",
           "dayTitle": "11/22 - 會場 1",
           "isIntro": false
         },
         {
-          "time": "5:30 PM",
+          "time": "05:30 PM",
           "title": "閉幕",
           "description": "活動總結 & GDG 高雄社群名牌卡結算贈獎",
           "dayTitle": "11/22 - 會場 1",
           "isIntro": false
         },
         {
-          "time": "7:00 PM",
+          "time": "07:00 PM",
           "title": "After Buffet",
           "description": "高雄商旅 Urban Café 都會美饌",
           "dayTitle": "11/22 - 會場 1",
@@ -592,28 +495,28 @@
           "isIntro": false
         },
         {
-          "time": "1:30 PM",
+          "time": "01:30 PM",
           "title": "XP (極限開發) 遇上 AI？ - Matthias Geisler",
           "description": "「英文議程」：「AI 革命」的一大承諾是讓工程師的生活更輕鬆。但它真的能實現這個目標嗎？\n\n另一方面，我們有主要屬於極限編程 (eXtreme Programming, XP) 範疇的技術，這些技術強調協作工作。這些實務經驗證實能夠提升軟體開發的生產力與穩定性。\n\nAI 會讓你更快還是更慢？我們真的能靠「說」來產生程式碼嗎？這是一個好的組合嗎？你能擴展你的邊界上下文（Bounded Context） 嗎？它在程式碼審查 (Code Review) 方面表現如何？文件撰寫呢？它對團隊的影響是什麼？XP 是否有助於應對複雜性？這對我們行業的未來意味著什麼？",
           "dayTitle": "11/22 - 會場 2",
           "isIntro": false
         },
         {
-          "time": "2:30 PM",
+          "time": "02:30 PM",
           "title": "Google 零知識證明：隱私向善之路 - Denken Chen",
           "description": "「中文議程」：Google 推出零知識證明技術 Longfellow，在數位身分領域引發關注，並計畫透過 Google Wallet 於歐盟展開試點。這項可用於出示官方證件、但僅揭露「是否成年」的密碼學隱私技術，背後有哪些關鍵設計與挑戰？",
           "dayTitle": "11/22 - 會場 2",
           "isIntro": false
         },
         {
-          "time": "3:30 PM",
+          "time": "03:30 PM",
           "title": "Gemini CLI 如何賦能 Android 開發者：從智能助手到應用創新 - 邱哲綸 / Kevin Chiu",
           "description": "「中文議程」：Gemini CLI（命令列介面）是一個開源的 AI 代理，它將 Gemini 的強大功能直接帶到您的終端機 (Terminal)，尤其適合習慣在命令列環境中工作的開發人員。\n\n雖然許多 Android 專屬的 AI 功能集成在 Android Studio 中的 Gemini，但 Gemini CLI 提供了底層的 AI 能力和自動化潛力，涵蓋從程式碼到 DevOps 的整個開發生命週期。",
           "dayTitle": "11/22 - 會場 2",
           "isIntro": false
         },
         {
-          "time": "4:30 PM",
+          "time": "04:30 PM",
           "title": "議程",
           "description": "「中文議程」：敬請期待",
           "dayTitle": "11/22 - 會場 2",
@@ -641,7 +544,7 @@
           "isIntro": false
         },
         {
-          "time": "4:30 PM",
+          "time": "04:30 PM",
           "title": "閉幕",
           "description": "",
           "dayTitle": "11/23 - 會場 1",
@@ -655,7 +558,7 @@
           "isIntro": false
         },
         {
-          "time": "4:30 PM",
+          "time": "04:30 PM",
           "title": "第二屆生成大賽第二場 - 邱哲綸 / Kevin Chiu",
           "description": "「Vertex AI 多媒體：用 Veo 3 和 Image 4，與您『1314』共創視覺未來」：Vertex AI 多媒體：用 Veo 3 和 Image 4，與您『1314』共創視覺未來：\n1. 什麼是 Vertex AI 上的 Imagen / Veo？\n2. 深入了解 Imagen 4：功能與實例。\n3. 探索 Veo 3 ：強大的創作力。",
           "dayTitle": "11/23 - 會場 2",
@@ -670,7 +573,8 @@
         "timeRange": "11:30 - 14:30",
         "venueName": "高雄市",
         "url": "https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-devfest-gao-xiong-chang-x-nan-tai-wan-ji-shu-she-qun-da-ju-2025-before-party/"
-      }
+      },
+      "photoAlbumUrl": ""
     },
     {
       "id": 69121,
@@ -686,6 +590,7 @@
       "summary": "DevFest 是 Google 開發者社群 (Google Developer Groups, GDG) 每年底在全球各地舉辦的年度盛會，\n今年 DevFest Kaohsiung 2024 的主題為「負責任的人工智慧（Responsible AI）」，副主題為「超越（Beyond）」。",
       "speakers": [
         {
+          "id": 3835,
           "name": "Eric ShangKuan",
           "company": "Google",
           "title": "Developer Ecosystem Regional Lead - Greater China",
@@ -693,6 +598,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/ericsk%2520-%2520Eric%2520ShangKuan.jpeg"
         },
         {
+          "id": 12769,
           "name": "Khan",
           "company": "OakMega",
           "title": "Cofounder",
@@ -700,6 +606,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/12389E7E-C4E3-4F9F-9821-6483A4432E31%2520-%2520Khan%2520L_GwZhwEt.JPG"
         },
         {
+          "id": 21218,
           "name": "Weizhong Yang (a.k.a zonble)",
           "company": "",
           "title": "Google Flutter GDE",
@@ -707,6 +614,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/53011%2520-%2520Weizhong%2520Yang_0OmUYCv.jpeg"
         },
         {
+          "id": 22057,
           "name": "hohshen 後端里長伯",
           "company": "",
           "title": "backend engineer",
@@ -714,6 +622,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/S__35029051%2520-%2520code%2520hohshen_F5A4LJU.jpg"
         },
         {
+          "id": 13881,
           "name": "陳毓慧",
           "company": "亞家管理顧問股份有限公司",
           "title": "創辦人",
@@ -721,6 +630,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E4%25BA%259E%25E5%25AE%25B6%25E7%25AE%25A1%25E9%25A1%25A7-%25E9%2599%25B3%25E6%25AF%2593%25E6%2585%25A7%2520%25E5%2589%25B5%25E8%25BE%25A6%25E4%25BA%25BA%2520-%2520legendinnomarketing_Wl1mZ5p.png"
         },
         {
+          "id": 16114,
           "name": "John Lu",
           "company": "全曜財經資訊股份有限公司",
           "title": "AI Engineer",
@@ -728,6 +638,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/f901-200o200o2-Vx2cfanCYto3Ldu5S3qyXQ.png"
         },
         {
+          "id": 21217,
           "name": "Jerry 老師",
           "company": "APMIC",
           "title": "Founder & CEO",
@@ -735,6 +646,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/Screenshot%25202024-09-27%2520at%252012.00.01%2520-%2520Jerry%2520Wu_v2H6PlR.png"
         },
         {
+          "id": 13019,
           "name": "劉瑞元 Ray Yuan Liu",
           "company": "Yahoo!",
           "title": "Sr. Engineer",
@@ -742,6 +654,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-ray_yuan_liu_xCA54XS.png"
         },
         {
+          "id": 17667,
           "name": "楊佳安 Anna Yang",
           "company": "Seidor APA Ltd 賽鐸臺灣",
           "title": "資深前端工程師",
@@ -749,6 +662,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/IMG_2905%2520-%2520Chia-An%2520Y_l0Z1aXV.jpeg"
         },
         {
+          "id": 22053,
           "name": "賴志銘",
           "company": "無礙玩家",
           "title": "無礙玩家創辦人",
@@ -756,6 +670,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/FB_IMG_1727396199559%2520-%2520Lai%2520Jimmy_j5Te7in.jpg"
         },
         {
+          "id": 22058,
           "name": "Denken Chen",
           "company": "",
           "title": "",
@@ -763,6 +678,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/IMG_1850%2520-%2520Denken%2520Chen_Am8fHgk.jpeg"
         },
         {
+          "id": 21286,
           "name": "Simon Liu",
           "company": "",
           "title": "Cloud AI GDE",
@@ -770,6 +686,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E6%259C%25AA%25E5%2591%25BD%25E5%2590%258D%25E8%25A8%25AD%25E8%25A8%2588%2520%25286%2529%2520-%2520Yu-Wei%2520Liu_oFTStQH.png"
         },
         {
+          "id": 22056,
           "name": "何崧宇 LeoHe",
           "company": "國泰世華銀行",
           "title": "雲端架構師",
@@ -777,6 +694,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/speak-leo_he_UUhCSJt.png"
         },
         {
+          "id": 9919,
           "name": "Kevin Chiu",
           "company": "",
           "title": "GDG Taipei Organizer / AI GDE",
@@ -786,35 +704,35 @@
       ],
       "sessions": [
         {
-          "time": "8:45 AM",
+          "time": "08:45 AM",
           "title": "開放排隊入場",
           "description": "",
           "dayTitle": "A1 大演講廳 - 負責任的人工智慧（Responsible AI）",
           "isIntro": false
         },
         {
-          "time": "9:00 AM",
+          "time": "09:00 AM",
           "title": "開場 - 戴維廷 ANdy",
           "description": "介紹 GDG 高雄",
           "dayTitle": "A1 大演講廳 - 負責任的人工智慧（Responsible AI）",
           "isIntro": false
         },
         {
-          "time": "9:10 AM",
+          "time": "09:10 AM",
           "title": "智高點介紹",
           "description": "",
           "dayTitle": "A1 大演講廳 - 負責任的人工智慧（Responsible AI）",
           "isIntro": false
         },
         {
-          "time": "9:20 AM",
+          "time": "09:20 AM",
           "title": "高雄市府介紹",
           "description": "",
           "dayTitle": "A1 大演講廳 - 負責任的人工智慧（Responsible AI）",
           "isIntro": false
         },
         {
-          "time": "9:30 AM",
+          "time": "09:30 AM",
           "title": "主旨演講（Keynote）與 Google 技術共同創造 - Eric",
           "description": "我們將深入探討 Google 最新的開發技術與開發者計畫，包含 Generative AI、Google Cloud、以及 GDG 或 GDE 計劃。帶您掌握 Google  生態圈的最新動態，並學習如何運用 Google  的資源與工具，提升開發效率、拓展創新應用！",
           "dayTitle": "A1 大演講廳 - 負責任的人工智慧（Responsible AI）",
@@ -835,56 +753,56 @@
           "isIntro": false
         },
         {
-          "time": "1:00 PM",
+          "time": "01:00 PM",
           "title": "使用 Flutter 打造自己的語音助理 - Weizhong Yang a.k.a zonble",
           "description": "Siri、Google Assistant、Alexa ，以及各種智慧音箱、或是車用的語音助理產品，早就已經深入我們的生活。而一直以來，這些服務或是只整合了自己的服務，或是讓其他第三方的開發者透過開發 plugin 的方式，參與語音助理的生態系。在這兩年各種新的 LLM 出現後，開發者其實也可以透過 Flutter 所提供的套件，搭配 LLM，除了開發聊天機器人之外，開發出可以執行具體工作的語音助理，並開拓出更多深入的應用。",
           "dayTitle": "A1 大演講廳 - 負責任的人工智慧（Responsible AI）",
           "isIntro": false
         },
         {
-          "time": "2:00 PM",
+          "time": "02:00 PM",
           "title": "Vector DB 與 Embedding Model 的進階應用 - hohshen 後端里長伯",
           "description": "是否知道如何實作圖搜圖呢？\n甚至是圖搜文, 文搜圖, 音搜圖......各式各樣的的型態搜尋方式！\n讓我們一起揭開向量搜索的神秘面紗, 體會向量資料庫的威力吧！\n\n在當今跨越文本、圖像甚至多模態資料的需求下，光靠傳統的資料庫已經無法滿足現代的應用需求。\n在本演講中，我們將深入探討如何運用 vector 資料庫與 embedding 模型來解決複雜的問題，特別是針對圖文搜尋等多模態應用。\n透過 google multimodal 與 PG Vector 作為範例，從基礎理論到實際操作，深入淺出地帶你了解如何建構更強大的資料檢索系統，並有效提升其應用層次。",
           "dayTitle": "A1 大演講廳 - 負責任的人工智慧（Responsible AI）",
           "isIntro": false
         },
         {
-          "time": "3:00 PM",
+          "time": "03:00 PM",
           "title": "Pizza Time",
           "description": "下午茶，吃吃喝喝",
           "dayTitle": "A1 大演講廳 - 負責任的人工智慧（Responsible AI）",
           "isIntro": false
         },
         {
-          "time": "3:30 PM",
+          "time": "03:30 PM",
           "title": "使用 Keras 深度改造 Gemma 2 - John Lu",
           "description": "Gemma 2 是 Google 開源的輕量級大型語言模型，基於與 Gemini 相同的先進技術。本次演講將介紹如何使用 Keras 3 改造 Gemma，以建造專屬領域應用。我們將探討 LoRA fine-tuning、使用 Control vectors 進行對話風格微調、平行化訓練，以及套用 Self-extend 修改模型架構以擴充 context length。本次演講將幫助開發者深入理解客製化大型語言模型（LLM）的實作流程，並展示如何簡單有效地使用 Keras 將 Gemma 改造為專業應用，同時實現負責任的人工智慧。",
           "dayTitle": "A1 大演講廳 - 負責任的人工智慧（Responsible AI）",
           "isIntro": false
         },
         {
-          "time": "4:30 PM",
+          "time": "04:30 PM",
           "title": "ShieldGemma in RGAI - Jerry 老師",
           "description": "Google present ShieldGemma, a comprehensive suite of LLM-based safety content moderation models built upon Gemma2. These models provide robust, state-of-the-art predictions of safety risks across key harm types in both user input and LLM-generated output.",
           "dayTitle": "A1 大演講廳 - 負責任的人工智慧（Responsible AI）",
           "isIntro": false
         },
         {
-          "time": "5:30 PM",
+          "time": "05:30 PM",
           "title": "閉幕 - 戴維廷 ANdy",
           "description": "",
           "dayTitle": "A1 大演講廳 - 負責任的人工智慧（Responsible AI）",
           "isIntro": false
         },
         {
-          "time": "6:00 PM",
+          "time": "06:00 PM",
           "title": "開發者 Buffet",
           "description": "需要額外報名，統計到 11/16 星期六，連結：https://lihi.cc/knhKg",
           "dayTitle": "A1 大演講廳 - 負責任的人工智慧（Responsible AI）",
           "isIntro": false
         },
         {
-          "time": "9:00 PM",
+          "time": "09:00 PM",
           "title": "活動結束",
           "description": "",
           "dayTitle": "A1 大演講廳 - 負責任的人工智慧（Responsible AI）",
@@ -905,48 +823,49 @@
           "isIntro": false
         },
         {
-          "time": "1:00 PM",
+          "time": "01:00 PM",
           "title": "打造無國界金融：利用 Google Cloud 構建安全、合規的全球金融服務生態系統 - 何崧宇（LeoHe）",
           "description": "金融上雲一直以來備受關注也窒礙難行，如何確保符合各國法規且又安全的讓服務上雲呢?\n\n如何在跨國環境中提供安全、合規且創新的金融服務，成為了行業的焦點問題。本演講將深入探討如何運用 Google Cloud Platform ，構建一個真正的全球化金融服務生態系統。\n\n作為雲端架構師，將帶領聽眾穿越全球金融架構設計的迷霧，揭示如何利用 GCP 的全球網絡和先進技術來應對跨國業務的複雜性。您將了解到如何在滿足各國嚴格的數據合規要求的同時，依然能夠提供流暢的用戶體驗。\n\n本演講不僅會探討理論，還將通過一個實際案例，展示如何將這些概念付諸實踐。了解 GCP 如何賦能金融機構慢慢實現真正的全球化運營。\n\n無論您是金融科技專業人士，還是對未來金融世界感興趣的技術愛好者，這場演講都將為您開啟一扇通往無國界金融服務的大門。加入我們，一同探索 GCP 如何重塑全球金融格局，創造一個更安全、更高效、更具創新性的金融未來。",
           "dayTitle": "B1 中會議室 - 超越（Beyond）",
           "isIntro": false
         },
         {
-          "time": "2:00 PM",
+          "time": "02:00 PM",
           "title": "Angular 前端效能最佳化案例分享 - 楊佳安（Anna Yang）",
           "description": "定位問題：前端/後端/雲端。\n當ticket不分層次，放大自己的知識。\n資源決定能做多少事。\n實戰案例分享。",
           "dayTitle": "B1 中會議室 - 超越（Beyond）",
           "isIntro": false
         },
         {
-          "time": "3:00 PM",
+          "time": "03:00 PM",
           "title": "Pizza Time",
           "description": "下午茶，吃吃喝喝",
           "dayTitle": "B1 中會議室 - 超越（Beyond）",
           "isIntro": false
         },
         {
-          "time": "3:30 PM",
+          "time": "03:30 PM",
           "title": "誰掌握你的數位身分？- Denken Chen",
           "description": "本議程將會從公開金鑰密碼學（Public-key cryptography）的既有應用出發，結合 Google 新近釋出 Android 版 Chrome 支援的 Digital Credentials API，與大家一起瞭解與思考數位身分的未來。",
           "dayTitle": "B1 中會議室 - 超越（Beyond）",
           "isIntro": false
         },
         {
-          "time": "4:30 PM",
+          "time": "04:30 PM",
           "title": "從日韓 Gemma 經驗來看台灣開源 LLM 模型機會 - SimonLiu",
           "description": "在10月初，我有幸前往東京的 Google 總部參加了Google Gemma Developer Day Tokyo，與來自Google Deepmind、日本、韓國的專家們進行了深入交流。這次活動讓我對 Google 開源 LLM 模型 Gemma 有了更全面的了解，並啟發了我對台灣在這項技術中的潛力進行思考。本次議程，我將探討台灣如何把握 Gemma 所帶來的機會，並探討實際應用的可能性，無論是在產業創新、技術開發，都有許多值得深入挖掘的方向。",
           "dayTitle": "B1 中會議室 - 超越（Beyond）",
           "isIntro": false
         },
         {
-          "time": "1:00 PM",
+          "time": "01:00 PM",
           "title": "Gemini 工作坊 - Kevin Chiu",
           "description": "用 Gemini 提升生產力，如何使用 Gemini 和 NotebookLM（2 小時，需自備筆電）",
           "dayTitle": "展示空間 - 工作坊（Workshop）",
           "isIntro": false
         }
-      ]
+      ],
+      "photoAlbumUrl": ""
     },
     {
       "id": 56437,
@@ -962,6 +881,7 @@
       "summary": "今年 DevFest 2023 高雄場的主題是「不限老友」，這意味著我們歡迎各行各業的開發者們一同參與和探索 Google 最新的技術並結交新朋友，趕快報名參加吧",
       "speakers": [
         {
+          "id": 3835,
           "name": "Eric ShangKuan",
           "company": "Google",
           "title": "Developer Ecosystem Regional Lead - Greater China",
@@ -969,6 +889,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/ericsk%2520-%2520Eric%2520ShangKuan.jpeg"
         },
         {
+          "id": 14412,
           "name": "亞瀾 Jacob",
           "company": "",
           "title": "Polylingual Development",
@@ -976,6 +897,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/Jacob%2520-%2520J%2520Bowdoin.JPG"
         },
         {
+          "id": 14484,
           "name": "Wolke Lin",
           "company": "",
           "title": "An Inspirer",
@@ -983,6 +905,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/1_I6I2rxjIClEd70sYK8wG9Q.jpg"
         },
         {
+          "id": 14772,
           "name": "邱文淇 Ivan",
           "company": "",
           "title": "",
@@ -990,6 +913,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E6%2596%25B9%25E9%25A0%25AD%25E5%259C%2596_%25E5%25B7%25A5%25E4%25BD%259C%25E5%258D%2580%25E5%259F%259F%25201_3g5F2D7.png"
         },
         {
+          "id": 14771,
           "name": "李育衡 Patrickuuuu",
           "company": "",
           "title": "",
@@ -997,6 +921,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E6%2596%25B9%25E9%25A0%25AD%25E5%259C%2596_%25E5%25B7%25A5%25E4%25BD%259C%25E5%258D%2580%25E5%259F%259F%25201.png"
         },
         {
+          "id": 14773,
           "name": "Kevin",
           "company": "",
           "title": "GDG Taipei Organizer",
@@ -1004,6 +929,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/kevin%2520-%2520KEVIN%2520CHIU.jpeg"
         },
         {
+          "id": 14774,
           "name": "Tim Lin",
           "company": "",
           "title": "Android GDE",
@@ -1011,6 +937,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/3413874%2520-%2520Tim%2520Lin.png"
         },
         {
+          "id": 14775,
           "name": "宋岡諺 (Johnny Sung)",
           "company": "",
           "title": "Full stack developer",
@@ -1018,6 +945,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E8%25AC%259B%25E8%2580%2585%25E5%25A4%25A7%25E9%25A0%25AD%25E7%2585%25A72%2520%25E6%2596%25B9%2520%25281%2529%2520-%2520Johnny%2520Sung.jpg"
         },
         {
+          "id": 14776,
           "name": "范聖佑 Shengyou Fan",
           "company": "JetBrains",
           "title": "技術傳教士(Developer Advocate)",
@@ -1025,6 +953,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/IMG_7046-crop%2520-%2520Fan%2520Shengyou.jpeg"
         },
         {
+          "id": 14777,
           "name": "EvA ChU",
           "company": "",
           "title": "",
@@ -1032,6 +961,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/EvA%2520ChU%2520wo%2520BG%2520-%2520EvA%2520ChU.jpg"
         },
         {
+          "id": 14778,
           "name": "謝亭均",
           "company": "",
           "title": "",
@@ -1039,51 +969,31 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/220010.jpg"
         },
         {
+          "id": 15480,
           "name": "Felix Lin",
           "company": "淩耀電子 (iCShop)",
           "title": "經理",
           "bio": "淩耀電子 (iCShop) 經理，韌體工程師出身，目前主要研究領域為邊緣運算與物聯網。\n閒暇興趣是帶女鵝走訪全台灣親子景點。",
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/felix%25282%2529%2520-%2520Felix%2520Lin.jpg"
-        },
-        {
-          "name": "姚 佳凱",
-          "company": "GDG on Campus NKUST",
-          "title": "Organizer",
-          "bio": "大家好，我叫Kalvin也以叫我ㄐㄎ，是一名大學生就讀資訊管理系。我喜歡學習新技術和網絡技能。我以後想離開台灣。我想去其他國家工作，與各種各樣的人交談，更多地了解這個世界😸。🏫 | 𝙉𝙆𝙐𝙎𝙏𝙀𝙀𝘾𝙎 𝙏𝙤𝙄 𝙈🧑🏻‍💻| 𝙉𝙆𝙐𝙎𝙏 𝙂𝘿𝙎𝘾 𝙇𝙚𝙖𝙙 23~24",
-          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/IMG_0069_qqpHfHQ.jpeg"
-        },
-        {
-          "name": "林 暐捷",
-          "company": "GDG on Campus NKUST",
-          "title": "Organizer",
-          "bio": "NKUST GDSC Core Team 課程組長",
-          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/S__7020547.jpg"
-        },
-        {
-          "name": "Yi Jyun Pan",
-          "company": "",
-          "title": "",
-          "bio": "",
-          "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/S__7020549.jpg"
         }
       ],
       "sessions": [
         {
-          "time": "8:00 AM",
+          "time": "08:00 AM",
           "title": "開始入場",
           "description": "",
           "dayTitle": "展覽空間 R1",
           "isIntro": false
         },
         {
-          "time": "9:00 AM",
+          "time": "09:00 AM",
           "title": "開場",
           "description": "",
           "dayTitle": "展覽空間 R1",
           "isIntro": false
         },
         {
-          "time": "9:30 AM",
+          "time": "09:30 AM",
           "title": "［社群］介紹 Google for Developers programs and DevFest - Eric ShangKuan",
           "description": "Google developer technologies landscape overview",
           "dayTitle": "展覽空間 R1",
@@ -1111,63 +1021,63 @@
           "isIntro": false
         },
         {
-          "time": "1:30 PM",
+          "time": "01:30 PM",
           "title": "［Android］Advance Bundle - Tim Lin",
           "description": "Bundle 是 Android 開發的一個非常基礎的元件之一，多年來也一直沒有太大的變動，但在 Kotlin 的加持下，我們可以給他賦予它一個怎樣的全新面貌呢？",
           "dayTitle": "展覽空間 R1",
           "isIntro": false
         },
         {
-          "time": "2:30 PM",
+          "time": "02:30 PM",
           "title": "［K8S］如何透過 Sentry monitor error 自動 gitlab CI/CD 部署至 K8S - 邱文淇 & 李育衡",
           "description": "使用 Sentry Monitor 監測 API ，並以 Gitlab-Runner 重新佈署。\n- 介紹 Sentry Monitor\n- 如何部署 Sentry\n- 介紹 Gitlab-Runner\n- API監測及Alert\n- Webhook 與 Gitlab-Runner",
           "dayTitle": "展覽空間 R1",
           "isIntro": false
         },
         {
-          "time": "3:30 PM",
+          "time": "03:30 PM",
           "title": "［Kotlin］以 Compose 及 Kotlin Multiplatform 打造多平台應用程式 - 范聖佑",
           "description": "透過 JetBrains 及 Google 兩邊團隊的努力，Compose 已經成為跨平台 UI 的成熟解決方案。\n現在，在 Android、iOS、Desktop 及 Web 等平台上都可以使用 Compose 實作 UI 介面。\n再加上 Kotlin Multiplatform 跨平台開發的能力，kotlinx 官方跨平台套件庫的加持，在多個平台共享業務邏輯變得更加容易。\n兩者雙箭合一，能最大化共享 UI 及業務邏輯。\n在這場分享中，將從業務邏輯的共用開始，一路從 Server-Side、兩個 Mobile 平台到 Desktop，示範如何透過 Kotlin Multiplatform 和 Compose Multiplatform 的綜合應用，在多個平台上建立統一的前端和後端應用。\n\n聽完這場分享後，將能更深入地了解 Kotlin Multiplatform 生態系，並學習在多平台上共享前後端程式碼的開發流程與技術細節。",
           "dayTitle": "展覽空間 R1",
           "isIntro": false
         },
         {
-          "time": "4:30 PM",
+          "time": "04:30 PM",
           "title": "閉幕",
           "description": "結束大合照",
           "dayTitle": "展覽空間 R1",
           "isIntro": false
         },
         {
-          "time": "5:00 PM",
+          "time": "05:00 PM",
           "title": "整理場地",
           "description": "",
           "dayTitle": "展覽空間 R1",
           "isIntro": false
         },
         {
-          "time": "5:45 PM",
+          "time": "05:45 PM",
           "title": "DevFest X 開發者 Buffet",
           "description": "活動報到",
           "dayTitle": "展覽空間 R1",
           "isIntro": false
         },
         {
-          "time": "6:00 PM",
+          "time": "06:00 PM",
           "title": "DevFest X 開發者 Buffet",
           "description": "活動開場",
           "dayTitle": "展覽空間 R1",
           "isIntro": false
         },
         {
-          "time": "6:15 PM",
+          "time": "06:15 PM",
           "title": "DevFest X 開發者 Buffet",
           "description": "會眾取餐 & 開始吃東西聊天",
           "dayTitle": "展覽空間 R1",
           "isIntro": false
         },
         {
-          "time": "9:00 PM",
+          "time": "09:00 PM",
           "title": "DevFest X 開發者 Buffet",
           "description": "活動結束，明年 DevFest 2024 高雄場見！",
           "dayTitle": "展覽空間 R1",
@@ -1195,27 +1105,28 @@
           "isIntro": false
         },
         {
-          "time": "1:30 PM",
+          "time": "01:30 PM",
           "title": "［Flutter］Flutter Provider 看似簡單卻又不簡單的狀態管理工具 - 宋岡諺 Johnny Sung",
           "description": "當 App 開發到一定的規模時，就需要一個狀態管理框架與工具，\n用 Provider 有什麼好處？要解決什麼問題？\n用 Provider 可以大大減少冗餘的程式碼和複雜性？\n用 Bloc 狀態管理還是可以一統 Flutter 的天下嗎？\n在這場演講告訴您",
           "dayTitle": "放映室R2",
           "isIntro": false
         },
         {
-          "time": "2:30 PM",
+          "time": "02:30 PM",
           "title": "［Android］用 Kotlin 寫出定位日記 - 謝亭均",
           "description": "隨著 Google 許多的技術發展讓我們有許多便利性的工具出現，例如 Google Map、Kotlin 等等之類的技術\n現在讓我們來看看可以實際應用在現實的小小範例吧。\n使用 Kotlin 串接 Google Map 以及手機的 GPS 來撰寫出一款可以隨定位您與朋友或者家人位置的，讓你出門在外家人放心朋友放心安全無慮，家人和朋友隨時可以知道您的位置在哪裡。",
           "dayTitle": "放映室R2",
           "isIntro": false
         },
         {
-          "time": "3:30 PM",
+          "time": "03:30 PM",
           "title": "［AI］如何使用 MakerSuite & PaLM API 搭配 Cloud Function 建置 Generative AI 聊天機器人 (LINE Bot) 和 Bard 協作程式碼，並使用 IDX 開發 - Wolke Lin",
           "description": "比較 Vertex AI 的 Generation Studio 裡的 Language Model 與 Vertex AI Search & Conversation (前身 App Builder) 連動 Dialogflow CX 及 PaLM API 和 C 牌 API",
           "dayTitle": "放映室R2",
           "isIntro": false
         }
-      ]
+      ],
+      "photoAlbumUrl": ""
     }
   ]
 }

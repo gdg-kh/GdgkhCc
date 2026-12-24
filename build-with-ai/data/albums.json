@@ -1,0 +1,84 @@
+{
+  "albums": {
+    "63914": {
+      "dateLabel": "2024.05.25",
+      "title": "Build with AI Kaohsiung 2024 - 五月實戰",
+      "url": ""
+    },
+    "64285": {
+      "dateLabel": "2024.03.24",
+      "title": "Build with AI Kaohsiung 2024 - 三月實戰",
+      "url": ""
+    },
+    "64286": {
+      "dateLabel": "2024.04.09",
+      "title": "Build with AI Kaohsiung 2024 - 四月教學",
+      "url": ""
+    },
+    "64479": {
+      "dateLabel": "2024.06.22",
+      "title": "Build with AI Kaohsiung 2024 - 六月分享",
+      "url": ""
+    },
+    "82342": {
+      "dateLabel": "2025.03.08",
+      "title": "Build with AI Kaohsiung 2025 - March comes in like a workshop",
+      "url": ""
+    },
+    "82667": {
+      "dateLabel": "2025.04.20",
+      "title": "Build with AI Kaohsiung 2025 - Your Workshop in April",
+      "url": ""
+    },
+    "82862": {
+      "dateLabel": "2025.05.17",
+      "title": "Build with AI Kaohsiung 2025 - May First Workshop",
+      "url": ""
+    },
+    "89275": {
+      "dateLabel": "2025.06.21",
+      "title": "Build with AI Kaohsiung 2025 - Jump into June Workshop",
+      "url": ""
+    },
+    "89871": {
+      "dateLabel": "2025.05.24",
+      "title": "Build with AI Kaohsiung 2025 - MAY Life Workshop",
+      "url": ""
+    },
+    "90134": {
+      "dateLabel": "2025.04.13",
+      "title": "Build with AI Kaohsiung 2025 - April and the Extraordinary Workshop",
+      "url": ""
+    },
+    "117111": {
+      "dateLabel": "2026.03.25",
+      "title": "Build with AI Kaohsiung 2026：Setup the Base, Plan the Case",
+      "url": ""
+    },
+    "117115": {
+      "dateLabel": "2026.04.15",
+      "title": "Build with AI Kaohsiung 2026：Hook the Flow, Fix the Show",
+      "url": ""
+    },
+    "117116": {
+      "dateLabel": "2026.05.13",
+      "title": "Build with AI Kaohsiung 2026：Skill the Test, Commit the Best",
+      "url": ""
+    },
+    "117873": {
+      "dateLabel": "2026.03.21",
+      "title": "Build with AI Kaohsiung 2026 - 極致懶人學 — 從 Vibe SQL 到 AI 代理的生存策略",
+      "url": ""
+    },
+    "119361": {
+      "dateLabel": "2026.04.24",
+      "title": "Build with AI Kaohsiung 2026 - 解構 AI 代理與穩定性工程的實戰進化論",
+      "url": ""
+    },
+    "126649": {
+      "dateLabel": "2026.07.19",
+      "title": "Build with AI Kaohsiung 2026：I/O Extended",
+      "url": ""
+    }
+  }
+}

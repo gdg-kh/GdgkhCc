@@ -4,7 +4,7 @@
   "subtitle": "本系列於 2023 至 2024 年舉辦，典藏 Women Techmakers International Women’s Day 高雄場講者與議程紀錄。",
   "archived": true,
   "yearRange": "2023–2024",
-  "generatedAt": "2026-12-07T09:25:16.635Z",
+  "generatedAt": "2026-12-24T02:45:47.980Z",
   "events": [
     {
       "id": 63444,
@@ -20,6 +20,7 @@
       "summary": "今年 GDG 高雄串起三月婦女節和五月母親節，將在四月舉辦 WTM IWD 2024 高雄場，響應女性在科技領域與專業知識的傑出貢獻與成就，不分男女，歡迎大家參加。",
       "speakers": [
         {
+          "id": 17664,
           "name": "Jennie Chang",
           "company": "國泰世華銀行",
           "title": "產品經理",
@@ -27,6 +28,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/Photo%2520-%2520Jennie%2520Chang.jpg"
         },
         {
+          "id": 17665,
           "name": "Hope Tsai",
           "company": "國泰世華銀行",
           "title": "產品經理",
@@ -34,6 +36,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/S__80576519%2520-%2520Frances%2520Chen.jpg"
         },
         {
+          "id": 17763,
           "name": "Frances Chen",
           "company": "國泰金控",
           "title": "專案管理師",
@@ -41,6 +44,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/S__134242327.jpg"
         },
         {
+          "id": 17666,
           "name": "莊凱卉",
           "company": "",
           "title": "高師大 GDSC",
@@ -48,6 +52,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/PXL_20210528_120314508%2520-%2520Kai-Hui%2520Chuang.jpg"
         },
         {
+          "id": 17667,
           "name": "楊佳安 Anna Yang",
           "company": "Seidor APA Ltd 賽鐸臺灣",
           "title": "資深前端工程師",
@@ -57,7 +62,7 @@
       ],
       "sessions": [
         {
-          "time": "1:00 PM",
+          "time": "01:00 PM",
           "title": "開始報名",
           "description": "",
           "dayTitle": "",
@@ -71,41 +76,42 @@
           "isIntro": false
         },
         {
-          "time": "1:00 PM",
+          "time": "01:00 PM",
           "title": "PM的心裡小劇場 - Jennie Chang",
           "description": "跨足不同產業並透過各階段習得管理方法協助溝通與管理不同團隊之過去心路歷程與未來期望。",
           "dayTitle": "",
           "isIntro": false
         },
         {
-          "time": "2:00 PM",
+          "time": "02:00 PM",
           "title": "在北漂與阿飄之間選擇了南漂 - Hope Tsai & Frances Chen",
           "description": "兩位來自高雄的女子，過去都曾北漂多年。在台北，她們經歷了職場的競爭、生活的壓力，也逐漸迷失了方向。後來，她們選擇逆風飛翔，回到家鄉高雄，重新找回自己的生活步調。  在這次的演講中，兩位講師將分享她們的北漂與南漂經驗，談談為什麼她們選擇離開台北，以及回到高雄後的收穫。她們也將提供建議給正在北漂的你，幫助你找到適合自己的道路。",
           "dayTitle": "",
           "isIntro": false
         },
         {
-          "time": "3:00 PM",
+          "time": "03:00 PM",
           "title": "當勇氣成為轉捩點 - 莊凱卉",
           "description": "以講者個人經驗為出發點，引導大家思考在自己的人生旅途中，有多少時刻是因為當時的勇氣，塑造了現在的自己。講者希望能夠激發大家內心勇氣的種子，讓勇氣影響未來。",
           "dayTitle": "",
           "isIntro": false
         },
         {
-          "time": "4:00 PM",
+          "time": "04:00 PM",
           "title": "推動女性友善工作團隊 - 楊佳安",
           "description": "從自己歷經不同團隊、不同角色的位置出發，聊聊什麼樣子的工作環境對女性更友善。我們也可以用柔性的方式，打造讓女性放鬆的工作團隊！",
           "dayTitle": "",
           "isIntro": false
         },
         {
-          "time": "5:00 PM",
+          "time": "05:00 PM",
           "title": "結束",
           "description": "",
           "dayTitle": "",
           "isIntro": false
         }
-      ]
+      ],
+      "photoAlbumUrl": ""
     },
     {
       "id": 53953,
@@ -121,6 +127,7 @@
       "summary": "今年 GDG 高雄串起三月婦女節和五月母親節，將在四月舉辦 WTM IWD 2023 高雄場，響應女性在科技領域與專業知識的傑出貢獻與成就。",
       "speakers": [
         {
+          "id": 12585,
           "name": "Ora Chang",
           "company": "",
           "title": "",
@@ -128,6 +135,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/Ora%2520Chang.jpeg"
         },
         {
+          "id": 12586,
           "name": "Akane Lee",
           "company": "",
           "title": "",
@@ -135,6 +143,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/Akane%2520Lee.jpg"
         },
         {
+          "id": 12629,
           "name": "江佳佳",
           "company": "台中敏捷社群 Agile.Taichung",
           "title": "現任組織者",
@@ -142,6 +151,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/%25E6%25B1%259F%25E4%25BD%25B3%25E4%25BD%25B3.jpeg"
         },
         {
+          "id": 12687,
           "name": "陳怡君 Gobby Chen",
           "company": "",
           "title": "",
@@ -172,48 +182,49 @@
           "isIntro": false
         },
         {
-          "time": "1:00 PM",
+          "time": "01:00 PM",
           "title": "遠距工作中的團隊溝通與時間管理 - Ora Chang",
           "description": "在遠距工作中如何有效地進行團隊溝通，並探討高效的時間管理，讓工作和生活之間取得平衡，以提高遠程團隊的生產力與合作效率。",
           "dayTitle": "",
           "isIntro": false
         },
         {
-          "time": "2:10 PM",
+          "time": "02:10 PM",
           "title": "夫妻檔的專業協作秘訣：設計思考在家庭與職場的應用 - Akane Lee",
           "description": "當設計師嫁給工程師，從職場合作專案到日常生活的爭執。 「創意」和「合理」如何取得平衡？ 設計師該怎麼「講道理」來說服工程師？ 從「我」的需求出發，為各種議題尋求創新解決方案，並創造更多的可能性-對！這就是設計思考！",
           "dayTitle": "",
           "isIntro": false
         },
         {
-          "time": "3:20 PM",
+          "time": "03:20 PM",
           "title": "介紹高雄軟體社群",
           "description": "",
           "dayTitle": "",
           "isIntro": false
         },
         {
-          "time": "4:00 PM",
+          "time": "04:00 PM",
           "title": "關於社群變成我生活一部份的那件事 - 江佳佳 & 陳怡君 Gobby Chen",
           "description": "兩個入坑社群志工多年的女子，用自身的經驗告訴你，關於不小心讓社群變成我生活一部份的那件事，經歷各種心酸血淚，活成現在的樣子。 如果你剛好也是社群中人，歡迎來抱團取暖。",
           "dayTitle": "",
           "isIntro": false
         },
         {
-          "time": "5:00 PM",
+          "time": "05:00 PM",
           "title": "大合照",
           "description": "",
           "dayTitle": "",
           "isIntro": false
         },
         {
-          "time": "5:10 PM",
+          "time": "05:10 PM",
           "title": "場佈收東西",
           "description": "下次活動再見",
           "dayTitle": "",
           "isIntro": false
         }
-      ]
+      ],
+      "photoAlbumUrl": ""
     }
   ]
 }

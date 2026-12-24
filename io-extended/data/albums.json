@@ -1,0 +1,29 @@
+{
+  "albums": {
+    "55999": {
+      "dateLabel": "2023.07.01",
+      "title": "Google I/O Extended Kaohsiung 2023",
+      "url": ""
+    },
+    "62398": {
+      "dateLabel": "2024.05.18",
+      "title": "Google I/O Extended Kaohsiung 2024",
+      "url": ""
+    },
+    "95492": {
+      "dateLabel": "2025.05.21",
+      "title": "I/O Watching Party Kaohsiung 2025",
+      "url": ""
+    },
+    "95611": {
+      "dateLabel": "2025.07.20",
+      "title": "Google I/O Extended Kaohsiung 2025",
+      "url": ""
+    },
+    "126649": {
+      "dateLabel": "2026.07.19",
+      "title": "Build with AI Kaohsiung 2026：I/O Extended",
+      "url": ""
+    }
+  }
+}

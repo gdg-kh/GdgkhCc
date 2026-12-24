@@ -4,7 +4,7 @@
   "subtitle": "本系列於 2023 至 2026 年舉辦，典藏 Google I/O 年度技術延伸場與開發者交流紀錄。",
   "archived": true,
   "yearRange": "2023–2026",
-  "generatedAt": "2026-12-07T09:25:16.635Z",
+  "generatedAt": "2026-12-24T02:45:47.980Z",
   "events": [
     {
       "id": 126649,
@@ -20,6 +20,7 @@
       "summary": "來看今年的 Google I/O 懶人包，還有簡單的 Antigravity CLI 入門工作坊教學",
       "speakers": [
         {
+          "id": 11029,
           "name": "戴維廷 AndyAWD",
           "company": "國泰人壽",
           "title": "襄理",
@@ -27,7 +28,8 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
         }
       ],
-      "sessions": []
+      "sessions": [],
+      "photoAlbumUrl": ""
     },
     {
       "id": 95611,
@@ -43,6 +45,7 @@
       "summary": "一年一度的 Google I/O 大會再度登場，今年又有哪些令人矚目的新技術亮相呢？",
       "speakers": [
         {
+          "id": 29401,
           "name": "Renata Kao",
           "company": "國泰金融控股股份有限公司",
           "title": "專案管理師",
@@ -50,6 +53,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/blob_t2v3SED"
         },
         {
+          "id": 11029,
           "name": "戴維廷 AndyAWD",
           "company": "國泰人壽",
           "title": "襄理",
@@ -57,6 +61,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
         },
         {
+          "id": 13019,
           "name": "劉瑞元 Ray Yuan Liu",
           "company": "Yahoo!",
           "title": "Sr. Engineer",
@@ -66,48 +71,49 @@
       ],
       "sessions": [
         {
-          "time": "1:00 PM",
+          "time": "01:00 PM",
           "title": "開場",
           "description": "",
           "dayTitle": "",
           "isIntro": false
         },
         {
-          "time": "1:15 PM",
+          "time": "01:15 PM",
           "title": "Google Keynote 懶人包 - Renata",
           "description": "13:15 ~ 14:00",
           "dayTitle": "",
           "isIntro": false
         },
         {
-          "time": "2:00 PM",
+          "time": "02:00 PM",
           "title": "Pizza Time & 交流時間",
           "description": "14:00 ~ 14:30",
           "dayTitle": "",
           "isIntro": false
         },
         {
-          "time": "2:30 PM",
+          "time": "02:30 PM",
           "title": "The future is now, with Compose and AI on Android XR 懶人包 - Ray Yuan Liu (劉瑞元)",
           "description": "14:30 ~ 14:50",
           "dayTitle": "",
           "isIntro": false
         },
         {
-          "time": "3:00 PM",
+          "time": "03:00 PM",
           "title": "第一屆 Vertex AI Imagen 生圖大賽 - 戴維廷 Andy",
           "description": "15:00 ~ 16:00",
           "dayTitle": "",
           "isIntro": false
         },
         {
-          "time": "4:00 PM",
+          "time": "04:00 PM",
           "title": "活動結束",
           "description": "",
           "dayTitle": "",
           "isIntro": false
         }
-      ]
+      ],
+      "photoAlbumUrl": ""
     },
     {
       "id": 95492,
@@ -138,20 +144,21 @@
           "isIntro": false
         },
         {
-          "time": "1:00 AM",
+          "time": "01:00 AM",
           "title": "Google I/O Keynote 直播開始",
           "description": "大約兩小時，想回家睡覺可以先離開。\nhttps://io.google/2025/",
           "dayTitle": "二樓",
           "isIntro": false
         },
         {
-          "time": "3:00 AM",
+          "time": "03:00 AM",
           "title": "活動結束",
           "description": "回家時路上小心",
           "dayTitle": "二樓",
           "isIntro": false
         }
-      ]
+      ],
+      "photoAlbumUrl": ""
     },
     {
       "id": 62398,
@@ -167,6 +174,7 @@
       "summary": "一年一度的 Google I/O 又到來了，今年又帶來了什麼新的技術呢",
       "speakers": [
         {
+          "id": 11317,
           "name": "蔡秀吉 Tsai, Hsiu-Chi",
           "company": "",
           "title": "",
@@ -176,55 +184,56 @@
       ],
       "sessions": [
         {
-          "time": "1:00 PM",
+          "time": "01:00 PM",
           "title": "報到",
           "description": "",
           "dayTitle": "",
           "isIntro": false
         },
         {
-          "time": "1:20 PM",
+          "time": "01:20 PM",
           "title": "開場",
           "description": "",
           "dayTitle": "",
           "isIntro": false
         },
         {
-          "time": "1:30 PM",
+          "time": "01:30 PM",
           "title": "以Google生態系建構＜診所通APP＞打造智慧就醫新體驗 - 高谷科技-劉信政執行長、陳維菁技術長",
           "description": "",
           "dayTitle": "",
           "isIntro": false
         },
         {
-          "time": "1:50 PM",
+          "time": "01:50 PM",
           "title": "Google I/O 2024 精華 - 77",
           "description": "",
           "dayTitle": "",
           "isIntro": false
         },
         {
-          "time": "2:20 PM",
+          "time": "02:20 PM",
           "title": "休息",
           "description": "",
           "dayTitle": "",
           "isIntro": false
         },
         {
-          "time": "2:30 PM",
+          "time": "02:30 PM",
           "title": "Discovering AI Innovations on Google Distributed Cloud - 蔡秀吉",
           "description": "近年來，各產業積極導入AI技術，期望藉由AI來賦能實現數位轉型。那麼，在實際部署AI應用時，需要注意什麼樣的限制和需求呢？\n為了解決這些挑戰，Google 推出了一套稱為 Google Distributed Cloud（GDC）的解決方案組合。本次演講將深入剖析 Google Distributed Cloud 的核心組件以及新增的軟/硬體設備，探索其如何協助企業，讓AI應用發揮最大功能。\n此外，我們也會聚焦於 Google Cloud Next '24 及 Google I/O 2024 大會上介紹的最新進展，看看Google Distributed Cloud 整合了大會中的哪些新技術來實現 AI/ML 創新用例，本議程最後將提及 GDC 的未來展望。",
           "dayTitle": "",
           "isIntro": false
         },
         {
-          "time": "2:50 PM",
+          "time": "02:50 PM",
           "title": "交流",
           "description": "",
           "dayTitle": "",
           "isIntro": false
         }
-      ]
+      ],
+      "photoAlbumUrl": ""
     },
     {
       "id": 55999,
@@ -240,6 +249,7 @@
       "summary": "2023 年 Google I/O 大會圓滿結束，又有什麼新技術要追呢？讓我們用輕鬆愉快的下午一起聊聊吧！",
       "speakers": [
         {
+          "id": 11029,
           "name": "戴維廷 AndyAWD",
           "company": "國泰人壽",
           "title": "襄理",
@@ -247,6 +257,7 @@
           "avatar": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2,f_auto,g_face,h_400,q_auto:good,w_400/v1/gcs/platform-data-goog/events/2Z8A4699%2520%25281%2529_43t0vNB.JPG"
         },
         {
+          "id": 12629,
           "name": "江佳佳",
           "company": "台中敏捷社群 Agile.Taichung",
           "title": "現任組織者",
@@ -263,27 +274,28 @@
           "isIntro": false
         },
         {
-          "time": "1:00 PM",
+          "time": "01:00 PM",
           "title": "第一場 - Andy",
           "description": "Google Keynote 懶人包",
           "dayTitle": "",
           "isIntro": false
         },
         {
-          "time": "2:00 PM",
+          "time": "02:00 PM",
           "title": "第二場 - 江佳佳",
           "description": "Developer Keynote 懶人包",
           "dayTitle": "",
           "isIntro": false
         },
         {
-          "time": "3:00 PM",
+          "time": "03:00 PM",
           "title": "會後交流",
           "description": "",
           "dayTitle": "",
           "isIntro": false
         }
-      ]
+      ],
+      "photoAlbumUrl": ""
     }
   ]
 }
