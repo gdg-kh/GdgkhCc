@@ -53,8 +53,8 @@ jobs:
       - name: 執行靜態頁面與 OG 圖生成
         run: npm run generate:2026
 
-      - name: 清理建置依賴（避免將 node_modules 打包進部署成品）
-        run: rm -rf node_modules 2026/.generate-cache.json
+      - name: 清理建置依賴與非公開原始參考檔（避免打包進部署成品）
+        run: rm -rf node_modules 2026/.generate-cache.json 2026/doc/gdg_free_ticket_verifier TOOCON參考資料 toocon/gas scripts
 
       - name: 設定 GitHub Pages 環境
         uses: actions/configure-pages@v5
