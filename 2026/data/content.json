@@ -332,7 +332,7 @@
         "links": [
           {
             "platform": "website",
-            "url": "code_of_conduct/",
+            "url": "../code_of_conduct/",
             "label": {
               "zh-Hant": "行為準則",
               "en": "Code of Conduct",

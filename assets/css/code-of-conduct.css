@@ -1,0 +1,146 @@
+/* GDG Kaohsiung 頂層行為準則頁面樣式 */
+
+.gdg-coc-langs {
+  display: inline-flex;
+  flex-wrap: wrap;
+  border: 2px solid var(--gdg-ink);
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--gdg-surface);
+  box-shadow: var(--gdg-shadow-sm);
+}
+
+.gdg-coc-lang-btn {
+  appearance: none;
+  border: none;
+  border-right: 2px solid var(--gdg-ink);
+  background: transparent;
+  color: var(--gdg-ink);
+  padding: 10px 18px;
+  font-family: var(--gdg-font-sans);
+  font-size: var(--gdg-fs-sm);
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color var(--gdg-ease);
+}
+
+.gdg-coc-lang-btn:last-child {
+  border-right: none;
+}
+
+.gdg-coc-lang-btn:hover {
+  background: var(--gdg-blue-pastel);
+}
+
+.gdg-coc-lang-btn[aria-pressed='true'] {
+  background: var(--gdg-ink);
+  color: var(--gdg-paper);
+}
+
+.gdg-coc-main {
+  padding: 40px 0 72px;
+  flex: 1 0 auto;
+}
+
+.gdg-coc-shell {
+  max-width: 880px;
+}
+
+.gdg-coc-card {
+  background: var(--gdg-surface);
+  border: 2px solid var(--gdg-ink);
+  border-radius: 12px;
+  box-shadow: var(--gdg-shadow);
+  padding: 32px 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.gdg-coc-intro {
+  font-size: var(--gdg-fs-body);
+  font-weight: 700;
+  line-height: 1.75;
+  padding-bottom: 16px;
+  border-bottom: 2px solid var(--gdg-ink);
+}
+
+.gdg-coc-heading {
+  color: var(--gdg-red);
+  font-size: var(--gdg-fs-heading);
+  margin-top: 8px;
+  line-height: 1.3;
+}
+
+.gdg-coc-card p {
+  line-height: 1.78;
+}
+
+.gdg-coc-ol,
+.gdg-coc-ul {
+  padding-left: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  line-height: 1.78;
+}
+
+.gdg-coc-contact {
+  padding: 20px 24px;
+  background: var(--gdg-red-pastel);
+  border: 2px solid var(--gdg-ink);
+  border-left: 8px solid var(--gdg-red);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.gdg-coc-contact-title {
+  font-weight: 700;
+}
+
+.gdg-coc-disclaimer {
+  margin-top: 28px;
+  padding: 20px 24px;
+  background: var(--gdg-surface);
+  border: 2px solid var(--gdg-ink);
+  border-radius: 12px;
+  box-shadow: var(--gdg-shadow-sm);
+  font-size: var(--gdg-fs-sm);
+  line-height: 1.75;
+}
+
+.gdg-coc-disclaimer h2 {
+  font-size: var(--gdg-fs-body);
+  margin-bottom: 8px;
+}
+
+.gdg-coc-disclaimer p {
+  font-size: var(--gdg-fs-sm);
+  color: var(--gdg-muted);
+}
+
+.gdg-coc-ext-link {
+  color: var(--gdg-blue);
+  font-weight: 700;
+  text-decoration: underline;
+  word-break: break-all;
+}
+
+.gdg-coc-ext-link:hover {
+  color: var(--gdg-ink);
+}
+
+@media (max-width: 640px) {
+  .gdg-coc-card {
+    padding: 22px 18px;
+  }
+  .gdg-coc-contact,
+  .gdg-coc-disclaimer {
+    padding: 16px;
+  }
+  .gdg-coc-lang-btn {
+    padding: 8px 12px;
+  }
+}

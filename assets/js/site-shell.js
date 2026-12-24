@@ -30,6 +30,7 @@ const NAV_ITEMS = [
   { key: 'wtm', label: 'WTM IWD', href: 'wtm/' },
   { key: 'io-extended', label: 'I/O Extended', href: 'io-extended/' },
   { key: 'special', label: '特殊活動', href: 'special/' },
+  { key: 'code-of-conduct', label: '行為準則', href: 'code_of_conduct/' },
 ];
 
 const FOOTER_LINKS = [
@@ -37,7 +38,8 @@ const FOOTER_LINKS = [
   { label: 'Facebook 社團', url: 'https://www.facebook.com/groups/GDGKaohsiung' },
   { label: 'Facebook 粉專', url: 'https://www.facebook.com/GDGKaohsiung' },
   { label: 'LinkedIn', url: 'https://www.linkedin.com/company/gdg-kaohsiung/' },
-  { label: '行為準則', url: '2026/code_of_conduct/' },
+  { label: 'YouTube', url: 'https://www.youtube.com/@gdg-tw' },
+  { label: '行為準則', url: 'code_of_conduct/' },
 ];
 
 function createBrandMark() {
@@ -60,7 +62,8 @@ export function initSiteShell() {
   if (header) {
     header.className = isBleed ? 'gdg-header gdg-header-bleed' : 'gdg-header';
     const desktopLinks = NAV_ITEMS.map((item) => {
-      const current = item.key === activeKey ? ' aria-current="page"' : '';
+      const isCurrent = item.key === activeKey || (activeKey === 'toocon-apply' && item.key === 'toocon');
+      const current = isCurrent ? ' aria-current="page"' : '';
       return `<a class="gdg-nav-link" href="${resolveSitePath(item.href)}"${current}>${item.label}</a>`;
     }).join('');
 
@@ -123,6 +126,30 @@ export function initSiteShell() {
           toggleBtn.focus();
         }
       });
+
+      document.addEventListener('click', (evt) => {
+        if (drawer.classList.contains('is-open') && !header.contains(evt.target)) {
+          setOpen(false);
+        }
+      });
+
+      drawer.addEventListener('click', (evt) => {
+        if (evt.target.closest('a')) {
+          setOpen(false);
+        }
+      });
+
+      if (typeof window.matchMedia === 'function') {
+        const desktopQuery = window.matchMedia('(min-width: 1021px)');
+        const onViewportChange = (evt) => {
+          if (evt.matches && drawer.classList.contains('is-open')) {
+            setOpen(false);
+          }
+        };
+        if (typeof desktopQuery.addEventListener === 'function') {
+          desktopQuery.addEventListener('change', onViewportChange);
+        }
+      }
     }
 
     if (isBleed) {
@@ -145,7 +172,7 @@ export function initSiteShell() {
       <div class="gdg-container gdg-footer-inner">
         <div>
           <div class="gdg-brand">${createBrandMark()}<span>GDG Kaohsiung</span></div>
-          <p class="gdg-footer-note">Google Developer Group Kaohsiung · 2023–2026 社群活動入口與紀錄典藏</p>
+          <p class="gdg-footer-note">Google Developer Group Kaohsiung · 官方社群入口與歷年活動紀錄</p>
         </div>
         <nav class="gdg-footer-links" aria-label="社群與規範連結">
           ${linksHtml}
